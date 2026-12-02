@@ -1,4 +1,4 @@
-# Co-Goods content — code owners
+# Co-Goods content - code owners
 #
 # Reviews are auto-requested from the listed handle(s) when a PR touches
 # the matching path. Paths are grouped by committee for readability:
@@ -6,7 +6,7 @@
 # currently a team of one. As committee members join, add their handles
 # to the relevant lines (no restructure needed).
 
-# Catch-all — Project committee owns until split
+# Catch-all - Project committee owns until split
 *                       @pontuskarlsson
 
 # Thinking committee (essays, manifesto, future audio/video)

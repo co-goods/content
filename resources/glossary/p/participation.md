@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - Taking active part in a shared activity, project, or community — from contributing work to joining a conversation.
+      - Taking active part in a shared activity, project, or community - from contributing work to joining a conversation.
 relationships:
   related_terms:
     - engagement

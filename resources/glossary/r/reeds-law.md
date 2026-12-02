@@ -8,8 +8,8 @@ type: term
 classes:
   - type: noun
     definitions:
-      - The proposition that the value of a group-forming network scales as 2^N (the number of possible subgroups) — faster even than Metcalfe's law. Named after David P. Reed.
-relevance: Why co-goods value can compound super-linearly — through group-forming participation, not just pairwise connections.
+      - The proposition that the value of a group-forming network scales as 2^N (the number of possible subgroups) - faster even than Metcalfe's law. Named after David P. Reed.
+relevance: Why co-goods value can compound super-linearly - through group-forming participation, not just pairwise connections.
 relationships:
   related_terms:
     - network-effects

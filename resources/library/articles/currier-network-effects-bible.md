@@ -19,7 +19,7 @@ key_points:
   - Identifies and ranks distinct types of network effect (direct, marketplace, data, social, and more).
   - Frames network effects as the most durable moat in the digital economy.
   - A practical reference for how networked value compounds and defends itself.
-relevance: A current, practical map of network-effect types — the dynamics co-goods reconfigure so that the moat benefits participants, not only owners.
+relevance: A current, practical map of network-effect types - the dynamics co-goods reconfigure so that the moat benefits participants, not only owners.
 is-cited: false
 is-featured: true
 status: active
@@ -38,8 +38,8 @@ updated: 2026-06-14
 
 ## Overview
 
-NFX's *Network Effects Bible* (James Currier and the NFX team) catalogues the major kinds of [[network-effects|network effect]] — direct, marketplace, data, social, and others — and argues they are the most durable [[moat|Moat]] in the digital economy. It is a practical reference for *how* networked value compounds and defends itself.
+NFX's *Network Effects Bible* (James Currier and the NFX team) catalogues the major kinds of [[network-effects|network effect]] - direct, marketplace, data, social, and others - and argues they are the most durable [[moat|Moat]] in the digital economy. It is a practical reference for *how* networked value compounds and defends itself.
 
 ## Notes
 
-Published by NFX; [read it here](https://www.nfx.com/post/network-effects-bible). Linked, not hosted. (Year approximate — confirm.)
+Published by NFX; [read it here](https://www.nfx.com/post/network-effects-bible). Linked, not hosted. (Year approximate - confirm.)

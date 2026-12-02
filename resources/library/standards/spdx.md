@@ -14,8 +14,8 @@ summary: An open standard for communicating software and content licensing via s
 relevance: SPDX identifiers are the vocabulary behind the per-item and library license fields across the content repo, and the source for the inline license reference.
 key_points:
   - A standard for communicating software and content licensing, maintained by the Linux Foundation under the Community Specification License 1.0 (pre-existing portions under CC-BY-3.0).
-  - Standardised as ISO/IEC 5962:2021 (based on SPDX 2.2.1) — note that ISO's own publication is copyrighted by ISO; the openly-licensed version is the one the Linux Foundation publishes.
-  - The SPDX License List — the identifier data we actually use — is published separately under CC0-1.0, so the identifiers are free to reference and build on.
+  - Standardised as ISO/IEC 5962:2021 (based on SPDX 2.2.1) - note that ISO's own publication is copyrighted by ISO; the openly-licensed version is the one the Linux Foundation publishes.
+  - The SPDX License List - the identifier data we actually use - is published separately under CC0-1.0, so the identifiers are free to reference and build on.
 is-cited: false
 is-featured: true
 status: active
@@ -33,21 +33,21 @@ tags:
 ## Overview
 
 SPDX is an open standard for communicating the licensing of software and content
-using short, unambiguous identifiers — for example `MIT`, `Apache-2.0`, or
+using short, unambiguous identifiers - for example `MIT`, `Apache-2.0`, or
 `CC-BY-SA-4.0`. The identifier list is maintained by the Linux Foundation and
 published at <https://spdx.org/licenses/>. The specification has also been
 standardised as ISO/IEC 5962:2021 (based on SPDX 2.2.1); that ISO publication is
 copyrighted by ISO, whereas the openly-licensed specification is the one the
 Linux Foundation publishes.
 
-We catalogue and link to SPDX — we don't host it. The canonical identifier list
+We catalogue and link to SPDX - we don't host it. The canonical identifier list
 always lives upstream.
 
 ## Notes
 
 SPDX has two licensing layers worth keeping straight. The **specification** is
 provided under the Community Specification License 1.0 (with pre-existing
-portions under CC-BY-3.0) — that's the `work_license` recorded above. The **SPDX
+portions under CC-BY-3.0) - that's the `work_license` recorded above. The **SPDX
 License List data** (the identifiers themselves) is published separately under
 CC0-1.0, which is why we're free to map identifiers to labels and links in the
 website's renderer without further permission.

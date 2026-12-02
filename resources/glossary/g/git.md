@@ -10,7 +10,7 @@ classes:
   - type: noun
     definitions:
       - A distributed version-control system that tracks changes to files and lets many people work on them in parallel, with every clone holding the full history. Created by Linus Torvalds in 2005; the basis of platforms such as GitHub and GitLab.
-relevance: The fork-and-pull-request model behind Co-Goods's open research and contribution — version control as a collaboration mechanism.
+relevance: The fork-and-pull-request model behind Co-Goods's open research and contribution - version control as a collaboration mechanism.
 relationships:
   related_terms:
     - participation

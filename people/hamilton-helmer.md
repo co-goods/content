@@ -14,7 +14,7 @@ expertise:
 sources_by_author:
   - helmer-7-powers-2016
 status: active
-relevance: His 7 Powers framework is a rigorous account of the moats co-goods aim to build — including network economies.
+relevance: His 7 Powers framework is a rigorous account of the moats co-goods aim to build - including network economies.
 created: 2026-06-14
 updated: 2026-06-14
 ---

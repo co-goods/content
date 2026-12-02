@@ -14,7 +14,7 @@ expertise:
 sources_by_author:
   - eyal-hooked-2014
 status: active
-relevance: His Hook model explains how products build habits — the engagement playbook co-goods must understand to use for good rather than extraction.
+relevance: His Hook model explains how products build habits - the engagement playbook co-goods must understand to use for good rather than extraction.
 created: 2026-06-14
 updated: 2026-06-14
 ---

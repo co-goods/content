@@ -24,7 +24,7 @@ updated: 2026-05-21T17:53
 
 ## Hypothesis
 
-If we measure engagement density (top-quartile time-concentration of participation) on an asynchronous-coordination platform, then coordination quality (task-completion / decision-quality / participant-satisfaction proxies) will correlate positively with density — and the correlation will be stronger than with total engagement volume.
+If we measure engagement density (top-quartile time-concentration of participation) on an asynchronous-coordination platform, then coordination quality (task-completion / decision-quality / participant-satisfaction proxies) will correlate positively with density - and the correlation will be stronger than with total engagement volume.
 
 ## Underlying insight(s)
 
@@ -34,7 +34,7 @@ Builds directly on [[research/insights/asynchronous-coordination-density|Engagem
 
 If validated, this hypothesis would imply that engagement metrics across asynchronous platforms (open-source projects, collaborative document tools, online research collectives) are tracking the wrong primary indicator. The implications for platform design and operator KPIs would be substantial.
 
-If invalidated, the underlying insight is weaker than the framing suggests — likely needs further specification (which density measure? which coordination-quality proxy?).
+If invalidated, the underlying insight is weaker than the framing suggests - likely needs further specification (which density measure? which coordination-quality proxy?).
 
 ## Test design
 

@@ -8,7 +8,7 @@ type: term
 classes:
   - type: noun
     definitions:
-      - The proposition that the value of a broadcast network grows linearly with the number of viewers (N) — the one-to-many baseline that Metcalfe's and Reed's laws exceed. Named after David Sarnoff.
+      - The proposition that the value of a broadcast network grows linearly with the number of viewers (N) - the one-to-many baseline that Metcalfe's and Reed's laws exceed. Named after David Sarnoff.
 relationships:
   related_terms:
     - network-effects

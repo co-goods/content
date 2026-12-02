@@ -16,7 +16,7 @@ url: http://www.appleseedpermaculture.com/wp-content/uploads/2011/04/8_Forms_of_
 work_license: ""
 language: English
 open_access: true
-summary: Names eight distinct forms of capital — financial, material, living, social, intellectual, experiential, cultural, and spiritual — that flow between people and communities, each with its own currency.
+summary: Names eight distinct forms of capital - financial, material, living, social, intellectual, experiential, cultural, and spiritual - that flow between people and communities, each with its own currency.
 key_points:
   - "The eight capitals: financial, material, living, social, intellectual, experiential, cultural, spiritual."
   - Money (financial capital) is one currency among many; regenerative enterprises optimise across all eight.
@@ -39,7 +39,7 @@ updated: 2026-06-08
 
 ## Overview
 
-Ethan Roland and Gregory Landua (2011) name **eight forms of capital** — *financial, material, living, social, intellectual, experiential, cultural,* and *spiritual* — arguing that wealth flows and accumulates in many currencies, not only money. The framework, rooted in permaculture and regenerative economics, was later expanded into the book *Regenerative Enterprise*.
+Ethan Roland and Gregory Landua (2011) name **eight forms of capital** - *financial, material, living, social, intellectual, experiential, cultural,* and *spiritual* - arguing that wealth flows and accumulates in many currencies, not only money. The framework, rooted in permaculture and regenerative economics, was later expanded into the book *Regenerative Enterprise*.
 
 ## Notes
 

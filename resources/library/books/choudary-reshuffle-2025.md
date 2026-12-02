@@ -18,7 +18,7 @@ summary: How AI restacks where value and bottlenecks sit in the knowledge econom
 key_points:
   - AI shifts the location of value and bottlenecks across knowledge work.
   - Advantage moves as tasks are unbundled and recombined.
-relevance: A recent read on where value concentrates as AI reshapes coordination — relevant to co-goods value flows.
+relevance: A recent read on where value concentrates as AI reshapes coordination - relevant to co-goods value flows.
 is-cited: false
 is-featured: true
 status: active
@@ -36,7 +36,7 @@ updated: 2026-06-14
 
 ## Overview
 
-Sangeet Paul Choudary's *Reshuffle* (2025) examines how AI **restacks** the knowledge economy — moving where value is created and where the bottlenecks sit — as tasks are unbundled and recombined.
+Sangeet Paul Choudary's *Reshuffle* (2025) examines how AI **restacks** the knowledge economy - moving where value is created and where the bottlenecks sit - as tasks are unbundled and recombined.
 
 ## Notes
 

@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - Shared resources that a community collectively owns, manages, and governs — physical (forests, fisheries) or digital (open-source software, knowledge) — held in shared stewardship rather than individual ownership.
+      - Shared resources that a community collectively owns, manages, and governs - physical (forests, fisheries) or digital (open-source software, knowledge) - held in shared stewardship rather than individual ownership.
 relationships:
   related_terms:
     - antirival-goods
@@ -25,4 +25,4 @@ updated: 2026-06-11
 
 # Commons
 
-Resources held and governed in common — characterised by collective ownership, shared [[governance|Governance]], rule-based access, and a stewardship horizon. The commons tradition is the source of much of what co-goods borrows about sustaining shared resources at scale and making collective decisions; co-goods extends it from digital commons toward physical production.
+Resources held and governed in common - characterised by collective ownership, shared [[governance|Governance]], rule-based access, and a stewardship horizon. The commons tradition is the source of much of what co-goods borrows about sustaining shared resources at scale and making collective decisions; co-goods extends it from digital commons toward physical production.

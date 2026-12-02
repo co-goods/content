@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - A cost advantage from producing a variety of products or services together rather than separately — sharing inputs, capabilities, or distribution across them. Distinct from economies of scale, which is about the volume of a single product.
+      - A cost advantage from producing a variety of products or services together rather than separately - sharing inputs, capabilities, or distribution across them. Distinct from economies of scale, which is about the volume of a single product.
 relationships:
   related_terms:
     - scale-economies

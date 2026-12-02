@@ -13,7 +13,7 @@ classes:
   - type: noun
     definitions:
       - A two-dimensional framework for modelling a work domain, crossing a means-ends abstraction hierarchy (from functional purpose down to physical form) with a part-whole decomposition (from the whole system down to its components).
-relevance: Maps how a high-level purpose connects, level by level, to the concrete things that realise it — let people enter at their altitude and drill.
+relevance: Maps how a high-level purpose connects, level by level, to the concrete things that realise it - let people enter at their altitude and drill.
 relationships:
   related_terms:
     - progressive-disclosure

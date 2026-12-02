@@ -9,8 +9,8 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - A design technique that shows only the information needed at each step and defers advanced or detailed options to secondary layers — lowering cognitive load while keeping depth one click away.
-relevance: A navigation principle for serving a newcomer, a deep contributor, and agents alike — the right information in the right order.
+      - A design technique that shows only the information needed at each step and defers advanced or detailed options to secondary layers - lowering cognitive load while keeping depth one click away.
+relevance: A navigation principle for serving a newcomer, a deep contributor, and agents alike - the right information in the right order.
 relationships:
   related_terms:
     - abstraction-decomposition-space
