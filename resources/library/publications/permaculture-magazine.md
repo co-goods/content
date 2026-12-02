@@ -18,4 +18,4 @@ updated: 2026-06-09
 
 ## About
 
-A long-running UK magazine covering permaculture, regenerative design, and practical sustainable living. Published by [[resources/library/publishers/permanent-publications|Permanent Publications]].
+A long-running UK magazine covering permaculture, regenerative design, and practical sustainable living. Published by [[organizations/permanent-publications|Permanent Publications]].

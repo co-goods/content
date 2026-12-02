@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: conventions
 slug: writing-a-record
 title: "Writing a record"
 description: "What every record in this repository has, how its body is shaped, where relevance goes, how long each part is, and what never ships."
-order: 6
+order: 10
 status: active
 stage: draft
 created: 2026-11-30
@@ -17,9 +17,9 @@ updated: 2026-12-01
 A record is one markdown file in a collection: a library entry, a glossary term, a
 person, an organisation, an observation, an essay. This page is what they all
 share. Which kind of record to write comes first:
-[[docs/contributing/choosing-a-record|Choosing the kind of record]]. The schema
+[[docs/guides/choosing-a-record|Choosing the kind of record]]. The schema
 for each collection says which fields it adds, and the
-[[docs/contributing/style-guide|Style guide]] says how the words go.
+[[docs/conventions/style-guide|Style guide]] says how the words go.
 
 ## Where it lives and what it is called
 
@@ -112,7 +112,7 @@ Link only to records that exist in the repository; an unresolved link fails the
 build. Related terms, sources, tags and `sources_by_author` in the frontmatter are
 references too and follow the same rule. When to link, which way links point and
 what belongs in related terms:
-[[docs/contributing/links-related-terms-and-tags|Links, related terms and tags]].
+[[docs/conventions/links-related-terms-and-tags|Links, related terms and tags]].
 
 ## Working notes beside a record
 

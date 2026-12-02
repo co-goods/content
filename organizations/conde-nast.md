@@ -1,16 +1,21 @@
 ---
-template: publisher
-template_version: 1.0.0
-collection: publishers
+template: organization
+template_version: 0.1.0
+collection: organizations
 slug: conde-nast
 name: Condé Nast
-publisher_type: trade
-url: https://www.condenast.com/
+aliases: []
+roles:
+  - publisher
+website: https://www.condenast.com/
 founded: 1909
+location: ""
+people: []
 description: Global media company; publisher of Wired and other magazines.
+relevance: ""
 status: active
 created: 2026-06-14
-updated: 2026-06-14
+updated: 2026-12-02
 ---
 
 # Condé Nast

@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: conventions
+collection: licensing
 slug: dco
 title: "Developer Certificate of Origin (DCO)"
-description: "How contributors certify they have the right to submit their contributions — the sign-off we use on commits."
-order: 90
+description: "How contributors certify they have the right to submit their contributions - the sign-off we use on commits."
+order: 20
 status: active
 stage: draft
 created: 2026-05-30
@@ -14,7 +14,7 @@ updated: 2026-05-30
 
 # Developer Certificate of Origin (DCO)
 
-Contributions made through Git are certified with a **Developer Certificate of Origin (DCO)** sign-off. The DCO is a lightweight, widely-used attestation (it originated with the Linux kernel): by signing off, you certify that you wrote the contribution — or otherwise have the right to submit it under the project's license. It transfers no rights and needs no paperwork — just one line per commit.
+Contributions made through Git are certified with a **Developer Certificate of Origin (DCO)** sign-off. The DCO is a lightweight, widely-used attestation (it originated with the Linux kernel): by signing off, you certify that you wrote the contribution - or otherwise have the right to submit it under the project's license. It transfers no rights and needs no paperwork - just one line per commit.
 
 ## How to sign off
 
@@ -75,4 +75,4 @@ By making a contribution to this project, I certify that:
 
 ## Why we use it
 
-The DCO keeps contribution friction low while giving a clear, on-the-record provenance trail: every contribution carries an attestation that the contributor had the right to submit it. See also the forthcoming [[docs/conventions/cla|CLA]] and the [[docs/conventions/licensing|licensing model]].
+The DCO keeps contribution friction low while giving a clear, on-the-record provenance trail: every contribution carries an attestation that the contributor had the right to submit it. See also the forthcoming [[docs/licensing/cla|CLA]] and the [[docs/licensing/licensing|licensing model]].

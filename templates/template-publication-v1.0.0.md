@@ -17,7 +17,7 @@ updated: "{{date}}"
 # {{name}}
 
 ## About
-Brief description of the publication — what it covers, editorial focus, audience.
+Brief description of the publication - what it covers, editorial focus, audience.
 
 ## Notes
 Additional notes.
@@ -29,10 +29,10 @@ Required:
 - File location: `resources/library/publications/<slug>.md`
 - `slug`: bare kebab-case (e.g. `nature`, `the-atlantic`, `the-knowledge-project`); matches filename
 - `name`: display form
-- `publication_type`: free-text — `journal | magazine | newspaper | podcast-channel | newsletter | blog | …`
+- `publication_type`: free-text - `journal | magazine | newspaper | podcast-channel | newsletter | blog | …`
 
 Optional (add when relevant):
-- `publisher`: slug of organisation in `resources/library/publishers/`
+- `publisher`: slug of an organisation in `organizations/` (or of a person in `people/`)
 - `url`, `founded` (year), `description`
 - `status`: `active | inactive | defunct`
 

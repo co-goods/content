@@ -5,7 +5,7 @@ collection: contributing
 slug: outreach
 title: "Outreach"
 description: "Social, partners, finding people and places."
-order: 36
+order: 80
 status: active
 stage: stub
 created: 2026-12-01

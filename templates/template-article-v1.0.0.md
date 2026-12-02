@@ -35,7 +35,7 @@ Brief overview of the article and its main argument.
 ## Quotes & citations
 > "Important quote."
 >
-> — Author Name
+> - Author Name
 
 ## Notes
 Additional notes, thoughts, or questions.
@@ -43,20 +43,20 @@ Additional notes, thoughts, or questions.
 <!--
 Article schema (template: article, v1.0.0).
 
-An `article` catalogues a non-academic article — a magazine piece, an online or
+An `article` catalogues a non-academic article - a magazine piece, an online or
 blog article, an essay published elsewhere. Academic papers use the `paper`
-type; books use `book`. We **link out** to the source — we never host it.
+type; books use `book`. We **link out** to the source - we never host it.
 
 Required:
 - File location: `resources/library/articles/<slug>.md`
 - `slug`: bare kebab-case, `<lastname>-<2-3 headline words>-<year>`; matches filename
-- `serial`: `l-#####` — every article in the repo gets one; register in `resources/library/INDEX.md`. Example/placeholder articles use `x-#####`.
+- `serial`: `l-#####` - every article in the repo gets one; register in `resources/library/INDEX.md`. Example/placeholder articles use `x-#####`.
 - `authors`: bare people slugs
 - `year`: publication year
 - `url`: where the article lives (we link, never host)
 - `is-cited`: true if any research-side content cites this
 - `is-featured`: true if surfaced on the public library page
-- `added-by`: bare people slug — who curated this entry
+- `added-by`: bare people slug - who curated this entry
 
 Optional (add when relevant):
 - `publication`: the magazine / site / outlet it appeared in (freetext, e.g. `Permaculture Magazine`)

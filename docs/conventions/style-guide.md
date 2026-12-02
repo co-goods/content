@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: conventions
 slug: style-guide
 title: "Style guide"
 description: "How Co-Goods writes: language, case, voice, terms, links, lists, emphasis and punctuation, for every record and page."
-order: 5
+order: 20
 status: active
 stage: draft
 created: 2026-11-30
@@ -15,7 +15,7 @@ updated: 2026-11-30
 # Style guide
 
 How Co-Goods writes, for every record and page in this repository. The companion
-[[docs/contributing/writing-a-record|Writing a record]] says what a record contains
+[[docs/conventions/writing-a-record|Writing a record]] says what a record contains
 and how long each part is; this page says how the words go. Where a rule here
 and a template disagree, say so in #docs and the newer one wins.
 
@@ -55,6 +55,8 @@ and a template disagree, say so in #docs and the newer one wins.
 - Release: a tagged state of this repository. Published: visible on the site.
 - Committee, steward, moderator, contributor, member: as defined in the glossary.
   Use them as written there.
+- Which word to use for a concept, and how the glossary settles it:
+  [[docs/conventions/terminology|Terminology]].
 - Discord channel names in prose are written as `#library`, in code format.
 
 ## Links
@@ -114,6 +116,6 @@ and a template disagree, say so in #docs and the newer one wins.
 ## What this guide does not decide
 
 Which fields a record has, their order, and the length of each part: see
-[[docs/contributing/writing-a-record|Writing a record]] and the schema for the
+[[docs/conventions/writing-a-record|Writing a record]] and the schema for the
 collection. File names and slugs: see [[docs/conventions/file-naming|File naming]].
 Frontmatter rules: see [[docs/conventions/frontmatter|Frontmatter]].

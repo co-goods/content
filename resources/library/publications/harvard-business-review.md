@@ -18,4 +18,4 @@ updated: 2026-06-14
 
 ## About
 
-A general-management magazine covering leadership, strategy, innovation, and organisational practice. Published by [[resources/library/publishers/harvard-business-publishing|Harvard Business Publishing]].
+A general-management magazine covering leadership, strategy, innovation, and organisational practice. Published by [[organizations/harvard-business-publishing|Harvard Business Publishing]].

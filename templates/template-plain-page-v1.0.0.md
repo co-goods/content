@@ -15,7 +15,7 @@ Body content as plain markdown.
 Plain page schema (template: plain-page, v1.0.0).
 
 For unique standalone pages that aren't part of any collection and don't need
-the section-composition model — manifesto, contributing, that sort of thing.
+the section-composition model - manifesto, contributing, that sort of thing.
 
 - Minimal frontmatter: just title (plus universal `template` + `template_version`).
 - Body: plain markdown. The website renders title + body with default
@@ -24,6 +24,6 @@ the section-composition model — manifesto, contributing, that sort of thing.
   overlay in the website repo (`website/overlays/<source-folder>/<slug>.md`),
   so the source stays portable.
 - Used for files like `thinking/manifesto.md` and the repo-root
-  `CONTRIBUTING.md`. These aren't items in a collection — they have no
+  `CONTRIBUTING.md`. These aren't items in a collection - they have no
   `collection:` field.
 -->

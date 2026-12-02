@@ -19,7 +19,7 @@ updated: "{{date}}"
 Brief description of the publisher.
 
 ## Notes
-Additional notes — editorial focus, notable series, anything worth recording for citation context.
+Additional notes - editorial focus, notable series, anything worth recording for citation context.
 
 <!--
 Publisher schema (template: publisher, v1.0.0).
@@ -30,7 +30,7 @@ Required:
 - `name`: display form
 
 Optional (add when relevant):
-- `publisher_type`: free-text — `academic | trade | independent | university-press | …`
+- `publisher_type`: free-text - `academic | trade | independent | university-press | …`
 - `url`, `founded` (year), `description`
 - `status`: `active | defunct`
 

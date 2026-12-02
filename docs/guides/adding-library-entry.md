@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: guides
 slug: adding-library-entry
 title: "Adding a library entry"
 description: "How to add a book or paper to the library, with its publisher and publication."
-order: 20
+order: 40
 status: active
 stage: draft
 created: 2026-05-21
@@ -44,7 +44,7 @@ Open `resources/library/INDEX.md`, find the highest assigned `l-#####`, and use 
 Books and papers reference other entries by slug, and those entries should exist:
 
 - **Authors** → `people/<slug>.md`. If the entry references authors not yet in `people/`, add their profiles first, or in the same PR.
-- **Publisher** (books) → `resources/library/publishers/<slug>.md`, using `templates/template-publisher-v1.0.0.md`. Reference it as `publisher: <slug>`.
+- **Publisher** (books) → `organizations/<slug>.md`, an organisation record with `roles: [publisher]`, using `templates/template-organization-v0.1.0.md`. Reference it as `publisher: <slug>`.
 - **Publication** (papers) → `resources/library/publications/<slug>.md`, using `templates/template-publication-v1.0.0.md`. Reference it as `publication: <slug>`.
 
 Publishers and publications are first-class entries with their own pages - adding them once lets every book or paper that cites them backlink automatically.
@@ -65,8 +65,8 @@ A library entry describes the work. It does not argue for co-goods.
 - A company's own material is not added to the library. A published study in
   which a company is the subject is.
 
-See [[docs/contributing/choosing-a-record|Choosing the kind of record]] and
-[[docs/contributing/writing-a-record|Writing a record]].
+See [[docs/guides/choosing-a-record|Choosing the kind of record]] and
+[[docs/conventions/writing-a-record|Writing a record]].
 
 ## Set the role flags
 

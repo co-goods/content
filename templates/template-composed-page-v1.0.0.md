@@ -40,11 +40,11 @@ Two uses:
   `/resources/library` listing).
 
 Frontmatter is minimal: title only (plus universal `template` +
-`template_version`). No `collection:` — composed pages aren't items in a
+`template_version`). No `collection:` - composed pages aren't items in a
 collection.
 
 Body: one or more fenced sections. Bare prose outside any section is a
-build error — wrap plain markdown in a `prose` section. The website's section
+build error - wrap plain markdown in a `prose` section. The website's section
 registry defines the available section names (hero, prose, callout, quote,
 emailsignup, cta, …).
 -->

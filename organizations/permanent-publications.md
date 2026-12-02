@@ -1,16 +1,21 @@
 ---
-template: publisher
-template_version: 1.0.0
-collection: publishers
+template: organization
+template_version: 0.1.0
+collection: organizations
 slug: permanent-publications
 name: Permanent Publications
-publisher_type: independent
-url: https://www.permanentpublications.co.uk/
+aliases: []
+roles:
+  - publisher
+website: https://www.permanentpublications.co.uk/
 founded: 1990
+location: ""
+people: []
 description: UK independent publisher specialising in permaculture, regenerative design, and sustainable living.
+relevance: ""
 status: active
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-12-02
 ---
 
 # Permanent Publications

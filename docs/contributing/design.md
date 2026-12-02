@@ -5,7 +5,7 @@ collection: contributing
 slug: design
 title: "Design"
 description: "Visual, interaction and information design; photo, video, illustration."
-order: 33
+order: 50
 status: active
 stage: stub
 created: 2026-12-01

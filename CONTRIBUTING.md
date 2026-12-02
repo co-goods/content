@@ -41,7 +41,7 @@ The rest of this guide covers research and content contributions.
 | Glossary item | `resources/glossary/<letter>/<slug>.md` | `template-glossary-item-v1.1.0.md` |
 | Book | `resources/library/books/<slug>.md` | `template-book-v1.0.0.md` |
 | Paper | `resources/library/papers/<slug>.md` | `template-paper-v1.0.0.md` |
-| Publisher | `resources/library/publishers/<slug>.md` | `template-publisher-v1.0.0.md` |
+| Organisation (publisher, lab, network, …) | `organizations/<slug>.md` | `template-organization-v0.1.0.md` |
 | Publication (journal, podcast channel, …) | `resources/library/publications/<slug>.md` | `template-publication-v1.0.0.md` |
 | Observation | `research/observations/<slug>.md` | `template-observation-v1.0.0.md` |
 | Insight | `research/insights/<slug>.md` | `template-insight-v1.0.0.md` |
