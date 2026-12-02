@@ -1,16 +1,21 @@
 ---
-template: publisher
-template_version: 1.0.0
-collection: publishers
+template: organization
+template_version: 0.1.0
+collection: organizations
 slug: platform-thinking-labs
 name: Platform Thinking Labs
-publisher_type: independent
-url: https://platformthinkinglabs.com/
+aliases: []
+roles:
+  - publisher
+website: https://platformthinkinglabs.com/
 founded: ""
+location: ""
+people: []
 description: Sangeet Paul Choudary's platform-strategy research practice and self-publishing imprint.
+relevance: ""
 status: active
 created: 2026-06-14
-updated: 2026-06-14
+updated: 2026-12-02
 ---
 
 # Platform Thinking Labs

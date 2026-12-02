@@ -18,4 +18,4 @@ updated: 2026-06-14
 
 ## About
 
-A magazine covering technology and its effects on culture, the economy, and society. Published by [[resources/library/publishers/conde-nast|Condé Nast]]; the original venue for Kevin Kelly's *New Rules for the New Economy*.
+A magazine covering technology and its effects on culture, the economy, and society. Published by [[organizations/conde-nast|Condé Nast]]; the original venue for Kevin Kelly's *New Rules for the New Economy*.

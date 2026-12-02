@@ -1,16 +1,21 @@
 ---
-template: publisher
-template_version: 1.0.0
-collection: publishers
+template: organization
+template_version: 0.1.0
+collection: organizations
 slug: harvard-business-publishing
 name: Harvard Business Publishing
-publisher_type: academic
-url: https://hbp.harvardbusiness.org/
+aliases: []
+roles:
+  - publisher
+website: https://hbp.harvardbusiness.org/
 founded: 1994
+location: ""
+people: []
 description: Not-for-profit affiliate of Harvard University; publisher of Harvard Business Review.
+relevance: ""
 status: active
 created: 2026-06-14
-updated: 2026-06-14
+updated: 2026-12-02
 ---
 
 # Harvard Business Publishing

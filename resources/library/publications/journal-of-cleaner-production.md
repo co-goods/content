@@ -18,4 +18,4 @@ updated: 2026-06-09
 
 ## About
 
-An international, transdisciplinary peer-reviewed journal covering cleaner production, sustainable consumption and production, and the environmental and social dimensions of industry. Published by [[resources/library/publishers/elsevier|Elsevier]].
+An international, transdisciplinary peer-reviewed journal covering cleaner production, sustainable consumption and production, and the environmental and social dimensions of industry. Published by [[organizations/elsevier|Elsevier]].

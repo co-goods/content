@@ -1,16 +1,21 @@
 ---
-template: publisher
-template_version: 1.0.0
-collection: publishers
+template: organization
+template_version: 0.1.0
+collection: organizations
 slug: octalysis-media
 name: Octalysis Media
-publisher_type: independent
-url: https://yukaichou.com/
+aliases: []
+roles:
+  - publisher
+website: https://yukaichou.com/
 founded: ""
+location: ""
+people: []
 description: Independent imprint through which Yu-kai Chou publishes his work on gamification and human-focused design.
+relevance: ""
 status: active
 created: 2026-06-14
-updated: 2026-06-14
+updated: 2026-12-02
 ---
 
 # Octalysis Media

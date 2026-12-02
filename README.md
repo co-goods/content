@@ -1,15 +1,15 @@
-# Co-Goods — content
+# Co-Goods - content
 
-Research content for the Co-Goods protocol — a system for co-created and networked physical products. This repository is the **content store**; the website (`co-goods/website`) renders it via a submodule.
+Research content for the Co-Goods protocol - a system for co-created and networked physical products. This repository is the **content store**; the website (`co-goods/website`) renders it via a submodule.
 
 The taxonomy and conventions live alongside the content under `docs/conventions/`. The canonical references:
 
-- [**Taxonomy**](./docs/conventions/taxonomy.md) — collections, items, templates, the flat-vs-nested rule.
-- [**Templates and versioning**](./docs/conventions/templates-and-versioning.md) — semver, naming, archive workflow.
-- [**Frontmatter contract**](./docs/conventions/frontmatter.md) — universal + per-template fields.
-- [**File naming and slugs**](./docs/conventions/file-naming.md) — flat .md files, per-collection slug patterns, serials.
-- [**Wikilinks**](./docs/conventions/wikilinks.md) — qualified-path syntax and frontmatter array convention.
-- [**The epistemic chain**](./docs/conventions/epistemic-chain.md) — observation → insight → hypothesis.
+- [**Taxonomy**](./docs/conventions/taxonomy.md) - collections, items, templates, the flat-vs-nested rule.
+- [**Templates and versioning**](./docs/conventions/templates-and-versioning.md) - semver, naming, archive workflow.
+- [**Frontmatter contract**](./docs/conventions/frontmatter.md) - universal + per-template fields.
+- [**File naming and slugs**](./docs/conventions/file-naming.md) - flat .md files, per-collection slug patterns, serials.
+- [**Wikilinks**](./docs/conventions/wikilinks.md) - qualified-path syntax and frontmatter array convention.
+- [**The epistemic chain**](./docs/conventions/epistemic-chain.md) - observation → insight → hypothesis.
 
 ## Collections
 
@@ -20,7 +20,6 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 | `glossary` | `/resources/glossary/<slug>` | `resources/glossary/<letter>/` |
 | `books` | `/resources/library/books/<slug>` | `resources/library/books/` |
 | `papers` | `/resources/library/papers/<slug>` | `resources/library/papers/` |
-| `publishers` | `/resources/library/publishers/<slug>` | `resources/library/publishers/` |
 | `publications` | `/resources/library/publications/<slug>` | `resources/library/publications/` |
 | `observations` | `/research/observations/<slug>` | `research/observations/` |
 | `insights` | `/research/insights/<slug>` | `research/insights/` |
@@ -31,6 +30,8 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 | `conventions` (docs) | `/docs/conventions/<slug>` | `docs/conventions/` |
 | `schemas` (docs) | `/docs/schemas/<slug>` | `docs/schemas/` |
 | `contributing` (docs) | `/docs/contributing/<slug>` | `docs/contributing/` |
+| `guides` (docs) | `/docs/guides/<slug>` | `docs/guides/` |
+| `licensing` (docs) | `/docs/licensing/<slug>` | `docs/licensing/` |
 
 Future library entities (`podcasts`, `podcast-episodes`, `articles`, `videos`, `courses`, `posts`) and report types (`lightpapers`, `whitepapers`, `position-papers`, `model-papers`) get their own templates and folders when first content lands.
 
@@ -47,10 +48,10 @@ The active set lives at `templates/`; superseded versions sit in `templates/_arc
 
 ## Content workflow
 
-1. Pick the template that matches what you're writing — see [`docs/conventions/taxonomy.md`](./docs/conventions/taxonomy.md).
+1. Pick the template that matches what you're writing - see [`docs/conventions/taxonomy.md`](./docs/conventions/taxonomy.md).
 2. Copy the latest `templates/template-<entity>-v<X.Y.Z>.md` to the right folder under its real slug.
 3. Fill in the frontmatter (`template`, `template_version`, `collection`, plus per-template fields) and the body.
-4. For drafts, set `status: active, stage: draft` — the website renders a WIP banner.
+4. For drafts, set `status: active, stage: draft` - the website renders a WIP banner.
 5. Open a PR.
 
 See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the full PR-based contribution flow.
@@ -65,7 +66,7 @@ introduced in [[resources/library/papers/smith-network-coordination-2022|Smith (
 how [[network-effects|network effects]] can drive open systems.
 ```
 
-In frontmatter arrays, use bare slugs — the collection is implicit from the field name:
+In frontmatter arrays, use bare slugs - the collection is implicit from the field name:
 
 ```yaml
 sources: [smith-network-coordination-2022]
@@ -77,6 +78,6 @@ See [`docs/conventions/wikilinks.md`](./docs/conventions/wikilinks.md) for the f
 
 ## License
 
-© 2025–2026 DePalma Workwear Limited. This work is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). See [`LICENSE`](./LICENSE).
+© 2025-2026 DePalma Workwear Limited. This work is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). See [`LICENSE`](./LICENSE).
 
 Contributions are accepted under the same license (inbound = outbound). See [`CONTRIBUTING.md`](./CONTRIBUTING.md).
