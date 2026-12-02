@@ -13,10 +13,12 @@ relationships:
   expanded_form: Software Package Data Exchange
   related_terms:
     - license
+sources:
+  - spdx
 status: active
 stage: draft
 created: 2026-05-30
-updated: 2026-05-30
+updated: 2026-11-15
 ---
 
 # SPDX

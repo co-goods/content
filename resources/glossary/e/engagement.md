@@ -13,12 +13,15 @@ classes:
 relationships:
   related_terms:
     - participation
+sources:
+  - eyal-hooked-2014
+  - chou-actionable-gamification-2015
 status: active
 stage: draft
 created: 2026-06-09
-updated: 2026-06-11
+updated: 2026-11-15
 ---
 
 # Engagement
 
-The degree of active attention and [[participation]] people give. Where extractive platforms optimise engagement to capture attention, co-goods treats it as the signal of a healthy contribution loop — a means to coordination, not an end in itself.
+The degree of active attention and [[participation]] people give. Where extractive platforms optimise engagement to capture attention, co-goods aims to treat it as the signal of a healthy contribution loop - a means to coordination, not an end in itself.

@@ -19,8 +19,10 @@ relationships:
   related_terms:
     - network-effects
     - business-models
+sources:
+  - helmer-7-powers-2016
 status: active
 stage: stub
 created: 2026-06-14
-updated: 2026-06-17
+updated: 2026-11-15
 ---

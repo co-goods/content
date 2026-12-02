@@ -9,12 +9,14 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - A source of advantage from organisational processes and routines that deliver superior results and are hard to replicate because they are embedded and slow to copy — one of Hamilton Helmer's 7 Powers.
+      - A source of advantage from organisational processes and routines that deliver superior results and are hard to replicate because they are embedded and slow to copy - one of Hamilton Helmer's 7 Powers.
 relationships:
   related_terms:
     - moat
+sources:
+  - helmer-7-powers-2016
 status: active
 stage: stub
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-11-15
 ---

@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - Goods that are rival and excludable — the typical market good, where one buyer's consumption excludes others and access can be priced.
+      - Goods that are rival and excludable - the typical market good, where one buyer's consumption excludes others and access can be priced.
 relationships:
   related_terms:
     - public-goods
@@ -18,9 +18,9 @@ relationships:
 status: active
 stage: draft
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-11-15
 ---
 
 # Private goods
 
-The default of market economics: goods that are [[rival-goods|Rival goods]] (consumed at the unit level) and excludable (gated by price or ownership). Physical products are private goods at the unit level — which is exactly why co-goods works at the level of the *system* around them rather than the unit itself.
+The default of market economics: goods that are [[rival-goods|Rival goods]] (consumed at the unit level) and excludable (gated by price or ownership). Physical products are private goods at the unit level - which is exactly why co-goods aims to work at the level of the *system* around them rather than the unit itself.
