@@ -55,4 +55,4 @@ The book grew out of a 2012 Oxfam discussion paper, *A Safe and Just Space for H
 
 ## Notes
 
-Published 2017. UK edition by Random House Business (hardback ISBN 978-1-84794-137-4; paperback with a new afterword, ISBN 978-1-84794-139-8); US edition by Chelsea Green (hardback ISBN 978-1-60358-674-0). Official site: [doughnuteconomics.org](https://doughnuteconomics.org/), home of the Doughnut Economics Action Lab (DEAL), which Raworth co-founded to turn the ideas into practice. The book itself is under copyright; the Doughnut diagram is published by Kate Raworth and Christian Guthier under CC BY-SA 4.0. Linked, not hosted.
+Published 2017. UK edition by Random House Business (hardback ISBN 978-1-84794-137-4; paperback with a new afterword, ISBN 978-1-84794-139-8); US edition by Chelsea Green (hardback ISBN 978-1-60358-674-0). Official site: [doughnuteconomics.org](https://doughnuteconomics.org/), home of the Doughnut Economics Action Lab (DEAL), which Raworth co-founded to turn the ideas into practice. The book itself is under copyright; the Doughnut diagram is published by Kate Raworth and Christian Guthier under [[license:CC-BY-SA-4.0]]. Linked, not hosted.

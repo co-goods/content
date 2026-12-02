@@ -47,9 +47,9 @@ always lives upstream.
 
 SPDX has two licensing layers worth keeping straight. The **specification** is
 provided under the Community Specification License 1.0 (with pre-existing
-portions under CC-BY-3.0) - that's the `work_license` recorded above. The **SPDX
+portions under [[license:CC-BY-3.0]]) - that's the `work_license` recorded above. The **SPDX
 License List data** (the identifiers themselves) is published separately under
-CC0-1.0, which is why we're free to map identifiers to labels and links in the
+[[license:CC0-1.0]], which is why we're free to map identifiers to labels and links in the
 website's renderer without further permission.
 
 ## Related
