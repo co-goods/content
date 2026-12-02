@@ -20,11 +20,11 @@ updated: "{{date}}"
 
 ## What was observed
 
-1–3 paragraphs describing the external signal — data point, trend, case, field observation, interview finding. Cite sources where the evidence comes from.
+1-3 paragraphs describing the external signal - data point, trend, case, field observation, interview finding. Cite sources where the evidence comes from.
 
 ## Why it matters
 
-Brief — what does this observation make visible that wasn't visible before?
+Brief - what does this observation make visible that wasn't visible before?
 
 ## Related observations
 
@@ -40,12 +40,12 @@ Observation schema (template: observation, v1.0.0).
 - File location: `research/observations/<slug>.md` (flat; slug-only naming, no serial)
 - Voice: external signal from the world (data, trend, case, field finding, interview)
 - `sources`: bare library slugs that ground the observation in evidence
-- `year-of-observation`: when the phenomenon was observed (not the entry date — that's `created`)
+- `year-of-observation`: when the phenomenon was observed (not the entry date - that's `created`)
 - `related_observations`: bare slugs of other observations that share context
 - `stage: draft` shows the WIP banner on the website; `stage: published` removes it
 - `example: true` marks dummy/test content (default `false`; opt-in only)
 
-Living document — updates in place; git history is the version log.
+Living document - updates in place; git history is the version log.
 
 Chain:
 - Insights link upstream to observations (via `observations:`) and/or library

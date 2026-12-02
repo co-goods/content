@@ -37,7 +37,7 @@ Required:
 - File location: `people/<slug>.md` (flat)
 - `slug`: `firstname-lastname` (e.g. `f-xavier-olleros`, `pontus-karlsson`)
 - `name`: display name
-- `affiliation`: enum — `co-goods-team | depalma-pilot | external-author | unclaimed`
+- `affiliation`: enum - `co-goods-team | depalma-pilot | external-author | unclaimed`
 - `bio`: brief biography
 
 Optional (add when relevant):

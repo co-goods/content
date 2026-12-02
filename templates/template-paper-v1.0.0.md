@@ -39,7 +39,7 @@ Brief overview of the paper and its main findings.
 ## Quotes & citations
 > "Important quote."
 >
-> — Author Name, Section X
+> - Author Name, Section X
 
 ## Notes
 Additional notes, thoughts, or questions.
@@ -50,12 +50,12 @@ Paper schema (template: paper, v1.0.0).
 Required:
 - File location: `resources/library/papers/<slug>.md`
 - `slug`: bare kebab-case, `<lastname>-<2-3 headline words>-<year>` (e.g. `smith-network-coordination-2022`); matches filename
-- `serial`: `l-#####` — every paper in the repo gets one; register in `resources/library/INDEX.md`. Example/placeholder papers use `x-#####`.
+- `serial`: `l-#####` - every paper in the repo gets one; register in `resources/library/INDEX.md`. Example/placeholder papers use `x-#####`.
 - `authors`: bare people slugs
 - `year`: publication year
 - `is-cited`: true if any research-side content cites this
 - `is-featured`: true if surfaced on the public library page
-- `added-by`: bare people slug — who curated this entry
+- `added-by`: bare people slug - who curated this entry
 
 Optional (add when relevant):
 - `publication`: slug of journal/channel in `resources/library/publications/`

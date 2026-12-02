@@ -29,7 +29,7 @@ Essay schema (template: essay, v1.0.0).
 - Voice: **POV writing** by an identified contributor. Distinct from wiki
   articles (which are neutral / encyclopedic).
 - Models (structured frameworks like the co-goods lifecycle) live here too.
-- Living document — updates in place; git history is the version log. When
+- Living document - updates in place; git history is the version log. When
   mature, an essay may graduate to a versioned report under
   `research/reports/<type>/<slug>/<version>/<slug>.md`.
 - `stage: draft` shows the WIP banner; `stage: published` removes it.
