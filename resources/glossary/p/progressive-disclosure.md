@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: progressive-disclosure
 title: Progressive disclosure
@@ -14,7 +14,7 @@ relevance: A navigation principle for serving a newcomer, a deep contributor, an
 relationships:
   related_terms:
     - abstraction-decomposition-space
-status: active
+status: published
 stage: stub
 created: 2026-06-14
 updated: 2026-06-17

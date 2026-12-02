@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: kevin-kelly
 name: Kevin Kelly
-affiliation: external-author
+roles:
+  - author
 institution: Wired (co-founder)
 bio: Writer and founding executive editor of Wired; early theorist of network economics and the implications of abundance.
 expertise:
@@ -13,7 +14,7 @@ expertise:
   - futures
 sources_by_author:
   - kelly-new-rules-new-economy-1997
-status: active
+status: published
 relevance: His New Rules for the New Economy is an early, prescient account of network effects, increasing returns, and abundance - core to the co-goods worldview.
 created: 2026-06-14
 updated: 2026-06-14

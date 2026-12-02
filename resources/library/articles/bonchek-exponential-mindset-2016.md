@@ -1,6 +1,6 @@
 ---
 template: article
-template_version: 1.0.0
+template_version: 1.1.0
 collection: articles
 discord: ""
 slug: bonchek-exponential-mindset-2016
@@ -21,7 +21,7 @@ key_points:
 relevance: Names the cognitive shift - from linear ownership to networked leverage - that co-goods asks of operators and participants.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

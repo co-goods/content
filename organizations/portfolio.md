@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: portfolio
 name: Portfolio
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Business-book imprint of Penguin Random House.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

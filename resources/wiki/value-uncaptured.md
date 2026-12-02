@@ -1,6 +1,6 @@
 ---
 template: wiki-article
-template_version: 1.0.0
+template_version: 1.1.0
 collection: wiki
 discord: https://discord.com/channels/1241649853658824776/1513643889527881859
 slug: value-uncaptured
@@ -14,7 +14,7 @@ topics:
   - regenerative-economics
 related:
   - resources/library/papers/yang-value-uncaptured-2017
-status: active
+status: published
 stage: stub
 created: 2026-06-08
 updated: 2026-06-08

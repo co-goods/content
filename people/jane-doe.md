@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: jane-doe
 name: Jane Doe
-affiliation: external-author
+roles:
+  - author
 institution: Example University, Department of Coordination Studies
 bio: Placeholder person profile used to exercise the people template; do not treat as real.
 expertise:
@@ -21,7 +22,7 @@ key_publications:
   - Systems Thinking for the Curious (2019)
 tags: []
 sources_by_author: []
-status: active
+status: published
 relevance: Example external author used to test rendering of cited-author profiles.
 example: true
 created: 2026-05-21

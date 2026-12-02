@@ -1,6 +1,6 @@
 ---
 template: insight
-template_version: 1.0.0
+template_version: 1.1.0
 collection: insights
 slug: asynchronous-coordination-density
 title: Engagement Density Predicts Coordination Quality in Asynchronous Networks
@@ -16,7 +16,7 @@ observations:
 authors:
   - jane-doe
 related_insights: []
-status: active
+status: published
 stage: draft
 example: true
 key_findings:

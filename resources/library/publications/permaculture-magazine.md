@@ -1,6 +1,6 @@
 ---
 template: publication
-template_version: 1.0.0
+template_version: 1.1.0
 collection: publications
 slug: permaculture-magazine
 name: Permaculture Magazine
@@ -9,7 +9,7 @@ publisher: permanent-publications
 url: https://www.permaculture.co.uk/
 founded: 1992
 description: UK magazine on permaculture, regenerative design, and sustainable living.
-status: active
+status: published
 created: 2026-06-09
 updated: 2026-06-09
 ---

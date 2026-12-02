@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: permanent-publications
 name: Permanent Publications
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: UK independent publisher specialising in permaculture, regenerative design, and sustainable living.
 relevance: ""
-status: active
+status: published
 created: 2026-06-09
 updated: 2026-12-02
 ---

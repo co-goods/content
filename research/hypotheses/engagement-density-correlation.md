@@ -1,6 +1,6 @@
 ---
 template: hypothesis
-template_version: 1.0.0
+template_version: 1.1.0
 collection: hypotheses
 slug: engagement-density-correlation
 title: Engagement Density Correlates With Coordination Quality (Testable)
@@ -8,7 +8,7 @@ authors:
   - jane-doe
 insights:
   - asynchronous-coordination-density
-status: active
+status: published
 stage: draft
 validation-status: pending
 test-design: Cohort study across 10+ asynchronous platforms over 90 days; measure engagement-density distribution (top-quartile concentration ratio) and coordination-quality proxy (task-completion rate / decision-quality survey); correlate.

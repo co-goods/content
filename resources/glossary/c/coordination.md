@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: coordination
 title: Coordination
@@ -15,7 +15,7 @@ relationships:
     - network-effects
     - sharing-economy
     - commons
-status: active
+status: published
 stage: draft
 created: 2026-05-21
 updated: 2026-06-14

@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: james-currier
 name: James Currier
-affiliation: external-author
+roles:
+  - author
 institution: NFX
 bio: Entrepreneur and investor; managing partner at the venture firm NFX and a prolific writer on network effects.
 expertise:
@@ -13,7 +14,7 @@ expertise:
   - growth
 sources_by_author:
   - currier-network-effects-bible
-status: active
+status: published
 relevance: His and NFX's writing is a practical, current reference for the network-effects dynamics co-goods reconfigure.
 created: 2026-06-14
 updated: 2026-06-14

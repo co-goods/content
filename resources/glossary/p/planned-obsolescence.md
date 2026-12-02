@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 discord: https://discord.com/channels/1241649853658824776/1562406931426054206/1576614710982213633
 slug: planned-obsolescence
@@ -21,7 +21,7 @@ relationships:
 relevance: Planned obsolescence is the opposite of a co-good. Co-goods are meant to last, to be repaired, and to be passed on, with value that grows with use rather than being designed to run out.
 links: []
 sources: []
-status: active
+status: published
 stage: entry
 created: 2026-11-15
 updated: 2026-12-02

@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: harvard-business-publishing
 name: Harvard Business Publishing
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Not-for-profit affiliate of Harvard University; publisher of Harvard Business Review.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

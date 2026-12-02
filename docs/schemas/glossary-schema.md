@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: schemas
 slug: glossary-schema
 title: "Glossary schema"
 description: "The Dictionary Schema, the glossary-as-anchor model, and how Co-Goods uses both."
 order: 10
-status: active
+status: published
 stage: draft
 created: 2026-05-21
 updated: 2026-06-11
@@ -80,7 +80,7 @@ relationships:
     - <other-glossary-slug>
 not_to_be_confused_with:   # optional - distinct concepts it is commonly conflated with
   - <other-glossary-slug>
-status: active
+status: published
 stage: draft
 created: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>

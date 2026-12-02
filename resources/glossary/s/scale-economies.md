@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: scale-economies
 title: Scale economies
@@ -18,7 +18,7 @@ relationships:
     - economies-of-scope
 sources:
   - helmer-7-powers-2016
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-11-15

@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: choudary-platform-scale-2015
@@ -22,7 +22,7 @@ key_points:
 relevance: Platform-design mechanics that inform how co-goods could coordinate participants at scale.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

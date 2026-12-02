@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: sangeet-paul-choudary
 name: Sangeet Paul Choudary
-affiliation: external-author
+roles:
+  - author
 institution: Platform Thinking Labs
 bio: Author and advisor on platform business models and network effects; co-author of Platform Revolution and author of Platform Scale and Reshuffle.
 expertise:
@@ -15,7 +16,7 @@ sources_by_author:
   - parker-platform-revolution-2016
   - choudary-platform-scale-2015
   - choudary-reshuffle-2025
-status: active
+status: published
 relevance: His work on how platforms orchestrate value between producers and consumers underpins the demand-coordination and network-effects thinking behind co-goods.
 created: 2026-06-14
 updated: 2026-06-14

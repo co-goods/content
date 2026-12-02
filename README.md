@@ -15,7 +15,7 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 
 | Collection | URL | Folder |
 |---|---|---|
-| `essays` | `/thinking/essays/<slug>` | `thinking/essays/` |
+| `journal` | `/journal/<slug>` | `journal/` |
 | `wiki` | `/resources/wiki/<slug>` | `resources/wiki/` |
 | `glossary` | `/resources/glossary/<slug>` | `resources/glossary/<letter>/` |
 | `books` | `/resources/library/books/<slug>` | `resources/library/books/` |
@@ -24,7 +24,7 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 | `observations` | `/research/observations/<slug>` | `research/observations/` |
 | `insights` | `/research/insights/<slug>` | `research/insights/` |
 | `hypotheses` | `/research/hypotheses/<slug>` | `research/hypotheses/` |
-| `blog` | `/blog/<slug>` *(flat URL)* | `blog/<year>/<month>/<slug>.md` |
+| `works` | `/resources/works/<slug>` | `resources/works/` |
 | `people` | `/people/<slug>` | `people/` |
 | `organizations` | `/organizations/<slug>` | `organizations/` |
 | `conventions` (docs) | `/docs/conventions/<slug>` | `docs/conventions/` |
@@ -33,11 +33,11 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 | `guides` (docs) | `/docs/guides/<slug>` | `docs/guides/` |
 | `licensing` (docs) | `/docs/licensing/<slug>` | `docs/licensing/` |
 
-Future library entities (`podcasts`, `podcast-episodes`, `articles`, `videos`, `courses`, `posts`) and report types (`lightpapers`, `whitepapers`, `position-papers`, `model-papers`) get their own templates and folders when first content lands.
+Future library entities (`podcasts`, `podcast-episodes`, `articles`, `videos`, `courses`, `posts`) get their own templates and folders when first content lands. Reports (lightpaper, whitepaper, position paper, model paper, pilot report) are kinds of `works`.
 
 ## Singletons
 
-- `thinking/manifesto.md` → `/thinking/manifesto`
+- `resources/works/manifesto.md` → `/resources/works/manifesto` (the short link `/manifesto` redirects to it)
 - `CONTRIBUTING.md` → `/contributing`
 
 Both use the `plain-page` template.
@@ -51,7 +51,7 @@ The active set lives at `templates/`; superseded versions sit in `templates/_arc
 1. Pick the template that matches what you're writing - see [`docs/conventions/taxonomy.md`](./docs/conventions/taxonomy.md).
 2. Copy the latest `templates/template-<entity>-v<X.Y.Z>.md` to the right folder under its real slug.
 3. Fill in the frontmatter (`template`, `template_version`, `collection`, plus per-template fields) and the body.
-4. For drafts, set `status: active, stage: draft` - the website renders a WIP banner.
+4. For drafts, set `status: published, stage: draft` - the website renders a WIP banner.
 5. Open a PR.
 
 See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the full PR-based contribution flow.

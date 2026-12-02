@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: doroteya-vladimirova
 name: Doroteya Vladimirova
-affiliation: external-author
+roles:
+  - author
 institution: University of Cambridge, Institute for Manufacturing
 bio: Researcher in sustainable business model innovation and the servitization of manufacturing.
 expertise:
@@ -12,7 +13,7 @@ expertise:
   - servitization
 sources_by_author:
   - yang-value-uncaptured-2017
-status: active
+status: published
 relevance: Co-author of the value-uncaptured framework.
 created: 2026-06-09
 updated: 2026-06-09

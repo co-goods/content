@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 discord: https://discord.com/channels/1241649853658824776/1562406931426054206/1568211512085188741
 slug: degrowth
@@ -23,7 +23,7 @@ relevance: Degrowth names the material side of what co-goods aims for. Fewer, lo
 links: []
 sources:
   - hickel-less-is-more-2020
-status: active
+status: published
 stage: entry
 created: 2026-11-01
 updated: 2026-12-02

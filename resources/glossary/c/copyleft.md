@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.1.0
+template_version: 1.3.0
 collection: glossary
 slug: copyleft
 title: Copyleft
@@ -14,7 +14,7 @@ relationships:
     - share-alike
     - permissive
     - license
-status: active
+status: published
 stage: draft
 created: 2026-05-30
 updated: 2026-05-30

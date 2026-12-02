@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: contributing
 slug: facilitation
 title: "Facilitation"
 description: "Hosting calls, moderating, welcoming, events."
 order: 70
-status: active
+status: published
 stage: stub
 created: 2026-12-01
 updated: 2026-12-01

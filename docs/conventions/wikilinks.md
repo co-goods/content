@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: wikilinks
 title: "Wikilinks"
 description: "Qualified-path wikilink syntax and frontmatter array conventions."
 order: 80
-status: active
+status: published
 stage: draft
 ---
 
@@ -26,19 +26,19 @@ A bare link resolves to the concept's **topic hub** (`/topics/<slug>`) if the en
 
 ## Qualified paths - everything else (Obsidian-native)
 
-For non-concept targets (essays, library items, people, research, wiki articles, docs), use **qualified paths** that mirror the website URL. The path inside the brackets is the URL the link resolves to.
+For non-concept targets (journal pieces, works, library items, people, organisations, research, wiki articles, docs), use **qualified paths** that mirror the website URL. The path inside the brackets is the URL the link resolves to.
 
 ```markdown
 [[resources/library/papers/smith-network-coordination-2022]]
 [[resources/wiki/network-coordination]]
 [[research/insights/asynchronous-coordination-density]]
 [[research/observations/weekend-readership-spike]]
-[[thinking/essays/on-collaboration]]
+[[journal/on-collaboration]]
 [[people/jane-doe]]
 [[organizations/cambridge-university-press]]
 ```
 
-The path uses the URL navigation prefix (`resources/`, `thinking/`, `research/`, `docs/`) - wikilinks are about *where on the site* you're pointing.
+The path uses the URL navigation prefix (`resources/`, `journal/`, `research/`, `docs/`) - wikilinks are about *where on the site* you're pointing.
 
 An organisation, a publisher included, is always linked as `[[organizations/<slug>]]`, never by a path under the library. The website decides where a publisher's page is shown.
 
@@ -83,7 +83,7 @@ It's a *highlight*, not a navigation link - use it to call out the license of
 something you're discussing inline. The value is an
 [[spdx|SPDX]] identifier (the same codes used in the
 `license:` and `work_license:` frontmatter fields). It works in any markdown
-body - essays, wiki, docs, library entries.
+body - journal pieces, wiki, docs, library entries.
 
 This is only for *mentioning* a license. For the license of the **whole item**
 use the `license:` frontmatter field; for the license of a **third-party work**

@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: guides
 slug: choosing-a-record
 title: "Choosing the kind of record"
 description: "Reference or voice: which collection a piece of writing belongs to, how to split a mixed draft, and where brands may appear."
 order: 10
-status: active
+status: published
 stage: draft
 created: 2026-12-01
 updated: 2026-12-01

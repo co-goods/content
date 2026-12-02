@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: sarnoffs-law
 title: Sarnoff's law
@@ -13,7 +13,7 @@ relationships:
   related_terms:
     - network-effects
     - metcalfes-law
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-06-17

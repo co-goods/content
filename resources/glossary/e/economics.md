@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.1.0
+template_version: 1.3.0
 collection: glossary
 slug: economics
 title: Economics
@@ -15,7 +15,7 @@ relationships:
     - abundance
     - value
     - goods-theory
-status: active
+status: published
 stage: draft
 created: 2026-06-09
 updated: 2026-06-11

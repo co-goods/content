@@ -1,6 +1,6 @@
 ---
 template: article
-template_version: 1.0.0
+template_version: 1.1.0
 collection: articles
 discord: 
 slug: roland-landua-eight-forms-of-capital-2011
@@ -24,7 +24,7 @@ key_points:
 relevance: A multi-capital frame for the value co-goods create and circulate beyond money.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-08
 tags:

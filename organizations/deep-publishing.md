@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: deep-publishing
 name: Deep Publishing
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Independent imprint through which Hamilton Helmer published 7 Powers.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

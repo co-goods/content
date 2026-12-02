@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: schemas
 slug: library-entry
 title: "Library entry shapes"
 description: "The per-entity library templates (book, paper, publisher, publication) and the fields they share."
 order: 20
-status: active
+status: published
 stage: draft
 created: 2026-05-21
 updated: 2026-05-28
@@ -22,9 +22,9 @@ The library at `/resources/library/` collects bibliographic items: books, papers
 
 | Collection | Template | Folder | Authoring scaffold |
 |---|---|---|---|
-| `books` | `book` | `resources/library/books/` | `templates/template-book-v1.0.0.md` |
-| `papers` | `paper` | `resources/library/papers/` | `templates/template-paper-v1.0.0.md` |
-| `publications` | `publication` | `resources/library/publications/` | `templates/template-publication-v1.0.0.md` |
+| `books` | `book` | `resources/library/books/` | `templates/template-book-v1.1.0.md` |
+| `papers` | `paper` | `resources/library/papers/` | `templates/template-paper-v1.1.0.md` |
+| `publications` | `publication` | `resources/library/publications/` | `templates/template-publication-v1.1.0.md` |
 
 Each template documents its own schema inline, in a comment block at the foot of the file. Copy the latest template when adding an item; this doc is the map, the template is the authoritative field list.
 

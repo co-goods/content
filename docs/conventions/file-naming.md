@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: file-naming
 title: "File naming and slugs"
 description: "How content files are named in the repo, and how slugs are formed."
 order: 70
-status: active
+status: published
 stage: draft
 ---
 
@@ -18,8 +18,8 @@ How content files are named in the repo, how slugs are formed, and where serials
 
 **Flat `.md` files everywhere**, with the filename matching the slug. Two exceptions:
 
-- **Reports**: folder-per-version structure - `research/reports/<type>/<slug>/<version>/<slug>.md` (e.g. `research/reports/lightpapers/co-goods-overview/v0.1/co-goods-overview.md`).
-- **Blog**: year/month organisation - `blog/<year>/<month>/<slug>.md` for human file-tree navigation. The URL flattens to `/blog/<slug>`.
+- **Reports**: folder-per-version structure - `resources/works/<slug>/<version>/<slug>.md` (e.g. `resources/works/co-goods-overview/v0.1/co-goods-overview.md`). A report is a work; its `kind` says which sort.
+- **Journal**: flat - `journal/<slug>.md`. The date is in `publishedAt`, not in the folder.
 
 No `SOURCE.md` / `AUTHOR.md` / `REPORT.md` generic-inside-folder naming. The filename always carries the slug.
 
@@ -39,8 +39,7 @@ No `SOURCE.md` / `AUTHOR.md` / `REPORT.md` generic-inside-folder naming. The fil
 | Publications | `<publication-slug>` | `nature`, `the-atlantic`, `the-knowledge-project` |
 | People | `<firstname-lastname>` | `jane-doe`, `f-xavier-olleros` |
 | Glossary items | Base form, **singular** | `wicked-problem` (the plural `wicked problems` is an alias); `co-goods` (not `co-goodsing`), with grammatical variants under `classes[type=verb].forms`. **Goods-cluster exception:** keep the established economics plural - `rival-goods`, `nonrival-goods`, `antirival-goods` |
-| Essays, wiki articles, insights, observations, hypotheses | Descriptive short slug | `on-collaboration`, `network-coordination`, `asynchronous-coordination-density` |
-| Blog posts | Descriptive short slug | `welcome-to-the-blog` |
+| Journal pieces, wiki articles, insights, observations, hypotheses | Descriptive short slug | `on-collaboration`, `network-coordination`, `asynchronous-coordination-density` |
 | Doc articles | Descriptive short slug | `slug-rules`, `required-fields` |
 
 ## Display titles
@@ -58,7 +57,7 @@ Some library items get a **serial** in YAML frontmatter (never in the filename o
 | `l-#####` | **Library items only** (books, papers, podcasts, etc.) | Every library item in the repo gets one. Rule: **in repo = has a serial.** Items kept externally but not promoted into the repo have no serial. |
 | `x-#####` | **Example library items only** | Placeholder content used to exercise the website's library templates without claiming research-domain status. Keeps `l-00001+` reserved for the first curated library entries. |
 
-Other content types (people, insights, observations, hypotheses, wiki, essays, reports, glossary, blog posts, docs) do **not** use serials.
+Other content types (people, organisations, insights, observations, hypotheses, wiki, journal, works, glossary, docs) do **not** use serials.
 
 `resources/library/INDEX.md` is the registry of assigned serials.
 

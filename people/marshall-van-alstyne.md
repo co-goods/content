@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: marshall-van-alstyne
 name: Marshall Van Alstyne
-affiliation: external-author
+roles:
+  - author
 institution: Boston University; MIT Initiative on the Digital Economy
 bio: Economist and information-systems scholar; co-developer of two-sided-market theory and co-author of Platform Revolution.
 expertise:
@@ -13,7 +14,7 @@ expertise:
   - information economics
 sources_by_author:
   - parker-platform-revolution-2016
-status: active
+status: published
 relevance: His research on the economics of information and platforms grounds the network-effects logic co-goods builds on.
 created: 2026-06-14
 updated: 2026-06-14

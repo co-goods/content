@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: nonrival-goods
 title: Nonrival goods
@@ -23,7 +23,7 @@ relationships:
     - public-goods
     - commons
     - sharing-economy
-status: active
+status: published
 stage: draft
 created: 2025-11-27
 updated: 2026-06-14

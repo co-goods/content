@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: style-guide
 title: "Style guide"
 description: "How Co-Goods writes: language, case, voice, terms, links, lists, emphasis and punctuation, for every record and page."
 order: 20
-status: active
+status: published
 stage: draft
 created: 2026-11-30
 updated: 2026-11-30

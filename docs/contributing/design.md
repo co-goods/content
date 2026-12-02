@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: contributing
 slug: design
 title: "Design"
 description: "Visual, interaction and information design; photo, video, illustration."
 order: 50
-status: active
+status: published
 stage: stub
 created: 2026-12-01
 updated: 2026-12-01

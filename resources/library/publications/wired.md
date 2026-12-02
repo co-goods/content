@@ -1,6 +1,6 @@
 ---
 template: publication
-template_version: 1.0.0
+template_version: 1.1.0
 collection: publications
 slug: wired
 name: Wired
@@ -9,7 +9,7 @@ publisher: conde-nast
 url: https://www.wired.com/
 founded: 1993
 description: Magazine on technology, culture, and their effect on economy and society.
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-06-14
 ---

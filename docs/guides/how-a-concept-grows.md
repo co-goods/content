@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: guides
 slug: how-a-concept-grows
 title: "How a concept grows"
 description: "The three axes a concept moves along, and what a glossary entry, a tag, a topic and a wiki article each have to earn."
 order: 20
-status: active
+status: published
 stage: draft
 created: 2026-12-01
 updated: 2026-12-01

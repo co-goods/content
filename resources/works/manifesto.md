@@ -1,10 +1,14 @@
 ---
-template: plain-page
+template: works
 template_version: 1.0.0
+collection: works
+slug: manifesto
 title: Co-Goods Manifesto
+kind: manifesto
+authors: []
 summary: A protocol for co-created and networked physical products that become more valuable through shared use and collaborative ownership.
 discord: https://discord.com/channels/1241649853658824776/1511030216833634416
-status: active
+status: published
 stage: draft
 created: 2026-05-23
 updated: 2026-06-01
@@ -51,5 +55,5 @@ Contributors welcome - see [how to contribute](/community/contributing).
 ---
 
 *Refinements to this manifesto are welcome via pull request to
-`co-goods/content/thinking/manifesto.md`. Substantive changes go through
-the Thinking committee.*
+`co-goods/content/resources/works/manifesto.md`. Substantive changes go through
+the Content committee.*

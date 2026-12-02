@@ -1,6 +1,6 @@
 ---
 template: observation
-template_version: 1.0.0
+template_version: 1.1.0
 collection: observations
 slug: weekend-readership-spike
 title: Weekend Readership Spike on Long-Form Posts
@@ -9,8 +9,8 @@ authors:
 sources:
   - smith-network-coordination-2022
 year-of-observation: 2024
-status: active
-stage: published
+status: published
+stage: entry
 tags:
   - coordination
 related_observations:

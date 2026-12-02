@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: writing-a-record
 title: "Writing a record"
 description: "What every record in this repository has, how its body is shaped, where relevance goes, how long each part is, and what never ships."
 order: 10
-status: active
+status: published
 stage: draft
 created: 2026-11-30
 updated: 2026-12-01
@@ -15,7 +15,7 @@ updated: 2026-12-01
 # Writing a record
 
 A record is one markdown file in a collection: a library entry, a glossary term, a
-person, an organisation, an observation, an essay. This page is what they all
+person, an organisation, an observation, a journal piece. This page is what they all
 share. Which kind of record to write comes first:
 [[docs/guides/choosing-a-record|Choosing the kind of record]]. The schema
 for each collection says which fields it adds, and the

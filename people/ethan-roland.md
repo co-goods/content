@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: ethan-roland
 name: Ethan Roland
-affiliation: external-author
+roles:
+  - author
 institution: AppleSeed Permaculture / Terra Genesis International
 bio: Regenerative-agriculture and regenerative-enterprise practitioner; co-author of the Eight Forms of Capital framework.
 expertise:
@@ -14,7 +15,7 @@ aliases:
   - Ethan Soloviev
 sources_by_author:
   - roland-landua-eight-forms-of-capital-2011
-status: active
+status: published
 relevance: Co-originator of the eight-forms-of-capital framework the project draws on for multi-capital value.
 created: 2026-06-09
 updated: 2026-06-09

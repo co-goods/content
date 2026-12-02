@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: carson-homebrew-industrial-revolution-2010
@@ -25,7 +25,7 @@ methodology: Political-economy analysis drawing on economic history, organisatio
 relevance: Explains why large-scale production pushes goods onto people, and how cheap tools, open designs and networks let production follow demand. It is close to the co-goods argument for making to demand.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-11-15
 tags:

@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: taxonomy
 title: "Content taxonomy"
 description: "The three concepts (collections, items, templates) and how they fit together."
 order: 50
-status: active
+status: published
 stage: draft
 ---
 
@@ -61,7 +61,7 @@ In `library/`, books are books and papers are papers - different things sharing 
 
 There is no `tags` or `topics` collection. The **glossary** is the canonical anchor for every concept: a tag is a glossary entry flagged `tag: true`, a topic is one flagged `topic: true`. Records reference them by slug - `tags:` (granular, "touches on") and `topics:` (primary, "is about") - and the website derives the tag listings and `/topics/<slug>` hubs from those references. See `glossary-schema.md` and `wikilinks.md`.
 
-The glossary is also the one flat collection that uses **alphabetical letter-folders** for browsing - `resources/glossary/<letter>/<slug>.md` - while its URLs stay flat (`/resources/glossary/<slug>`), the same folder-for-browse / flatten-in-URL pattern blog uses.
+The glossary is also the one flat collection that uses **alphabetical letter-folders** for browsing - `resources/glossary/<letter>/<slug>.md` - while its URLs stay flat (`/resources/glossary/<slug>`).
 
 ## Collection names
 
@@ -70,7 +70,7 @@ A collection's name is its identifier. Items declare it in YAML (`collection: <n
 Two rules govern the name:
 
 - **Include structural nesting.** When a collection is nested inside another, its name reflects the nesting: `conventions/naming`, not just `naming`.
-- **Exclude URL navigation prefixes.** The website's URL groupings (`resources/`, `thinking/`, `research/`, `docs/`) don't appear in collection names. Those prefixes are presentation choices that live in the website's registry; items don't repeat them.
+- **Exclude URL navigation prefixes.** The website's URL groupings (`resources/`, `research/`, `docs/`) don't appear in collection names. Those prefixes are presentation choices that live in the website's registry; items don't repeat them.
 
 Examples:
 
@@ -81,17 +81,16 @@ Examples:
 | `resources/library/books/<slug>.md` | `books` |
 | `resources/library/papers/<slug>.md` | `papers` |
 | `resources/library/publications/<slug>.md` | `publications` |
-| `thinking/essays/<slug>.md` | `essays` |
+| `journal/<slug>.md` | `journal` |
 | `research/observations/<slug>.md` | `observations` |
 | `research/insights/<slug>.md` | `insights` |
 | `research/hypotheses/<slug>.md` | `hypotheses` |
-| `research/reports/lightpapers/<slug>/<v>/<slug>.md` | `lightpapers` |
+| `resources/works/<slug>.md` (a report: `resources/works/<slug>/<v>/<slug>.md`) | `works` |
 | `docs/conventions/<slug>.md` | `conventions` |
 | `docs/conventions/naming/<slug>.md` | `conventions/naming` |
 | `docs/conventions/frontmatter/<slug>.md` | `conventions/frontmatter` |
 | `docs/schemas/<slug>.md` | `schemas` |
 | `docs/contributing/<slug>.md` | `contributing` |
-| `blog/<y>/<m>/<slug>.md` | `blog` |
 | `people/<slug>.md` | `people` |
 | `organizations/<slug>.md` | `organizations` |
 
@@ -99,11 +98,11 @@ Examples:
 
 Each collection has one template. Template names follow one rule:
 
-- **Singular, the kind of one item.** A book, an essay, a person, a doc, a glossary-item. The folder + URL + collection name stay plural; the template name describes one item.
+- **Singular, the kind of one item.** A book, a person, a doc, a glossary-item. The folder + URL + collection name stay plural; the template name describes one item.
 
 | Collection (plural) | Template (singular) |
 |---|---|
-| essays | essay |
+| journal | journal |
 | wiki | wiki-article |
 | glossary | glossary-item |
 | observations | observation |
@@ -114,9 +113,8 @@ Each collection has one template. Template names follow one rule:
 | publications | publication |
 | people | person |
 | organizations | organization |
-| blog | blog-post |
+| works | works |
 | conventions / schemas / contributing | doc |
-| lightpapers / whitepapers | lightpaper / whitepaper |
 
 Within a nested collection, sub-collections inherit the parent's template by default - naming and frontmatter under conventions both use `template: doc`.
 
@@ -146,7 +144,7 @@ The default is enough for most cases. Author a composed page when you want a han
 
 A few files are unique standalone pages, not part of a collection:
 
-- `thinking/manifesto.md` - `template: plain-page`. Renders at `/thinking/manifesto`.
+- `resources/works/manifesto.md` - `template: works`, `kind: manifesto`. Renders at `/resources/works/manifesto`; the short link `/manifesto` redirects to it.
 - `CONTRIBUTING.md` (repo root) - `template: plain-page`. Renders at `/contributing`.
 
 Both use the plain-page template. Site-specific framing (banners, CTAs, custom layout) is added via an overlay in the website repo.

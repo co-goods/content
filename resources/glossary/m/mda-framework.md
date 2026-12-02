@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: mda-framework
 title: MDA framework
@@ -16,7 +16,7 @@ relationships:
     - gamification-elements
     - gamification
     - dmc-framework
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-06-17

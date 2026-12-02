@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.1.0
+template_version: 1.3.0
 collection: glossary
 slug: private-goods
 title: Private goods
@@ -15,7 +15,7 @@ relationships:
     - public-goods
     - goods-theory
     - rival-goods
-status: active
+status: published
 stage: draft
 created: 2026-06-11
 updated: 2026-11-15

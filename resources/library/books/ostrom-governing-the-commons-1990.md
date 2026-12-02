@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: https://discord.com/channels/1241649853658824776/1562406937428238358/1576617797289640118
 slug: ostrom-governing-the-commons-1990
@@ -25,7 +25,7 @@ methodology: Comparative institutional analysis of long-running common-pool reso
 relevance: "The basis for how co-goods approaches governance: the finding that communities can govern shared resources themselves, and the eight design principles that make it work."
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-11-01
 tags:

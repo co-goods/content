@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: saito-slow-down-2024
@@ -26,7 +26,7 @@ methodology: ""
 relevance: "Connects degrowth with Marx's account of use value and the commons, and poses a challenge co-goods has to answer: the critique of branding as a source of artificial scarcity."
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-11-15
 tags:

@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: white-hat-gamification
 title: White-hat gamification
@@ -17,7 +17,7 @@ relationships:
     - gamification-elements
 sources:
   - chou-actionable-gamification-2015
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-11-15

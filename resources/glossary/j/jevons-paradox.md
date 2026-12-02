@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: jevons-paradox
 title: Jevons paradox
@@ -13,7 +13,7 @@ relevance: A caution for sustainability - efficiency alone can backfire; what ch
 relationships:
   related_terms:
     - sustainability
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-06-17

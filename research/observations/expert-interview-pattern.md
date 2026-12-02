@@ -1,6 +1,6 @@
 ---
 template: observation
-template_version: 1.0.0
+template_version: 1.1.0
 collection: observations
 slug: expert-interview-pattern
 title: Expert Interview Pattern - Long-Form Answers Cluster Around Coordination Mechanisms
@@ -9,8 +9,8 @@ authors:
 sources:
   - johnson-systems-thinking-2019
 year-of-observation: 2023
-status: active
-stage: published
+status: published
+stage: entry
 tags:
   - coordination
 related_observations:

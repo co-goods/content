@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: physical
 title: Physical
@@ -14,7 +14,7 @@ relationships:
   related_terms:
     - non-physical
     - digital
-status: active
+status: published
 stage: stub
 created: 2026-06-14
 updated: 2026-06-17

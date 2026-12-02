@@ -1,6 +1,6 @@
 ---
 template: publication
-template_version: 1.0.0
+template_version: 1.1.0
 collection: publications
 slug: nfx
 name: NFX
@@ -9,7 +9,7 @@ publisher: ""
 url: https://www.nfx.com/
 founded: ""
 description: Essays and guides published by the venture firm NFX, focused on network effects and marketplaces.
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-06-14
 ---
