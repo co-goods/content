@@ -8,8 +8,8 @@ type: word
 classes:
   - type: adjective
     definitions:
-      - Represented as discrete, encoded information (typically binary) — a way of representing and storing information, not a mode of existence. One kind of non-physical representation, as opposed to analog.
-relevance: Digital is one kind of non-physical — the co-goods system around a product isn't merely "digital".
+      - Represented as discrete, encoded information (typically binary) - a way of representing and storing information, not a mode of existence. One kind of non-physical representation, as opposed to analog.
+relevance: Digital is one kind of non-physical - the co-goods system around a product isn't merely "digital".
 relationships:
   related_terms:
     - non-physical

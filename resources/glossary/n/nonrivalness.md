@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - The property of a good that can be used by many people at once without depletion — the middle of the rivalry axis: sharing without subtraction.
+      - The property of a good that can be used by many people at once without depletion - the middle of the rivalry axis: sharing without subtraction.
 relevance: Lowers the cost of sharing; Co-Goods turns that into value through antirivalness.
 relationships:
   related_terms:

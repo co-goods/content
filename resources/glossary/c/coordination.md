@@ -23,4 +23,4 @@ updated: 2026-06-14
 
 # Coordination
 
-How distributed participants align their actions toward shared outcomes — protocols, conventions, signalling, feedback loops, and the structural conditions that make alignment possible without a central authority. In the co-goods model it's the work that turns scattered demand into something a maker can produce against.
+How distributed participants align their actions toward shared outcomes - protocols, conventions, signalling, feedback loops, and the structural conditions that make alignment possible without a central authority. In the co-goods model it's the work that turns scattered demand into something a maker can produce against.

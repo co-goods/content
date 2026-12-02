@@ -36,4 +36,4 @@ Placeholder external-author profile used to exercise the people template. Affili
 
 ## Notes
 
-External-author profile — affiliation `external-author`. Not claimed via the future Clerk-flow integration.
+External-author profile - affiliation `external-author`. Not claimed via the future Clerk-flow integration.

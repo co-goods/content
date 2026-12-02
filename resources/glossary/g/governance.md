@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - The structures and processes by which a group makes, legitimises, and enforces collective decisions — including over shared resources.
+      - The structures and processes by which a group makes, legitimises, and enforces collective decisions - including over shared resources.
 relationships:
   related_terms:
     - commons
@@ -21,4 +21,4 @@ updated: 2026-06-11
 
 # Governance
 
-How a community decides and enforces — who has a say, how rules are set and changed, how disputes resolve. Governance is what keeps a [[commons]] from degrading, and it's a live design question for any co-goods system that asks contributors to coordinate.
+How a community decides and enforces - who has a say, how rules are set and changed, how disputes resolve. Governance is what keeps a [[commons]] from degrading, and it's a live design question for any co-goods system that asks contributors to coordinate.

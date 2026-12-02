@@ -14,11 +14,11 @@ url: https://hbr.org/2016/07/how-to-create-an-exponential-mindset
 work_license: ""
 language: English
 open_access: false
-summary: Argues that thriving in a networked, digital economy takes an exponential mindset — leveraging networks and platforms — rather than a linear one.
+summary: Argues that thriving in a networked, digital economy takes an exponential mindset - leveraging networks and platforms - rather than a linear one.
 key_points:
   - Linear thinking adds; exponential thinking multiplies through networks.
   - The shift is from owning resources to orchestrating them.
-relevance: Names the cognitive shift — from linear ownership to networked leverage — that co-goods asks of operators and participants.
+relevance: Names the cognitive shift - from linear ownership to networked leverage - that co-goods asks of operators and participants.
 is-cited: false
 is-featured: true
 status: active
@@ -35,7 +35,7 @@ updated: 2026-06-14
 
 ## Overview
 
-Mark Bonchek (2016) contrasts a *linear* mindset — which adds, owns, and controls — with an *exponential* one that multiplies value by leveraging networks and platforms ([[network-effects|network effects]]). The piece is short and framing-level: a vocabulary for the mental shift the network economy demands.
+Mark Bonchek (2016) contrasts a *linear* mindset - which adds, owns, and controls - with an *exponential* one that multiplies value by leveraging networks and platforms ([[network-effects|network effects]]). The piece is short and framing-level: a vocabulary for the mental shift the network economy demands.
 
 ## Notes
 

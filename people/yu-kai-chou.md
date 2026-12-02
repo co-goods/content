@@ -14,7 +14,7 @@ expertise:
 sources_by_author:
   - chou-actionable-gamification-2015
 status: active
-relevance: His Octalysis framework maps the motivations behind sustained participation — directly relevant to designing engagement in co-goods systems.
+relevance: His Octalysis framework maps the motivations behind sustained participation - directly relevant to designing engagement in co-goods systems.
 created: 2026-06-14
 updated: 2026-06-14
 ---

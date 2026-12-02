@@ -46,4 +46,4 @@ Parker, Van Alstyne, and Choudary (2016) give the canonical account of platform 
 
 ## Notes
 
-The reference text for how platforms aggregate demand and compound through network effects — the dynamics co-goods reworks so that participation accrues to the many rather than the platform owner.
+The reference text for how platforms aggregate demand and compound through network effects - the dynamics co-goods reworks so that participation accrues to the many rather than the platform owner.

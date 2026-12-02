@@ -10,7 +10,7 @@ expanded_form: Dynamics, Mechanics, Components
 classes:
   - type: noun
     definitions:
-      - A gamification framework (the "gamification pyramid") of Dynamics (the big-picture aspects), Mechanics (the processes that drive action), and Components (the concrete elements like points, badges, and leaderboards) — Werbach & Hunter.
+      - A gamification framework (the "gamification pyramid") of Dynamics (the big-picture aspects), Mechanics (the processes that drive action), and Components (the concrete elements like points, badges, and leaderboards) - Werbach & Hunter.
 relationships:
   related_terms:
     - gamification-elements

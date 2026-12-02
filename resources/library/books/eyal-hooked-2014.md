@@ -14,12 +14,12 @@ isbn: ""
 language: English
 url: https://www.nirandfar.com/hooked/
 work_license: ""
-summary: The Hook model — trigger, action, variable reward, investment — for building products that form lasting user habits.
+summary: The Hook model - trigger, action, variable reward, investment - for building products that form lasting user habits.
 key_points:
   - "The four-step Hook: trigger, action, variable reward, investment."
   - Habits form when a product repeatedly resolves a need with decreasing friction.
   - Raises, but does not settle, the ethics of habit-forming design.
-relevance: The mechanics of engagement seen plainly — the playbook co-goods must understand in order to channel it toward value rather than extraction.
+relevance: The mechanics of engagement seen plainly - the playbook co-goods must understand in order to channel it toward value rather than extraction.
 is-cited: false
 is-featured: true
 status: active
@@ -35,7 +35,7 @@ updated: 2026-06-14
 
 ## Overview
 
-Nir Eyal's *Hooked* (2014) lays out the **Hook model** — *trigger → action → variable reward → investment* — as the loop by which products become habits. It is a clear, operational account of how [[engagement]] is engineered.
+Nir Eyal's *Hooked* (2014) lays out the **Hook model** - *trigger → action → variable reward → investment* - as the loop by which products become habits. It is a clear, operational account of how [[engagement]] is engineered.
 
 ## Notes
 

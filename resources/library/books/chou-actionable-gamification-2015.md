@@ -19,7 +19,7 @@ key_points:
   - The Octalysis framework organises motivation into eight core drives.
   - Distinguishes white-hat (empowering) from black-hat (urgent, compulsive) motivation.
   - Aims at designing for meaningful long-term engagement, not just rewards.
-relevance: A vocabulary for designing participation that empowers rather than extracts — directly useful for engagement in co-goods systems.
+relevance: A vocabulary for designing participation that empowers rather than extracts - directly useful for engagement in co-goods systems.
 is-cited: false
 is-featured: true
 status: active
@@ -41,4 +41,4 @@ Yu-kai Chou's *Actionable Gamification* (2015) sets out the **Octalysis** framew
 
 ## Notes
 
-A reference point for designing [[participation|Participation]] that empowers people rather than hooking them — the constructive counterpart to purely habit-forming design.
+A reference point for designing [[participation|Participation]] that empowers people rather than hooking them - the constructive counterpart to purely habit-forming design.

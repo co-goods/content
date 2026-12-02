@@ -9,7 +9,7 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - Worth created, delivered, captured, or destroyed by an activity or system — economic and beyond.
+      - Worth created, delivered, captured, or destroyed by an activity or system - economic and beyond.
 relationships:
   related_terms:
     - business-models
@@ -23,4 +23,4 @@ updated: 2026-06-11
 
 # Value
 
-Worth created, delivered, captured, or destroyed by an activity or system — not only financial. How value is *distributed* (held, shared, regenerated) is as central to the co-goods view as how it's produced — the line between extractive and [[regenerative-economics|regenerative]] models.
+Worth created, delivered, captured, or destroyed by an activity or system - not only financial. How value is *distributed* (held, shared, regenerated) is as central to the co-goods view as how it's produced - the line between extractive and [[regenerative-economics|regenerative]] models.

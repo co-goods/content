@@ -10,7 +10,7 @@ expanded_form: Mechanics, Dynamics, Aesthetics
 classes:
   - type: noun
     definitions:
-      - A game-design framework separating a game into Mechanics (rules and systems), Dynamics (the run-time behaviour those rules produce), and Aesthetics (the emotional responses evoked) — Hunicke, LeBlanc & Zubek.
+      - A game-design framework separating a game into Mechanics (rules and systems), Dynamics (the run-time behaviour those rules produce), and Aesthetics (the emotional responses evoked) - Hunicke, LeBlanc & Zubek.
 relationships:
   related_terms:
     - gamification-elements

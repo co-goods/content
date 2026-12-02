@@ -27,7 +27,7 @@ Brief abstract / executive summary.
 - {{version}} ({{date}}): initial draft.
 
 <!--
-Report schema (v1) — superseded; the per-type split (lightpaper, whitepaper, position-paper, model-paper) lands when content does.
+Report schema (v1) - superseded; the per-type split (lightpaper, whitepaper, position-paper, model-paper) lands when content does.
 
 - File location: `research/reports/<slug>/<version>/<slug>.md`
   Each report is a folder; each version a sub-folder.
@@ -41,7 +41,7 @@ Report schema (v1) — superseded; the per-type split (lightpaper, whitepaper, p
   this report.
 
 Assets live at `<version>/assets/<file>`. Markdown references them via
-`./assets/<file>` regardless of version — the build's cascading resolver
+`./assets/<file>` regardless of version - the build's cascading resolver
 walks backward through earlier versions to find unchanged assets. Each
 version's `assets/` folder contains only what's new or changed in that
 version.

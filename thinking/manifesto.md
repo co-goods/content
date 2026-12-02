@@ -16,7 +16,7 @@ updated: 2026-06-01
 refined through community contribution.*
 
 We are building Co-Goods as an open-innovation initiative: the protocol
-layer for goods that get better as more people use them together —
+layer for goods that get better as more people use them together -
 antirival goods, in the academic sense. Physical products designed and
 produced collectively, with a shared fabric of design, manufacturing, and
 value distribution.
@@ -39,14 +39,14 @@ matters, and how we plan to make it real.
 
 The tooling for community-led economic coordination has matured enough
 that physical-product networks can be governed transparently. The gap is
-in protocol design — the shared rules that let many brands, communities,
+in protocol design - the shared rules that let many brands, communities,
 and contributors co-good without locking themselves into one platform.
 
 ## How we work (placeholder)
 
 In the open. Every observation, insight, and hypothesis is published as
 we develop it. Essays argue our take; reports compile findings formally.
-Contributors welcome — see [how to contribute](/community/contributing).
+Contributors welcome - see [how to contribute](/community/contributing).
 
 ---
 

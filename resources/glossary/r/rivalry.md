@@ -11,8 +11,8 @@ aliases:
 classes:
   - type: noun
     definitions:
-      - In economics, the degree to which one person's use of a good subtracts from what is available to others — the axis running from rival (use subtracts) through nonrival (use is neutral) to antirival (use adds value).
-relevance: The consumption axis Co-Goods works on — taking goods that are rival at the unit level and wrapping them in nonrival and antirival systems.
+      - In economics, the degree to which one person's use of a good subtracts from what is available to others - the axis running from rival (use subtracts) through nonrival (use is neutral) to antirival (use adds value).
+relevance: The consumption axis Co-Goods works on - taking goods that are rival at the unit level and wrapping them in nonrival and antirival systems.
 relationships:
   related_terms:
     - rival-goods

@@ -20,12 +20,12 @@ work_license: ""
 language: English
 peer_reviewed: true
 open_access: false
-summary: Reframes sustainable business-model innovation around value uncaptured — the value that could be created or captured but isn't, across four forms (surplus, absence, missed, destroyed).
+summary: Reframes sustainable business-model innovation around value uncaptured - the value that could be created or captured but isn't, across four forms (surplus, absence, missed, destroyed).
 key_points:
   - "Four forms of value uncaptured: surplus, absence, missed, destroyed."
   - A practical lens for spotting sustainable business-model-innovation opportunities.
   - Validated across six product-service-system firms; 26 sources of value uncaptured identified across the product life cycle.
-relevance: A vocabulary for the value today's extractive, linear models leave on the table — the gap co-goods models aim to surface and redistribute.
+relevance: A vocabulary for the value today's extractive, linear models leave on the table - the gap co-goods models aim to surface and redistribute.
 is-cited: false
 is-featured: true
 status: active
@@ -47,13 +47,13 @@ updated: 2026-06-08
 
 Yang, Evans, Vladimirova, and Rana (2017) propose **value uncaptured** as a lens for sustainable business-model innovation: value that *could* be created or captured but currently isn't. They distinguish four forms:
 
-- **Value surplus** — value created but not required.
-- **Value absence** — value required but not created.
-- **Value missed** — value created and required, but not captured.
-- **Value destroyed** — negative outcomes and waste.
+- **Value surplus** - value created but not required.
+- **Value absence** - value required but not created.
+- **Value missed** - value created and required, but not captured.
+- **Value destroyed** - negative outcomes and waste.
 
 ## Notes
 
-Published in [[resources/library/publications/journal-of-cleaner-production|Journal of Cleaner Production]], vol. 140, pp. 1794–1804. DOI [10.1016/j.jclepro.2016.07.102](https://doi.org/10.1016/j.jclepro.2016.07.102). Linked, not hosted.
+Published in [[resources/library/publications/journal-of-cleaner-production|Journal of Cleaner Production]], vol. 140, pp. 1794-1804. DOI [10.1016/j.jclepro.2016.07.102](https://doi.org/10.1016/j.jclepro.2016.07.102). Linked, not hosted.
 
 Related wiki article: [[resources/wiki/value-uncaptured|Value uncaptured]].

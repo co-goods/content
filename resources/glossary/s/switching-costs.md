@@ -9,8 +9,8 @@ tag: true
 classes:
   - type: noun
     definitions:
-      - The costs a customer faces to move to a competitor — lost data, retraining, integration, lock-in — which let an incumbent hold customers and charge more. One of Hamilton Helmer's 7 Powers.
-relevance: A moat Co-Goods would rather earn through value than impose through lock-in — the opposite of trapping participants.
+      - The costs a customer faces to move to a competitor - lost data, retraining, integration, lock-in - which let an incumbent hold customers and charge more. One of Hamilton Helmer's 7 Powers.
+relevance: A moat Co-Goods would rather earn through value than impose through lock-in - the opposite of trapping participants.
 relationships:
   related_terms:
     - moat

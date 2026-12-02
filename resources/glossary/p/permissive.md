@@ -8,7 +8,7 @@ type: word
 classes:
   - type: adjective
     definitions:
-      - "(of a license) Granting broad rights to use, modify, and redistribute a work — including in closed or commercial works — with minimal conditions, typically only attribution."
+      - "(of a license) Granting broad rights to use, modify, and redistribute a work - including in closed or commercial works - with minimal conditions, typically only attribution."
 relationships:
   related_terms:
     - copyleft

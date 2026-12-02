@@ -23,4 +23,4 @@ updated: 2026-06-11
 
 # Economics
 
-The study of how people and societies produce, distribute, and consume value under scarcity. The co-goods premise is that the binding scarcity has shifted: in a world of [[abundance|abundant]] supply, it's demand that is scarce — which changes what good economic behaviour looks like.
+The study of how people and societies produce, distribute, and consume value under scarcity. The co-goods premise is that the binding scarcity has shifted: in a world of [[abundance|abundant]] supply, it's demand that is scarce - which changes what good economic behaviour looks like.

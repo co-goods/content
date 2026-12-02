@@ -30,19 +30,19 @@ Co-Goods adopts the DePalma Workshop Dictionary Schema (CC BY-SA 4.0) as the
 contract. Start with this minimal subset; grow into richer fields (comparisons,
 multiple grammatical classes, aliases, acronyms) as content matures.
 
-LOCATION — alphabetical letter-folders by slug's first letter:
+LOCATION - alphabetical letter-folders by slug's first letter:
   `resources/glossary/<a-z>/<slug>.md`  (e.g. resources/glossary/a/antirival.md)
   Non-alphabetic first char -> `_` folder. The URL stays flat:
   /resources/glossary/<slug> (the letter folder is a browse aid only).
 
 CAPABILITY FLAGS (declare ONLY when true; omit = false):
-  - tag: true    — usable as a content label; records reference it via `tags: [slug]`
+  - tag: true    - usable as a content label; records reference it via `tags: [slug]`
                    ("touches on / related to"). Surfaces a tagged-items listing.
-  - topic: true  — has a generated /topics/<slug> hub; records reference it via
-                   `topics: [slug]` ("is about" — primary subject). Topic anchors
+  - topic: true  - has a generated /topics/<slug> hub; records reference it via
+                   `topics: [slug]` ("is about" - primary subject). Topic anchors
                    should use ESTABLISHED vocabulary; Co-Goods's
                    own coined concepts are terms surfaced WITHIN topics, not topics.
-  (keyword is a DB-era / internal concern — NOT authored in this public repo.)
+  (keyword is a DB-era / internal concern - NOT authored in this public repo.)
 
 CORE FIELDS:
   - slug: bare kebab-case, BASE FORM (e.g. `co-goods`, not `co-goodsing`)
@@ -64,9 +64,9 @@ CORE FIELDS:
 
   - relationships.related_terms: slugs of related glossary concepts (one list;
     folds in what used to be a tag's `related_tags`). Each must resolve to a
-    glossary entry (hard build-enforcement — no dangling concept edges).
+    glossary entry (hard build-enforcement - no dangling concept edges).
 
-LINKING: concepts (glossary anchors) are linked BARE — `[[antirival-goods]]` (Obsidian
+LINKING: concepts (glossary anchors) are linked BARE - `[[antirival-goods]]` (Obsidian
   resolves by filename regardless of letter-folder; the site routes bare -> topic
   hub if topic:true, else the glossary entry). Everything else stays qualified
   (`[[thinking/essays/…]]`, `[[people/…]]`). See docs/conventions/wikilinks.md.

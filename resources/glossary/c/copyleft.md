@@ -8,7 +8,7 @@ type: word
 classes:
   - type: noun
     definitions:
-      - A licensing approach that grants broad rights to use and adapt a work on the condition that derivative works are released under the same license — keeping the work and everything built on it open.
+      - A licensing approach that grants broad rights to use and adapt a work on the condition that derivative works are released under the same license - keeping the work and everything built on it open.
 relationships:
   related_terms:
     - share-alike

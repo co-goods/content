@@ -10,7 +10,7 @@ aliases:
 classes:
   - type: adjective
     definitions:
-      - Not consisting of matter — existing as information, relationship, or representation rather than as a physical object. The true complement of physical; digital is one kind of non-physical.
+      - Not consisting of matter - existing as information, relationship, or representation rather than as a physical object. The true complement of physical; digital is one kind of non-physical.
 relevance: Where most of the shareable, compounding value in a co-good lives.
 relationships:
   related_terms:
