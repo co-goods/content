@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: https://discord.com/channels/1241649853658824776/1562406937428238358/1576610988558520402
 slug: doctorow-enshittification-2025
@@ -23,7 +23,7 @@ methodology: ""
 relevance: The clearest account of how platforms turn on the people they serve. It sets out the extractive pattern that co-goods positions itself against, and the constraints that keep a platform aligned with its users.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-10-18
 tags:

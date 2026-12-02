@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: network-effects
 title: Network effects
@@ -20,7 +20,7 @@ relationships:
     - nonrival-goods
     - sharing-economy
     - coordination
-status: active
+status: published
 stage: draft
 created: 2025-11-23
 updated: 2026-06-17

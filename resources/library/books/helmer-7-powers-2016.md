@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: helmer-7-powers-2016
@@ -22,7 +22,7 @@ key_points:
 relevance: A rigorous taxonomy of defensibility - including network economies - that sharpens how co-goods could build moats that benefit participants rather than extract from them.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

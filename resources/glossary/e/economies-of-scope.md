@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: economies-of-scope
 title: Economies of scope
@@ -13,7 +13,7 @@ classes:
 relationships:
   related_terms:
     - scale-economies
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-06-17

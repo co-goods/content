@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.1.0
+template_version: 1.3.0
 collection: glossary
 slug: co-goods
 title: Co-Goods
@@ -26,7 +26,7 @@ relationships:
     - sharing-economy
     - regenerative-economics
     - demand-coordination
-status: active
+status: published
 stage: draft
 created: 2025-11-27
 updated: 2026-06-11

@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: w-w-norton
 name: W. W. Norton & Company
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Employee-owned American trade and academic publisher.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

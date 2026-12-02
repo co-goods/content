@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: ritchie-not-the-end-of-the-world-2024
@@ -25,7 +25,7 @@ methodology: Data analysis drawing on Our World in Data, where Ritchie is a lead
 relevance: The strongest data-based case that economies can cut emissions while growing, including consumption-based accounting. It is the counterweight to the degrowth sources in this library.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-11-15
 tags:

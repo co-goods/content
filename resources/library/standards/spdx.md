@@ -1,6 +1,6 @@
 ---
 template: standard
-template_version: 1.0.0
+template_version: 1.1.0
 collection: standards
 slug: spdx
 serial: l-00001
@@ -18,7 +18,7 @@ key_points:
   - "The SPDX License List - the identifier data we actually use - is published separately under [[license:CC0-1.0]], so the identifiers are free to reference and build on."
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-03
 created: 2026-06-03

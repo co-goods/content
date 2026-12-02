@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: geoffrey-parker
 name: Geoffrey Parker
-affiliation: external-author
+roles:
+  - author
 institution: Dartmouth College; MIT Initiative on the Digital Economy
 bio: Professor of engineering and economist; co-developer of two-sided-market theory and co-author of Platform Revolution.
 expertise:
@@ -13,7 +14,7 @@ expertise:
   - network effects
 sources_by_author:
   - parker-platform-revolution-2016
-status: active
+status: published
 relevance: His foundational work on two-sided markets formalises the network-effects dynamics co-goods relies on.
 created: 2026-06-14
 updated: 2026-06-14

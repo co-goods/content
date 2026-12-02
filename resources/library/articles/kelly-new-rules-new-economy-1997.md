@@ -1,6 +1,6 @@
 ---
 template: article
-template_version: 1.0.0
+template_version: 1.1.0
 collection: articles
 discord: ""
 slug: kelly-new-rules-new-economy-1997
@@ -22,7 +22,7 @@ key_points:
 relevance: A prescient articulation of network effects, increasing returns, and abundance - foundational to the co-goods worldview.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

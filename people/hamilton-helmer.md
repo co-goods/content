@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: hamilton-helmer
 name: Hamilton Helmer
-affiliation: external-author
+roles:
+  - author
 institution: Strategy Capital; Deep Strategy
 bio: Investor, strategist, and teacher; developer of the 7 Powers framework of competitive advantage.
 expertise:
@@ -13,7 +14,7 @@ expertise:
   - investing
 sources_by_author:
   - helmer-7-powers-2016
-status: active
+status: published
 relevance: His 7 Powers framework is a rigorous account of the moats co-goods aim to build - including network economies.
 created: 2026-06-14
 updated: 2026-06-14

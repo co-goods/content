@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: wicked-problem
 title: Wicked problem
@@ -15,7 +15,7 @@ classes:
 relevance: The problems Co-Goods takes on - sustainability, coordination - are wicked, which is why the approach favours open, evolving, many-hands methods.
 relationships:
   related_terms: []
-status: active
+status: published
 stage: stub
 created: 2026-06-14
 updated: 2026-06-17

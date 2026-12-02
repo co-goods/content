@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: miying-yang
 name: Miying Yang
-affiliation: external-author
+roles:
+  - author
 institution: University of Cambridge, Institute for Manufacturing
 bio: Researcher in sustainable business models and value analysis; developed the Sustainable Value Analysis Tool (SVAT).
 expertise:
@@ -13,7 +14,7 @@ expertise:
 website: ""
 sources_by_author:
   - yang-value-uncaptured-2017
-status: active
+status: published
 relevance: Lead author of the value-uncaptured framework the project draws on.
 created: 2026-06-09
 updated: 2026-06-09

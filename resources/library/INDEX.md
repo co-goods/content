@@ -1,7 +1,7 @@
 ---
 slug: library-index
 type: index
-status: active
+status: published
 created: 2026-05-19
 updated: 2026-12-02
 ---

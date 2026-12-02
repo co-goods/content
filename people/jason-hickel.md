@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: jason-hickel
 name: Jason Hickel
-affiliation: external-author
+roles:
+  - author
 institution: Institute of Environmental Science and Technology, Autonomous University of Barcelona (ICTA-UAB)
 bio: Economic anthropologist and leading scholar of degrowth, global inequality, and political ecology; author of Less is More and The Divide.
 expertise:
@@ -16,7 +17,7 @@ expertise:
 website: https://www.jasonhickel.org/
 sources_by_author:
   - hickel-less-is-more-2020
-status: active
+status: published
 relevance: The best-known advocate of degrowth. His case for ending planned obsolescence, shifting from ownership to usership and restoring the commons overlaps with what co-goods aims for.
 created: 2026-11-01
 updated: 2026-12-02

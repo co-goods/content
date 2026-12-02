@@ -1,16 +1,17 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: hannah-ritchie
 name: Hannah Ritchie
-affiliation: external-author
+roles:
+  - author
 institution: "University of Oxford; Our World in Data"
 bio: Data scientist and deputy editor of Our World in Data, author of Not the End of the World.
 expertise: []
 sources_by_author:
   - ritchie-not-the-end-of-the-world-2024
-status: active
+status: published
 relevance: Her data on decoupling, including consumption-based accounting, is the strongest counterweight to the degrowth position in the co-goods library.
 created: 2026-11-15
 updated: 2026-12-02

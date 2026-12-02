@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: https://discord.com/channels/1241649853658824776/1562406937428238358/1566411890521940152
 slug: raworth-doughnut-economics-2017
@@ -24,7 +24,7 @@ methodology: ""
 relevance: "Sets the goal co-goods works toward: an economy that is regenerative and distributive by design and does not depend on growth. Co-goods applies that goal to products."
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-11-01
 tags:

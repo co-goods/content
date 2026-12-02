@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: eyal-hooked-2014
@@ -22,7 +22,7 @@ key_points:
 relevance: The mechanics of engagement seen plainly - the playbook co-goods must understand in order to channel it toward value rather than extraction.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: cory-doctorow
 name: Cory Doctorow
-affiliation: external-author
+roles:
+  - author
 institution: Electronic Frontier Foundation (special advisor)
 bio: Science-fiction author, journalist, and activist who coined the term "enshittification" for the decay of digital platforms.
 expertise:
@@ -16,7 +17,7 @@ expertise:
 website: https://craphound.com/
 sources_by_author:
   - doctorow-enshittification-2025
-status: active
+status: published
 relevance: Coined "enshittification" and anatomised the platform-decay pattern co-goods is built to resist. His account of how the erosion of competition, regulation, interoperability, and labour lets platforms extract from everyone maps onto the extraction-versus-regeneration axis at the centre of co-goods.
 created: 2026-10-18
 updated: 2026-11-15

@@ -1,6 +1,6 @@
 ---
 template: article
-template_version: 1.0.0
+template_version: 1.1.0
 collection: articles
 discord: ""
 slug: currier-network-effects-bible
@@ -22,7 +22,7 @@ key_points:
 relevance: A current, practical map of network-effect types - the dynamics co-goods reconfigure so that the moat benefits participants, not only owners.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

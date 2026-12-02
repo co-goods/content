@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: gamification-elements
 title: Gamification elements
@@ -19,7 +19,7 @@ relationships:
     - engagement
     - white-hat-gamification
     - black-hat-gamification
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-06-17

@@ -1,17 +1,18 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: pontus-karlsson
 name: Pontus Karlsson
-affiliation: co-goods-team
+roles:
+  - team-member
 role: Project Lead
 email: ""
 github: pontuskarlsson
 bio: Project lead for the co-goods research initiative
 expertise: []
 tags: []
-status: active
+status: published
 created: 2025-11-11T19:03
 updated: 2026-05-19T20:54
 ---

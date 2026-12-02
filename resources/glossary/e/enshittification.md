@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 discord: https://discord.com/channels/1241649853658824776/1562406931426054206/1576611562175598784
 slug: enshittification
@@ -24,7 +24,7 @@ relationships:
 relevance: The sharpest statement of the extractive platform pattern co-goods positions against, and the reason the model aligns the platform with the demand side rather than the supply side.
 sources:
   - doctorow-enshittification-2025
-status: active
+status: published
 stage: entry
 created: 2026-10-18
 updated: 2026-12-02

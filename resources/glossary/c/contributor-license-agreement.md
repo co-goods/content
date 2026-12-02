@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.1.0
+template_version: 1.3.0
 collection: glossary
 slug: contributor-license-agreement
 title: Contributor License Agreement
@@ -14,7 +14,7 @@ relationships:
   related_terms:
     - developer-certificate-of-origin
     - license
-status: active
+status: published
 stage: draft
 created: 2026-05-30
 updated: 2026-05-30

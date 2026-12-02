@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: kohei-saito
 name: Kohei Saito
-affiliation: external-author
+roles:
+  - author
 institution: University of Tokyo
 bio: Japanese philosopher and Marx scholar, born 1987, whose reading of Marx's late ecological writings underpins his case for "degrowth communism".
 expertise:
@@ -14,7 +15,7 @@ expertise:
   - ecosocialism
 sources_by_author:
   - saito-slow-down-2024
-status: active
+status: published
 relevance: Saito connects Marx and degrowth. His use value economy, radical abundance through commons, and democratised production describe much of what co-goods sets out to build, while his critique of branding as artificial scarcity is a challenge co-goods has to answer.
 created: 2026-11-15
 updated: 2026-11-15

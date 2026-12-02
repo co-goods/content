@@ -1,6 +1,6 @@
 ---
 template: wiki-article
-template_version: 1.0.0
+template_version: 1.1.0
 collection: wiki
 discord: https://discord.com/channels/1241649853658824776/1513213190903697601
 slug: network-effects
@@ -13,7 +13,7 @@ topics:
   - network-effects
 related:
   - resources/wiki/network-coordination
-status: active
+status: published
 stage: stub
 created: 2026-06-08
 updated: 2026-06-08

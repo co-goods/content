@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: rival-goods
 title: Rival goods
@@ -20,7 +20,7 @@ relationships:
     - antirival-goods
     - goods-theory
     - private-goods
-status: active
+status: published
 stage: draft
 created: 2026-06-11
 updated: 2026-06-14

@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: elsevier
 name: Elsevier
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Global academic publisher of scientific, technical, and medical journals and books.
 relevance: ""
-status: active
+status: published
 created: 2026-06-09
 updated: 2026-12-02
 ---

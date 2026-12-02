@@ -1,6 +1,6 @@
 ---
 template: publication
-template_version: 1.0.0
+template_version: 1.1.0
 collection: publications
 slug: harvard-business-review
 name: Harvard Business Review
@@ -9,7 +9,7 @@ publisher: harvard-business-publishing
 url: https://hbr.org/
 founded: 1922
 description: Management magazine covering leadership, strategy, and organisations.
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-06-14
 ---

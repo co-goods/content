@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: conde-nast
 name: Condé Nast
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Global media company; publisher of Wired and other magazines.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

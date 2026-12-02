@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: astra-house
 name: "Astra House"
@@ -13,7 +13,7 @@ location: New York, United States
 people: []
 description: Publisher of the US edition of Slow Down.
 relevance: ""
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-12-02
 created: 2026-12-02

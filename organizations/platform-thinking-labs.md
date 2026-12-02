@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: platform-thinking-labs
 name: Platform Thinking Labs
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Sangeet Paul Choudary's platform-strategy research practice and self-publishing imprint.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

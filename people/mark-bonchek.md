@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: mark-bonchek
 name: Mark Bonchek
-affiliation: external-author
+roles:
+  - author
 institution: Shift Thinking
 bio: Advisor and writer on network-era strategy and mental models for the digital economy.
 expertise:
@@ -13,7 +14,7 @@ expertise:
   - digital transformation
 sources_by_author:
   - bonchek-exponential-mindset-2016
-status: active
+status: published
 relevance: His exponential / network-era framing names the shift in thinking co-goods asks of operators and participants.
 created: 2026-06-14
 updated: 2026-06-14

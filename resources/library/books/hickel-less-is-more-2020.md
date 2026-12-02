@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: https://discord.com/channels/1241649853658824776/1562406937428238358/1566422655677108285
 slug: hickel-less-is-more-2020
@@ -26,7 +26,7 @@ methodology: ""
 relevance: The standard introduction to degrowth. Several of its pathways (ending planned obsolescence, moving from ownership to usership, restoring the commons) overlap with what co-goods aims for.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: johan-sigurdson
 added: 2026-11-01
 tags:

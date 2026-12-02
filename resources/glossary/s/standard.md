@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.1.0
+template_version: 1.3.0
 collection: glossary
 slug: standard
 title: Standard
@@ -14,7 +14,7 @@ relationships:
   related_terms:
     - coordination
     - governance
-status: active
+status: published
 stage: stub
 created: 2026-06-11
 updated: 2026-06-11

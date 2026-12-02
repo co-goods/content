@@ -1,6 +1,6 @@
 ---
 template: glossary-item
-template_version: 1.2.0
+template_version: 1.3.0
 collection: glossary
 slug: switching-costs
 title: Switching costs
@@ -14,7 +14,7 @@ relevance: A moat Co-Goods would rather earn through value than impose through l
 relationships:
   related_terms:
     - moat
-status: active
+status: published
 stage: stub
 created: 2026-06-17
 updated: 2026-06-17

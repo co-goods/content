@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: kevin-carson
 name: Kevin Carson
-affiliation: external-author
+roles:
+  - author
 institution: Center for a Stateless Society
 bio: American mutualist writer and theorist of decentralised production, whose work argues that cheap tools, open designs, and networks make the large corporation obsolete.
 expertise:
@@ -15,7 +16,7 @@ expertise:
 website: https://kevinacarson.org/
 sources_by_author:
   - carson-homebrew-industrial-revolution-2010
-status: active
+status: published
 relevance: His account of supply-push mass production and of low-overhead, networked, small-scale making is the closest existing statement of what co-goods is building.
 created: 2026-11-15
 updated: 2026-11-15

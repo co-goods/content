@@ -1,6 +1,6 @@
 ---
 template: organization
-template_version: 0.1.0
+template_version: 0.2.0
 collection: organizations
 slug: octalysis-media
 name: Octalysis Media
@@ -13,7 +13,7 @@ location: ""
 people: []
 description: Independent imprint through which Yu-kai Chou publishes his work on gamification and human-focused design.
 relevance: ""
-status: active
+status: published
 created: 2026-06-14
 updated: 2026-12-02
 ---

@@ -1,6 +1,6 @@
 ---
 template: book
-template_version: 1.0.0
+template_version: 1.1.0
 collection: books
 discord: ""
 slug: chou-actionable-gamification-2015
@@ -22,7 +22,7 @@ key_points:
 relevance: A vocabulary for designing participation that empowers rather than extracts - directly useful for engagement in co-goods systems.
 is-cited: false
 is-featured: true
-status: active
+status: published
 added-by: pontus-karlsson
 added: 2026-06-14
 tags:

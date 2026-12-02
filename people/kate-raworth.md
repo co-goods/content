@@ -1,10 +1,11 @@
 ---
 template: person
-template_version: 1.0.0
+template_version: 2.0.0
 collection: people
 slug: kate-raworth
 name: Kate Raworth
-affiliation: external-author
+roles:
+  - author
 institution: University of Oxford, Environmental Change Institute (senior teaching fellow); Amsterdam University of Applied Sciences (professor of practice); Doughnut Economics Action Lab (co-founder)
 bio: Economist and author of Doughnut Economics, who reframed the goal of economics as meeting the needs of all people within the means of the living planet.
 expertise:
@@ -16,7 +17,7 @@ expertise:
 website: https://kateraworth.com/
 sources_by_author:
   - raworth-doughnut-economics-2017
-status: active
+status: published
 relevance: Her Doughnut, a safe and just space between a social foundation and an ecological ceiling, names the goal co-goods works toward.
 created: 2026-11-01
 updated: 2026-12-02
