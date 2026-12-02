@@ -70,6 +70,9 @@ and a template disagree, say so in #docs and the newer one wins.
 - Link only to records that exist in the repository. An unresolved link fails the
   build. If the target is still a draft, write the name in plain text until it
   ships.
+- A licence named in a record's text is written `[[license:<SPDX-id>]]`, which the
+  site shows as a chip. Where it applies and where it does not:
+  [[docs/licensing/licensing|Licensing]].
 - External links: the publisher's page, the author's page, a DOI. Prefer the
   stable one. Write the URL in a markdown link with the site's name as text.
 
