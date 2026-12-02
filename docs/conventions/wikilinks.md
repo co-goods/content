@@ -35,9 +35,12 @@ For non-concept targets (essays, library items, people, research, wiki articles,
 [[research/observations/weekend-readership-spike]]
 [[thinking/essays/on-collaboration]]
 [[people/jane-doe]]
+[[organizations/cambridge-university-press]]
 ```
 
 The path uses the URL navigation prefix (`resources/`, `thinking/`, `research/`, `docs/`) - wikilinks are about *where on the site* you're pointing.
+
+An organisation, a publisher included, is always linked as `[[organizations/<slug>]]`, never by a path under the library. The website decides where a publisher's page is shown.
 
 ## Custom display text
 
