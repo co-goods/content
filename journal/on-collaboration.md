@@ -1,9 +1,10 @@
 ---
-template: essay
+template: journal
 template_version: 1.0.0
-collection: essays
+collection: journal
 slug: on-collaboration
 title: On Collaboration
+kind: essay
 authors:
   - jane-doe
 summary: A POV piece on why collaboration outperforms central direction at certain scales - placeholder content.
@@ -11,7 +12,7 @@ tags:
   - coordination
   - sharing-economy
 publishedAt: 2026-05-21
-status: active
+status: published
 stage: draft
 example: true
 created: 2026-05-21

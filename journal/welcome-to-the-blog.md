@@ -1,9 +1,10 @@
 ---
-template: blog-post
+template: journal
 template_version: 1.0.0
-collection: blog
+collection: journal
 slug: welcome-to-the-blog
 title: Welcome to the Co-Goods Blog
+kind: post
 authors:
   - jane-doe
 publishedAt: 2026-05-21
@@ -11,8 +12,8 @@ tags:
   - coordination
 summary: First post in the example blog - placeholder content used to exercise the blog template and the year/month folder pattern.
 coverImage: ""
-status: active
-stage: published
+status: published
+stage: entry
 example: true
 created: 2026-05-21
 updated: 2026-05-21T17:53
@@ -20,11 +21,11 @@ updated: 2026-05-21T17:53
 
 # Welcome to the Co-Goods Blog
 
-Placeholder first blog post used to exercise the blog template. Filed under `blog/2026/05/` (year/month folders for human navigation), surfaces at `/blog/welcome-to-the-blog` (URL flattened, per the routing convention).
+Placeholder first blog post used to exercise the blog template. Filed under `journal/`, surfaces at `/journal/welcome-to-the-blog`.
 
 ## What's on the blog
 
-Time-stamped narrative about the project - research updates, community moments, decisions worth flagging. Distinct from [[resources/wiki/network-coordination|wiki articles]] (neutral, encyclopedic) and [[thinking/essays/on-collaboration|essays]] (POV, authored arguments).
+Time-stamped narrative about the project - research updates, community moments, decisions worth flagging. Distinct from [[resources/wiki/network-coordination|wiki articles]] (neutral, encyclopedic) and [[journal/on-collaboration|essays]] (POV, authored arguments).
 
 ## Recent thinking
 
