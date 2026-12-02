@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: licensing
 slug: licensing
 title: "Licensing"
 description: "How content here is licensed, how to set a different license on an item or media, and how we treat works we only reference."
 order: 10
-status: active
+status: published
 stage: draft
 created: 2026-05-30
 updated: 2026-05-30
@@ -18,21 +18,21 @@ How content on this site is licensed, how to declare a different license on a sp
 
 Licensing here isn't one-size-fits-all - different kinds of material carry different licenses, on purpose:
 
-- **The knowledge we write** - wiki, glossary, essays, research - is a shared commons, licensed so it stays open.
+- **The knowledge we write** - wiki, glossary, journal, research - is a shared commons, licensed so it stays open.
 - **Media** (images, video) carries its own license, independent of the text around it.
 - **Works we only reference** (books, papers, and so on in the library) keep their own rights - we don't relicense them.
 - **Code** is licensed separately from content.
 
 ## The default: CC BY-SA 4.0
 
-Original first-party content - the prose we author: wiki articles, glossary entries, essays, research - defaults to the **Creative Commons Attribution-ShareAlike 4.0 International** license (CC BY-SA 4.0).
+Original first-party content - the prose we author: wiki articles, glossary entries, journal pieces, research - defaults to the **Creative Commons Attribution-ShareAlike 4.0 International** license (CC BY-SA 4.0).
 
 The default is stated once - in the repository's `LICENSE` and the site footer - so you don't repeat it on every file. Share-alike means anyone may reuse and adapt the work, including commercially, as long as they credit it and license their adaptation under the same terms. That's what keeps the commons a commons.
 
 ## Per-collection notes
 
 - **Wiki, glossary, research** - CC BY-SA 4.0. These are the shared reference layer; share-alike is the point.
-- **Essays / thinking** - default to CC BY-SA 4.0, but because these are points of view (sometimes from guest authors), an individual essay may carry its own license via the override below.
+- **Journal** - default to CC BY-SA 4.0, but because these are points of view (sometimes from guest authors), an individual piece may carry its own license via the override below.
 
 ## Overriding the default on one item
 

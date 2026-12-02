@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: guides
 slug: adding-a-glossary-entry
 title: "Adding a glossary entry"
 description: "How to add a word, a term or a comparison to the glossary: start minimal, and let the rest be earned."
 order: 30
-status: active
+status: published
 stage: draft
 created: 2026-12-01
 updated: 2026-12-01

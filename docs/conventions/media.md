@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: media
 title: "Images and video"
 description: "How to add images and video, where assets live, and how attribution and licensing work."
 order: 100
-status: active
+status: published
 stage: draft
 created: 2026-05-28
 updated: 2026-05-28

@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: frontmatter
 title: "Frontmatter contract"
 description: "The universal frontmatter contract every authored file carries."
 order: 60
-status: active
+status: published
 stage: draft
 ---
 
@@ -33,7 +33,7 @@ That's the universal contract. Every item, in every collection, carries these fo
 
 The name of the schema/template this item follows. Singular entity name:
 
-- `essay`, `wiki-article`, `glossary-item`, `book`, `paper`, `publication`, `organization`, `observation`, `insight`, `hypothesis`, `person`, `blog-post`, `doc`, `lightpaper`, `whitepaper`, …
+- `journal`, `works`, `wiki-article`, `glossary-item`, `book`, `paper`, `article`, `standard`, `publication`, `organization`, `observation`, `insight`, `hypothesis`, `person`, `doc`, …
 
 Matches the template filename `templates/template-<entity>-v<version>.md`.
 
@@ -47,7 +47,7 @@ This is a back-reference - the renderer uses it to dispatch on version; migratio
 
 The collection this item belongs to. Matches a registered collection in the website's registry.
 
-For flat collections, just the leaf: `essays`, `books`, `papers`, `wiki`, `people`, `glossary`, …
+For flat collections, just the leaf: `journal`, `books`, `papers`, `wiki`, `people`, `glossary`, …
 
 For sub-collections of a nested collection, the full path: `conventions/naming`, `conventions/frontmatter`, …
 
@@ -65,9 +65,9 @@ Each template defines additional required and optional fields specific to its co
 
 Examples of per-template fields:
 
-- **Essay**: `authors`, `summary`, `tags`, `publishedAt`, `status`, `stage`, …
+- **Journal**: `kind`, `authors`, `summary`, `tags`, `publishedAt`, `status`, `stage`, …
 - **Book**: `authors`, `year`, `publisher`, `isbn`, `language`, …
-- **Person**: `name`, `affiliation`, `bio`, `github`, `email`, `expertise`, …
+- **Person**: `name`, `roles`, `bio`, `github`, `email`, `expertise`, …
 - **Insight**: `authors`, `observations`, `sources`, `tags`, `key_findings`, `implications`, …
 - **Doc**: `description`, `order`, …
 
@@ -97,13 +97,13 @@ Unresolved or wrong-flagged references fail the build (hard enforcement). See [[
 
 ### `summary:`
 
-A one- or two-sentence summary used in listings, search results, and as a meta description. Common on essays, insights, observations, hypotheses, wiki articles, library entries.
+A one- or two-sentence summary used in listings, search results, and as a meta description. Common on journal pieces, insights, observations, hypotheses, wiki articles, library entries.
 
 ### `relevance:` and `related:` - data in the frontmatter, not the body
 
 Both live in the **YAML frontmatter** and are **rendered by the website** - there is **no hand-written `## Relevance to Co-Goods` or `## Related` section in the body**. The frontmatter is the single source of truth (and the graph/card data); a body section would just duplicate it.
 
-- **`relevance:`** - a short statement of *why this node matters to us* (its relevance to Co-Goods). Use it on nodes we **reference or describe** (library entries, people, organisations) and on concept nodes (wiki) - not on our own first-party content (essays, research, blog), where the relevance is implicit. The site renders it through the markdown pipeline under a "Relevance to Co-Goods" heading, so it may use light emphasis. Keep it to one or two sentences, 40 words at most:
+- **`relevance:`** - a short statement of *why this node matters to us* (its relevance to Co-Goods). Use it on nodes we **reference or describe** (library entries, people, organisations) and on concept nodes (wiki) - not on our own first-party content (journal, research, works), where the relevance is implicit. The site renders it through the markdown pipeline under a "Relevance to Co-Goods" heading, so it may use light emphasis. Keep it to one or two sentences, 40 words at most:
 
   ```yaml
   relevance: How to harness network effects as a force *for* a commons, not a moat for extraction.
@@ -119,20 +119,61 @@ Both live in the **YAML frontmatter** and are **rendered by the website** - ther
 
 ### `status:` and `stage:`
 
-Two independent flags: `status:` controls **visibility**, `stage:` controls **maturity**.
+Two independent fields: `status:` controls **visibility**, `stage:` controls **maturity**.
 
 ```yaml
-status: active     # active | inactive - is the item on the site at all?
-stage: draft       # stub | draft | entry: how mature is it?
+status: published   # unpublished | published | archived
+stage: draft        # stub | draft | entry
 ```
+
+`status`:
+
+- **`published`** - the record is on the site.
+- **`unpublished`** - the record is in the repository but not on the site.
+- **`archived`** - the record was withdrawn. It keeps a short page saying so, so links to it do not break.
 
 The maturity ladder is **`stub → draft → entry`**:
 
-- **`stub`** - a placeholder: the *intention* or outline of a page, before it has real content. Use it to stake out a doc that's coming.
+- **`stub`** - a placeholder: the *intention* or outline of a page, before it has real content. The site shows that help is wanted.
 - **`draft`** - real work-in-progress. The website renders a visible "Draft - work in progress" banner.
-- **`entry`** - complete; no banner. (Older records may still say `published`, which means the same.)
+- **`entry`** - complete; no banner.
 
-Visibility is separate: `status: inactive` keeps an item off the site regardless of stage. Cross-collection convention; check each template's notes for specifics.
+The two are separate: `status: unpublished` keeps a record off the site whatever its stage.
+
+### `listed: false`
+
+A record that is published but should stay out of navigation, listings and search carries `listed: false`. It is still reachable by its URL. Leave the field out everywhere else; it is in no template.
+
+### `roles:`
+
+On people and organisations: a list saying in what capacity the record appears.
+
+- A person: `team-member` (works on Co-Goods: research, writing, review or other contributions) and `author` (has works in the library). A person can have both.
+- An organisation: `publisher` when it publishes.
+
+Add a role when a real case needs it, not before.
+
+### `contributors:`
+
+A list of people slugs for a record several people worked on, beside `authors` or `added-by`. Optional.
+
+```yaml
+contributors:
+  - johan-sigurdson
+```
+
+### `redirect_from:`
+
+When a record is renamed, list its old slugs here and the site redirects them. Optional, and in no template: add it only on a rename.
+
+```yaml
+redirect_from:
+  - old-slug
+```
+
+### `audiences:`
+
+Reserved. The name is kept for a later field saying who a record is written for. Do not use it yet.
 
 ### `example: true`
 
@@ -269,7 +310,7 @@ summary: "Patterns and mechanisms by which distributed participants align their 
 tags:
   - coordination
   - network-effects
-status: active
+status: published
 stage: draft
 ---
 
@@ -297,7 +338,7 @@ sources:
 tags:
   - coordination
   - network-effects
-status: active
+status: published
 stage: draft
 ---
 

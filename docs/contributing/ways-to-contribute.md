@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: contributing
 slug: ways-to-contribute
 title: "Ways to contribute"
 description: "The way in: what you can bring, who asks for it, and where to start."
 order: 10
-status: active
+status: published
 stage: stub
 created: 2026-12-01
 updated: 2026-12-01

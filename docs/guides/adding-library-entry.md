@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: guides
 slug: adding-library-entry
 title: "Adding a library entry"
 description: "How to add a book or paper to the library, with its publisher and publication."
 order: 40
-status: active
+status: published
 stage: draft
 created: 2026-05-21
 updated: 2026-12-01
@@ -22,7 +22,7 @@ The library has a hard rule: **in the repo = has a serial**. So every book or pa
 
 Promote an item when:
 
-- It's about to be cited in an observation, insight, or essay.
+- It's about to be cited in an observation, an insight, or a journal piece.
 - It's an editorial pick for the public library page.
 - It's a foundational reference you want to preserve in the canon, even before citation.
 
@@ -30,8 +30,8 @@ Promote an item when:
 
 There's no single library template. Pick by entity:
 
-- A **book** → `templates/template-book-v1.0.0.md`, lands in `resources/library/books/<slug>.md`.
-- A **paper** → `templates/template-paper-v1.0.0.md`, lands in `resources/library/papers/<slug>.md`.
+- A **book** → `templates/template-book-v1.1.0.md`, lands in `resources/library/books/<slug>.md`.
+- A **paper** → `templates/template-paper-v1.1.0.md`, lands in `resources/library/papers/<slug>.md`.
 
 Copy the latest template for that entity - it documents its own fields inline. The item declares `template: book` (or `paper`), `template_version`, and `collection: books` (or `papers`); there is no `type:` field. See `conventions/frontmatter` for the universal contract.
 
@@ -44,8 +44,8 @@ Open `resources/library/INDEX.md`, find the highest assigned `l-#####`, and use 
 Books and papers reference other entries by slug, and those entries should exist:
 
 - **Authors** → `people/<slug>.md`. If the entry references authors not yet in `people/`, add their profiles first, or in the same PR.
-- **Publisher** (books) → `organizations/<slug>.md`, an organisation record with `roles: [publisher]`, using `templates/template-organization-v0.1.0.md`. Reference it as `publisher: <slug>`.
-- **Publication** (papers) → `resources/library/publications/<slug>.md`, using `templates/template-publication-v1.0.0.md`. Reference it as `publication: <slug>`.
+- **Publisher** (books) → `organizations/<slug>.md`, an organisation record with `roles: [publisher]`, using `templates/template-organization-v0.2.0.md`. Reference it as `publisher: <slug>`.
+- **Publication** (papers) → `resources/library/publications/<slug>.md`, using `templates/template-publication-v1.1.0.md`. Reference it as `publication: <slug>`.
 
 Publishers and publications are first-class entries with their own pages - adding them once lets every book or paper that cites them backlink automatically.
 
@@ -72,7 +72,7 @@ See [[docs/guides/choosing-a-record|Choosing the kind of record]] and
 
 Set `is-cited` and `is-featured` thoughtfully:
 
-- `is-cited: true` - set when at least one observation, insight, or essay references this entry in its `sources:` field.
+- `is-cited: true` - set when at least one observation, insight, or journal piece references this entry in its `sources:` field.
 - `is-featured: true` - set when this entry should appear on the public library page as recommended reading. Independent of citation status.
 
 It's fine to add an entry with both flags `false` - it sits in the registry, ready to be cited or featured later.

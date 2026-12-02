@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: licensing
 slug: dco
 title: "Developer Certificate of Origin (DCO)"
 description: "How contributors certify they have the right to submit their contributions - the sign-off we use on commits."
 order: 20
-status: active
+status: published
 stage: draft
 created: 2026-05-30
 updated: 2026-05-30

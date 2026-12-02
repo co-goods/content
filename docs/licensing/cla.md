@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: licensing
 slug: cla
 title: "Contributor License Agreement (CLA)"
 description: "Our intended contributor license agreement - what it will cover and why. Forthcoming; not yet in force."
 order: 30
-status: active
+status: published
 stage: draft
 created: 2026-05-30
 updated: 2026-05-30

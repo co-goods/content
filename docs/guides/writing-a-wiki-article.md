@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: guides
 slug: writing-a-wiki-article
 title: "Writing a wiki article"
 description: "When a concept has earned a wiki article, what goes in it, and how it relates to its glossary entry."
 order: 50
-status: active
+status: published
 stage: draft
 created: 2026-12-01
 updated: 2026-12-01

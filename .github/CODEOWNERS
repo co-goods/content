@@ -9,17 +9,16 @@
 # Catch-all - Project committee owns until split
 *                       @pontuskarlsson
 
-# Thinking committee (essays, manifesto, future audio/video)
-/thinking/              @pontuskarlsson
+# Journal (essays, posts, notes)
+/journal/               @pontuskarlsson
 
-# Resources committee (wiki, glossary, library)
+# Resources committee (wiki, glossary, library, works)
 /resources/             @pontuskarlsson
 
 # Research committee (insights, observations, hypotheses, reports)
 /research/              @pontuskarlsson
 
 # Project committee (cross-cutting)
-/blog/                  @pontuskarlsson
 /people/                @pontuskarlsson
 /organizations/         @pontuskarlsson
 /docs/                  @pontuskarlsson

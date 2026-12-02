@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: epistemic-chain
 title: "The epistemic chain"
 description: "Observation → insight → hypothesis: the upstream-reference rules."
 order: 110
-status: active
+status: published
 stage: draft
 ---
 

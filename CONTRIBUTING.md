@@ -1,14 +1,14 @@
 ---
 template: plain-page
-template_version: 1.0.0
+template_version: 1.1.0
 title: "Contributing to Co-Goods Research"
-status: active
-stage: published
+status: published
+stage: entry
 ---
 
 # Contributing to Co-Goods Research
 
-Welcome! Co-Goods is an open-innovation research project. Anyone is welcome to contribute - drafts, refinements, citations, new wiki articles, essays, glossary items, library entries, fixes.
+Welcome! Co-Goods is an open-innovation research project. Anyone is welcome to contribute - drafts, refinements, citations, new wiki articles, journal pieces, glossary items, library entries, fixes.
 
 This document covers *how* to contribute. For the *what* - collections, items, templates - see [`docs/conventions/taxonomy.md`](./docs/conventions/taxonomy.md) and the `templates/` directory.
 
@@ -16,7 +16,7 @@ This document covers *how* to contribute. For the *what* - collections, items, t
 
 This guide is for **research and content** - what lives in this repository. Co-Goods spans a few repositories, and the same Contributor License Agreement and licensing model apply across all of them:
 
-- **Research & content** (wiki, essays, glossary, library, research) - *this repository*.
+- **Research & content** (wiki, journal, glossary, library, research, works) - *this repository*.
 - **Website** (application code + site pages and overlays) - the [website repository](https://github.com/co-goods/website) (see its `CONTRIBUTING.md`).
 - More repositories will open to contributions as the project grows.
 
@@ -28,27 +28,27 @@ The rest of this guide covers research and content contributions.
 2. **Create a branch** for your change (`feature/add-wiki-antirival`, `docs/fix-typo`, etc.).
 3. **Pick the right template** from `templates/` - copy the latest `template-<entity>-v<X.Y.Z>.md` to the target folder under your slug.
 4. **Fill in the frontmatter** (`template`, `template_version`, `collection`, plus per-template fields) and the body.
-5. For new or in-progress content, set frontmatter `status: active, stage: draft`. The website renders it with a "Draft - work in progress" banner.
+5. For new or in-progress content, set frontmatter `status: published, stage: draft`. The website renders it with a "Draft - work in progress" banner.
 6. **Open a pull request** to `staging`. Describe your change briefly and link any relevant Discord discussion. (If you opened it against `main` by mistake, a maintainer will retarget it.)
-7. The Co-Goods core team reviews. When ready, the maintainer flips `stage: draft` → `stage: published` and merges to `staging`. Merged content is checked on the staging site and released to `main` in the weekly release.
+7. The Co-Goods core team reviews. When ready, the maintainer flips `stage: draft` → `stage: entry` and merges to `staging`. Merged content is checked on the staging site and released to `main` in the weekly release.
 
 ## Where things go
 
 | Content | Folder | Template |
 |---|---|---|
-| Essay (POV) | `thinking/essays/<slug>.md` | `template-essay-v1.0.0.md` |
-| Wiki article (neutral encyclopedic) | `resources/wiki/<slug>.md` | `template-wiki-article-v1.0.0.md` |
-| Glossary item | `resources/glossary/<letter>/<slug>.md` | `template-glossary-item-v1.1.0.md` |
-| Book | `resources/library/books/<slug>.md` | `template-book-v1.0.0.md` |
-| Paper | `resources/library/papers/<slug>.md` | `template-paper-v1.0.0.md` |
-| Organisation (publisher, lab, network, …) | `organizations/<slug>.md` | `template-organization-v0.1.0.md` |
-| Publication (journal, podcast channel, …) | `resources/library/publications/<slug>.md` | `template-publication-v1.0.0.md` |
-| Observation | `research/observations/<slug>.md` | `template-observation-v1.0.0.md` |
-| Insight | `research/insights/<slug>.md` | `template-insight-v1.0.0.md` |
-| Hypothesis | `research/hypotheses/<slug>.md` | `template-hypothesis-v1.0.0.md` |
-| Blog post | `blog/<year>/<month>/<slug>.md` | `template-blog-post-v1.0.0.md` |
-| Person profile | `people/<slug>.md` | `template-person-v1.0.0.md` |
-| Doc article | `docs/<collection>/<slug>.md` (or `docs/<collection>/<sub-collection>/<slug>.md`) | `template-doc-v1.0.0.md` |
+| Journal piece (essay, post, note) | `journal/<slug>.md` | `template-journal-v1.0.0.md` |
+| Wiki article (neutral encyclopedic) | `resources/wiki/<slug>.md` | `template-wiki-article-v1.1.0.md` |
+| Glossary item | `resources/glossary/<letter>/<slug>.md` | `template-glossary-item-v1.3.0.md` |
+| Book | `resources/library/books/<slug>.md` | `template-book-v1.1.0.md` |
+| Paper | `resources/library/papers/<slug>.md` | `template-paper-v1.1.0.md` |
+| Organisation (publisher, lab, network, …) | `organizations/<slug>.md` | `template-organization-v0.2.0.md` |
+| Publication (journal, podcast channel, …) | `resources/library/publications/<slug>.md` | `template-publication-v1.1.0.md` |
+| Observation | `research/observations/<slug>.md` | `template-observation-v1.1.0.md` |
+| Insight | `research/insights/<slug>.md` | `template-insight-v1.1.0.md` |
+| Hypothesis | `research/hypotheses/<slug>.md` | `template-hypothesis-v1.1.0.md` |
+| Work (manifesto, report) | `resources/works/<slug>.md` | `template-works-v1.0.0.md` |
+| Person profile | `people/<slug>.md` | `template-person-v2.0.0.md` |
+| Doc article | `docs/<collection>/<slug>.md` (or `docs/<collection>/<sub-collection>/<slug>.md`) | `template-doc-v1.1.0.md` |
 
 For books and papers, the maintainer assigns the next `l-#####` serial on merge and updates `resources/library/INDEX.md`. Example content (placeholder, `example: true`) uses the `x-#####` namespace instead.
 
@@ -61,9 +61,9 @@ See [`docs/conventions/taxonomy.md`](./docs/conventions/taxonomy.md) for the ful
 Every content file starts with a YAML frontmatter block. The universal contract is:
 
 ```yaml
-template: <entity name>           # singular: essay, book, paper, doc, person, glossary-item, …
+template: <entity name>           # singular: journal, book, paper, doc, person, glossary-item, …
 template_version: 1.0.0
-collection: <collection name>     # plural: essays, books, papers, conventions/naming, …
+collection: <collection name>     # journal, books, papers, conventions, …
 title: "..."
 ```
 
@@ -79,7 +79,7 @@ introduced in [[resources/library/papers/smith-network-coordination-2022|Smith (
 [[network-effects|network effects]] can drive open systems.
 ```
 
-A bare wikilink names a glossary concept - it resolves to the concept's topic hub if it's a topic (`topic: true`), otherwise its glossary entry. Anything that isn't a concept (essays, library, people, …) takes a qualified path. An unknown bare concept is a build error.
+A bare wikilink names a glossary concept - it resolves to the concept's topic hub if it's a topic (`topic: true`), otherwise its glossary entry. Anything that isn't a concept (journal pieces, library, people, …) takes a qualified path. An unknown bare concept is a build error.
 
 In frontmatter arrays, use bare slugs - the collection is implicit from the field name:
 
@@ -114,11 +114,11 @@ A Co-Goods core-team maintainer reviews each PR. Typical timeline:
 1. Acknowledgement within a few days.
 2. Comments / requests for changes if needed.
 3. Merge once aligned.
-4. The maintainer may flip `stage: draft` → `stage: published` at merge time if the content is mature, or leave it as a draft for further iteration.
+4. The maintainer may flip `stage: draft` → `stage: entry` at merge time if the content is mature, or leave it as a draft for further iteration.
 
 ## Licensing
 
-**Your contribution's license (outbound).** Original first-party prose you author - wiki, essays, glossary, research - is licensed **CC-BY-SA-4.0** (see [`LICENSE`](./LICENSE)); it applies without you declaring it per file. Essays may carry a per-item override (below).
+**Your contribution's license (outbound).** Original first-party prose you author - wiki, journal, glossary, research - is licensed **CC-BY-SA-4.0** (see [`LICENSE`](./LICENSE)); it applies without you declaring it per file. Essays may carry a per-item override (below).
 
 **What we can accept (inbound).** Contributions must be **CC-BY-SA-4.0 or a more-permissive, compatible** license (`CC-BY-4.0`, `CC0-1.0`). We can't accept NonCommercial (NC) or NoDerivatives (ND) terms - they can't flow into a share-alike commons.
 

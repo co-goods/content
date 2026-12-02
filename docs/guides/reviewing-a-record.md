@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: guides
 slug: reviewing-a-record
 title: "Reviewing a record"
 description: "The ten questions a reviewer asks before a record is approved for a release."
-order: 80
-status: active
+order: 70
+status: published
 stage: draft
 created: 2026-12-01
 updated: 2026-12-01

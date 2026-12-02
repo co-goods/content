@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: templates-and-versioning
 title: "Templates and versioning"
 description: "Why templates are versioned, how to bump, and where the renderer fits."
 order: 90
-status: active
+status: published
 stage: draft
 ---
 
@@ -20,17 +20,17 @@ Templates are versioned with semver so schemas can evolve while existing content
 
 ```
 templates/
-  template-essay-v1.0.0.md           ← currently latest
-  template-book-v1.0.0.md
-  template-wiki-article-v1.0.0.md
+  template-journal-v1.0.0.md           ← currently latest
+  template-book-v1.1.0.md
+  template-wiki-article-v1.1.0.md
   …
   _archive/
-    template-essay-v0.9.0.md         ← superseded versions live here
+    template-journal-v0.9.0.md         ← superseded versions live here
 ```
 
 - **Latest version per entity** lives at `templates/template-<entity>-v<version>.md`. Filenames carry the version explicitly so the latest is obvious at a glance.
 - **Superseded versions** move to `templates/_archive/` (kept for reference and migration scans).
-- **One template per entity**, with a **singular** name (`book`, not `books`; `essay`, not `essays`; `glossary-item`, not `glossary`). Folder + URL + collection names stay plural; the template name describes one item.
+- **One template per entity**, with a **singular** name (`book`, not `books`; `glossary-item`, not `glossary`). Folder + URL + collection names stay plural; the template name describes one item.
 
 ## Frontmatter on a template file
 
@@ -38,7 +38,7 @@ Each template declares its own identity at the top of its frontmatter:
 
 ```yaml
 ---
-template: essay
+template: journal
 template_version: 1.0.0
 slug: ""
 title: ""
@@ -50,9 +50,9 @@ title: ""
 …example body…
 
 <!--
-Essay schema (template: essay, v1.0.0)
+Essay schema (template: journal, v1.0.0)
 
-- File location: thinking/essays/<slug>.md
+- File location: journal/<slug>.md
 - Frontmatter required: title, authors, summary, tags, …
 - Voice: POV writing by an identified contributor.
 - See related templates / docs as needed.
@@ -77,11 +77,11 @@ Each authored item declares which template + version it was authored against:
 
 ```yaml
 ---
-template: essay
+template: journal
 template_version: 1.0.0
-collection: essays
+collection: journal
 title: "On Collaboration"
-# …other essay fields
+# …other journal fields
 ---
 
 Body content.
@@ -96,9 +96,9 @@ When you need to evolve a template:
 1. **Decide the bump scope** - major, minor, or patch (above).
 2. **Move the current latest to `_archive/`:**
    ```bash
-   git mv templates/template-essay-v1.0.0.md templates/_archive/
+   git mv templates/template-journal-v1.0.0.md templates/_archive/
    ```
-3. **Author the new latest:** `templates/template-essay-v1.1.0.md` (or v2.0.0 for major), updating the schema-notes block.
+3. **Author the new latest:** `templates/template-journal-v1.1.0.md` (or v2.0.0 for major), updating the schema-notes block.
 4. **Update the renderer** to recognise and dispatch on the new version (if the bump requires it - patches usually don't).
 5. **For major bumps**, plan the migration of existing content (see "Migration scans" below).
 
@@ -106,14 +106,14 @@ Authors creating new content after the bump pick up the new template automatical
 
 ## Migration scans
 
-To find content authored against a specific template version (e.g., when planning to deprecate essay v1.0.0):
+To find content authored against a specific template version (e.g., when planning to deprecate journal v1.0.0):
 
 ```bash
 # At the content repo root
-grep -rln "template_version: 1.0.0" thinking/essays/
+grep -rln "template_version: 1.0.0" journal/
 
 # Across all collections, filtered to one template
-grep -rl "^template: essay$" . | xargs grep -l "template_version: 1.0.0"
+grep -rl "^template: journal$" . | xargs grep -l "template_version: 1.0.0"
 ```
 
 Then update those files to the new version (renaming fields, adding required fields, etc.) before removing v1.0.0 support from the renderer.

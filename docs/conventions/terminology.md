@@ -1,12 +1,12 @@
 ---
 template: doc
-template_version: 1.0.0
+template_version: 1.1.0
 collection: conventions
 slug: terminology
 title: "Terminology"
 description: "Which words to use, and how the glossary settles preferred vocabulary for open contribution."
 order: 40
-status: active
+status: published
 stage: draft
 ---
 
