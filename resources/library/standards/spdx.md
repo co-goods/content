@@ -55,4 +55,4 @@ website's renderer without further permission.
 ## Related
 
 - Glossary: [[spdx|SPDX]]
-- Convention: [[docs/conventions/licensing|Licensing]]
+- Convention: [[docs/licensing/licensing|Licensing]]
