@@ -21,10 +21,12 @@ relationships:
     - copyleft
     - permissive
     - spdx
+sources:
+  - spdx
 status: active
 stage: draft
 created: 2026-05-30
-updated: 2026-05-30
+updated: 2026-11-15
 ---
 
 # license

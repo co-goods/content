@@ -19,7 +19,7 @@ key_points:
   - The "core interaction" is the unit of platform design.
   - "Pull, facilitate, match: how platforms orchestrate value between participants."
   - Scaling is about reducing interaction friction, not piling on features.
-relevance: Platform-design mechanics that inform how co-goods coordinate participants at scale.
+relevance: Platform-design mechanics that inform how co-goods could coordinate participants at scale.
 is-cited: false
 is-featured: true
 status: active
@@ -32,14 +32,14 @@ tags:
 topics:
   - network-effects
 created: 2026-06-14
-updated: 2026-06-14
+updated: 2026-11-15
 ---
 
 # Platform Scale
 
 ## Overview
 
-Sangeet Paul Choudary's *Platform Scale* (2015) is a design-led companion to platform strategy: it treats the **core interaction** as the unit of design and frames scaling as the removal of friction from how platforms *pull, facilitate, and match* participants — powered by [[network-effects|network effects]].
+Sangeet Paul Choudary's *Platform Scale* (2015) is a design-led companion to platform strategy: it treats the **core interaction** as the unit of design and frames scaling as the removal of friction from how platforms *pull, facilitate, and match* participants - powered by [[network-effects|network effects]].
 
 ## Notes
 
