@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: guides
 slug: reviewing-a-record
 title: "Reviewing a record"
 description: "The ten questions a reviewer asks before a record is approved for a release."
-order: 28
+order: 80
 status: active
 stage: draft
 created: 2026-12-01
@@ -22,7 +22,7 @@ asked to do it; the committee that owns the collection approves.
 
 1. **Is it the right kind of record?** Reference describes, voice argues. If a
    reference record contains an argument, split it:
-   [[docs/contributing/choosing-a-record|Choosing the kind of record]].
+   [[docs/guides/choosing-a-record|Choosing the kind of record]].
 2. **Is it basic enough?** A glossary entry is the definition and, briefly, what
    the term names and where it comes from: about 150 words for one meaning. What goes beyond that is a wiki article.
 3. **Does everything it points to exist?** Links, related terms, sources, tags,
@@ -37,12 +37,12 @@ asked to do it; the committee that owns the collection approves.
 7. **Is relevance one or two neutral sentences?** In the field, on glossary and
    library records. No relevance section in their body.
 8. **Does it follow the style guide and the lengths?**
-   [[docs/contributing/style-guide|Style guide]],
-   [[docs/contributing/writing-a-record|Writing a record]].
+   [[docs/conventions/style-guide|Style guide]],
+   [[docs/conventions/writing-a-record|Writing a record]].
 9. **Is anything unpublished, first person or a process remark still in it?**
 10. **Does the frontmatter parse?** A value with a colon in it, or one that
     starts with a quotation mark, has to be quoted:
-    [[docs/contributing/writing-a-record|Writing a record]].
+    [[docs/conventions/writing-a-record|Writing a record]].
 
 ## What a reviewer does with what they find
 

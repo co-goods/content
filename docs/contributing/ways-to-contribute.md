@@ -5,7 +5,7 @@ collection: contributing
 slug: ways-to-contribute
 title: "Ways to contribute"
 description: "The way in: what you can bring, who asks for it, and where to start."
-order: 1
+order: 10
 status: active
 stage: stub
 created: 2026-12-01

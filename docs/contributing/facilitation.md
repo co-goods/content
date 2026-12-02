@@ -5,7 +5,7 @@ collection: contributing
 slug: facilitation
 title: "Facilitation"
 description: "Hosting calls, moderating, welcoming, events."
-order: 35
+order: 70
 status: active
 stage: stub
 created: 2026-12-01

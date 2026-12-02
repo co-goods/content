@@ -5,7 +5,7 @@ collection: contributing
 slug: research
 title: "Research"
 description: "Observing, reading sources, arguing hypotheses."
-order: 30
+order: 20
 status: active
 stage: stub
 created: 2026-12-01

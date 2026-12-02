@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: guides
 slug: writing-a-wiki-article
 title: "Writing a wiki article"
 description: "When a concept has earned a wiki article, what goes in it, and how it relates to its glossary entry."
-order: 25
+order: 50
 status: active
 stage: draft
 created: 2026-12-01
@@ -17,7 +17,7 @@ updated: 2026-12-01
 A wiki article explains a concept at length: its history, its forms, the positions
 around it. It is reference, not voice: neutral, third person, open to anyone's
 edits. An argument belongs in the journal.
-See [[docs/contributing/choosing-a-record|Choosing the kind of record]].
+See [[docs/guides/choosing-a-record|Choosing the kind of record]].
 
 ## When a concept has earned one
 
@@ -43,7 +43,7 @@ that the article is wanted and help is welcome.
 | A closing section on co-goods | How the concept is used in co-goods, in the third person, nothing unpublished. This is the one place a reference record may carry relevance in the body |
 
 400 to 1500 words. Links as in
-[[docs/contributing/links-related-terms-and-tags|Links, related terms and tags]].
+[[docs/conventions/links-related-terms-and-tags|Links, related terms and tags]].
 
 ## What stays out
 

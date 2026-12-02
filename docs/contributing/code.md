@@ -5,7 +5,7 @@ collection: contributing
 slug: code
 title: "Code"
 description: "The website, the bot, the engine, infrastructure, data."
-order: 34
+order: 60
 status: active
 stage: stub
 created: 2026-12-01

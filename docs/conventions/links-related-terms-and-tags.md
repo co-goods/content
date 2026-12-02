@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: conventions
 slug: links-related-terms-and-tags
 title: "Links, related terms and tags"
 description: "When to link, which way links point, what belongs in related terms, and why records come first and links after."
-order: 7
+order: 30
 status: active
 stage: draft
 created: 2026-12-01

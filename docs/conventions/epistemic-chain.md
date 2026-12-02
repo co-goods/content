@@ -5,14 +5,14 @@ collection: conventions
 slug: epistemic-chain
 title: "The epistemic chain"
 description: "Observation → insight → hypothesis: the upstream-reference rules."
-order: 60
+order: 110
 status: active
 stage: draft
 ---
 
 # The epistemic chain
 
-The research content in the Co-Goods repo follows a simple chain — **observation → insight → hypothesis** — that traces where claims come from. This page describes each link in the chain and the upstream-reference rules that keep it traceable.
+The research content in the Co-Goods repo follows a simple chain - **observation → insight → hypothesis** - that traces where claims come from. This page describes each link in the chain and the upstream-reference rules that keep it traceable.
 
 ## The chain
 
@@ -28,7 +28,7 @@ Each link references the upstream evidence so any claim can be walked back to it
 
 ## Observations
 
-Observations record external signals — data points, trends, cases, field findings, interview notes, anything noticed in the world.
+Observations record external signals - data points, trends, cases, field findings, interview notes, anything noticed in the world.
 
 ```yaml
 template: observation
@@ -37,7 +37,7 @@ authors: [jane-doe]
 sources: [smith-network-coordination-2022]    # required: ground in published sources
 ```
 
-Observations **ground in `sources:`** — bare slugs referring to library items. An observation that doesn't ground in any source is a hunch, not an observation.
+Observations **ground in `sources:`** - bare slugs referring to library items. An observation that doesn't ground in any source is a hunch, not an observation.
 
 ## Insights
 
@@ -82,7 +82,7 @@ A hypothesis without `insights:` is also a claim, not a hypothesis. Every hypoth
 
 ## Decisions are out of repo
 
-The chain stops at hypotheses. **Decisions** — what to actually do, ship, prioritise — are not a collection in this repo. They live in:
+The chain stops at hypotheses. **Decisions** - what to actually do, ship, prioritise - are not a collection in this repo. They live in:
 
 - Per-project working files in whichever project owns the decision.
 - Concept-canon docs elsewhere (the Co-Goods enterprise / DePalma Workshop spaces).
@@ -91,9 +91,9 @@ This keeps the research repo focused on understanding, not on action.
 
 ## Why this matters
 
-- **Traceability** — any insight or hypothesis can be walked back to its grounding observations and sources.
-- **Updateable beliefs** — when an upstream source is retracted or revised, downstream insights and hypotheses are findable by `grep`-ing the source slug.
-- **Distinguishes evidence from claim** — content with no upstream link is a claim and labelled as such; content with upstream links can be assessed by inspecting the chain.
+- **Traceability** - any insight or hypothesis can be walked back to its grounding observations and sources.
+- **Updateable beliefs** - when an upstream source is retracted or revised, downstream insights and hypotheses are findable by `grep`-ing the source slug.
+- **Distinguishes evidence from claim** - content with no upstream link is a claim and labelled as such; content with upstream links can be assessed by inspecting the chain.
 
 ## Related conventions
 

@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: guides
 slug: choosing-a-record
 title: "Choosing the kind of record"
 description: "Reference or voice: which collection a piece of writing belongs to, how to split a mixed draft, and where brands may appear."
-order: 2
+order: 10
 status: active
 stage: draft
 created: 2026-12-01
@@ -15,9 +15,9 @@ updated: 2026-12-01
 # Choosing the kind of record
 
 The first decision, before any writing: which kind of record is this? The next
-pages follow from it: [[docs/contributing/how-a-concept-grows|How a concept grows]],
-[[docs/contributing/writing-a-record|Writing a record]] and
-[[docs/contributing/links-related-terms-and-tags|Links, related terms and tags]].
+pages follow from it: [[docs/guides/how-a-concept-grows|How a concept grows]],
+[[docs/conventions/writing-a-record|Writing a record]] and
+[[docs/conventions/links-related-terms-and-tags|Links, related terms and tags]].
 
 ## Reference and voice
 

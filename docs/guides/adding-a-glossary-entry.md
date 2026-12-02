@@ -1,11 +1,11 @@
 ---
 template: doc
 template_version: 1.0.0
-collection: contributing
+collection: guides
 slug: adding-a-glossary-entry
 title: "Adding a glossary entry"
 description: "How to add a word, a term or a comparison to the glossary: start minimal, and let the rest be earned."
-order: 15
+order: 30
 status: active
 stage: draft
 created: 2026-12-01
@@ -17,7 +17,7 @@ updated: 2026-12-01
 The glossary is where every concept starts. An entry says what a word or a term
 means, briefly, in a way that would hold in anyone's glossary. Everything else a
 concept can become, a tag, a topic or a wiki article, is built on the entry later.
-See [[docs/contributing/how-a-concept-grows|How a concept grows]].
+See [[docs/guides/how-a-concept-grows|How a concept grows]].
 
 ## Before you start
 
