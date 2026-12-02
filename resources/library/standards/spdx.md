@@ -13,9 +13,9 @@ work_license: Community-Spec-1.0
 summary: An open standard for communicating software and content licensing via short, machine-readable identifiers (e.g. `MIT`, `CC-BY-SA-4.0`).
 relevance: SPDX identifiers are the vocabulary behind the per-item and library license fields across the content repo, and the source for the inline license reference.
 key_points:
-  - A standard for communicating software and content licensing, maintained by the Linux Foundation under the Community Specification License 1.0 (pre-existing portions under CC-BY-3.0).
+  - "A standard for communicating software and content licensing, maintained by the Linux Foundation under the [[license:Community-Spec-1.0]] (pre-existing portions under [[license:CC-BY-3.0]])."
   - Standardised as ISO/IEC 5962:2021 (based on SPDX 2.2.1) - note that ISO's own publication is copyrighted by ISO; the openly-licensed version is the one the Linux Foundation publishes.
-  - The SPDX License List - the identifier data we actually use - is published separately under CC0-1.0, so the identifiers are free to reference and build on.
+  - "The SPDX License List - the identifier data we actually use - is published separately under [[license:CC0-1.0]], so the identifiers are free to reference and build on."
 is-cited: false
 is-featured: true
 status: active
@@ -46,7 +46,7 @@ always lives upstream.
 ## Notes
 
 SPDX has two licensing layers worth keeping straight. The **specification** is
-provided under the Community Specification License 1.0 (with pre-existing
+provided under the [[license:Community-Spec-1.0]] (with pre-existing
 portions under [[license:CC-BY-3.0]]) - that's the `work_license` recorded above. The **SPDX
 License List data** (the identifiers themselves) is published separately under
 [[license:CC0-1.0]], which is why we're free to map identifiers to labels and links in the
