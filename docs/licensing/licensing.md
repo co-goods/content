@@ -42,6 +42,15 @@ To license a single item differently, set `license:` (and optionally `license_ur
 
 To call out a license in the middle of prose - "released under …" - write `[[license:<SPDX-id>]]` and the site renders a small linked license chip. For example, `[[license:MIT]]` renders as [[license:MIT]]. It's a *highlight*, not a per-item declaration; it changes nothing's license. See [[docs/conventions/wikilinks|wikilinks]] for the syntax.
 
+Licences are always named by their SPDX identifier. Use the reference wherever the website renders text: a record's body, its `key_points`, a glossary definition. In a frontmatter value, put the whole value in quotes when it contains a reference.
+
+Two things are not licence references:
+
+- An SPDX identifier shown as an example of an identifier stays in code format: `CC-BY-SA-4.0`.
+- A licence family with no SPDX identifier, such as CC BY-SA with no version, stays plain text.
+
+Files that are also read on GitHub (`README.md`, `CONTRIBUTING.md`, these docs and the templates) name licences in plain text, because a reference shows there as raw brackets.
+
 ## Media carries its own license
 
 Images and video are licensed **independently** of the item they appear in - an embedded video carries the platform's or creator's terms; a photo carries its own. Declare a media license on the `image` / `video` section, not in the item frontmatter - see [[docs/conventions/media|media]]. Media you didn't create must carry a credit and a license that permits the use.
