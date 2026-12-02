@@ -11,7 +11,7 @@ authors:
 year: 2019
 publication: nfx
 url: https://www.nfx.com/post/network-effects-bible
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 language: English
 open_access: true
 summary: A catalogue of the major types of network effect and how they create defensibility, from the venture firm NFX.

@@ -13,7 +13,7 @@ publisher: platform-thinking-labs
 isbn: ""
 language: English
 url: ""
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 summary: A design playbook for platforms that scale through network effects and a well-designed core interaction.
 key_points:
   - The "core interaction" is the unit of platform design.

@@ -15,7 +15,7 @@ publisher: w-w-norton
 isbn: ""
 language: English
 url: https://www.platformrevolution.com/
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 summary: How platform businesses use network effects to connect producers and consumers, and how that upends traditional pipeline firms.
 key_points:
   - Platforms create value by orchestrating interactions, not by owning production.
