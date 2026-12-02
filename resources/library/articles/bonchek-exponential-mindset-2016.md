@@ -11,7 +11,7 @@ authors:
 year: 2016
 publication: harvard-business-review
 url: https://hbr.org/2016/07/how-to-create-an-exponential-mindset
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 language: English
 open_access: false
 summary: Argues that thriving in a networked, digital economy takes an exponential mindset - leveraging networks and platforms - rather than a linear one.

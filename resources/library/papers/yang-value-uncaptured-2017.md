@@ -16,7 +16,7 @@ publication: journal-of-cleaner-production
 volume: "140"
 doi: 10.1016/j.jclepro.2016.07.102
 url: https://doi.org/10.1016/j.jclepro.2016.07.102
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 language: English
 peer_reviewed: true
 open_access: false

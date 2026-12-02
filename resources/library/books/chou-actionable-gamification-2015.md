@@ -13,7 +13,7 @@ publisher: octalysis-media
 isbn: ""
 language: English
 url: https://yukaichou.com/actionable-gamification-book/
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 summary: A framework (Octalysis) for designing engaging experiences around eight core drives of human motivation, beyond superficial points and badges.
 key_points:
   - The Octalysis framework organises motivation into eight core drives.

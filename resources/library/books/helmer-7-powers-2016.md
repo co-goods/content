@@ -13,7 +13,7 @@ publisher: deep-publishing
 isbn: ""
 language: English
 url: https://7powers.com/
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 summary: A framework of seven structural sources of durable competitive advantage (Power) - the moats that let a business sustain differential returns.
 key_points:
   - "The Seven Powers: scale economies, network economies, counter-positioning, switching costs, branding, cornered resource, process power."

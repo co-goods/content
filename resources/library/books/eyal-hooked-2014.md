@@ -13,7 +13,7 @@ publisher: portfolio
 isbn: ""
 language: English
 url: https://www.nirandfar.com/hooked/
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 summary: The Hook model - trigger, action, variable reward, investment - for building products that form lasting user habits.
 key_points:
   - "The four-step Hook: trigger, action, variable reward, investment."

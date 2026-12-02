@@ -25,6 +25,9 @@ author: how central a concept is shows in how many other records point to it.
 **Links have a direction.**
 
 - A library entry always names its people and organisations.
+- An organisation is linked by its own path: `publisher: <slug>` in the
+  frontmatter, `[[organizations/<slug>|Name]]` in a body. Never by a path under
+  the library. The website decides where a publisher's page is shown.
 - A library entry points to concepts through its tags and topics.
 - A glossary entry cites a work or a person only when they are the origin of the
   term or its one standard introduction. Books point to terms; terms rarely point

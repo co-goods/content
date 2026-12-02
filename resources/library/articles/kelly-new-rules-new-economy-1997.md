@@ -11,7 +11,7 @@ authors:
 year: 1997
 publication: wired
 url: https://www.wired.com/1997/09/newrules/
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 language: English
 open_access: true
 summary: An early manifesto for the network economy - increasing returns, the value of abundance and giving things away, and the primacy of networks over firms.

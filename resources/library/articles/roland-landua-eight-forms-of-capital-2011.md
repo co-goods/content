@@ -13,7 +13,7 @@ year: 2011
 publication: permaculture-magazine
 issue: "68"
 url: http://www.appleseedpermaculture.com/wp-content/uploads/2011/04/8_Forms_of_Capital_PM68.pdf
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 language: English
 open_access: true
 summary: Names eight distinct forms of capital - financial, material, living, social, intellectual, experiential, cultural, and spiritual - that flow between people and communities, each with its own currency.

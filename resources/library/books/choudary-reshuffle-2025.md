@@ -13,7 +13,7 @@ publisher: ""
 isbn: ""
 language: English
 url: ""
-work_license: ""
+work_license: LicenseRef-All-Rights-Reserved
 summary: How AI restacks where value and bottlenecks sit in the knowledge economy, and what that means for firms, platforms, and workers.
 key_points:
   - AI shifts the location of value and bottlenecks across knowledge work.
