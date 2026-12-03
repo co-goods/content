@@ -203,16 +203,16 @@ An optional reference to where this page is discussed on Discord. It accepts **e
 discord: https://discord.com/channels/<server>/<channel-or-thread>
 
 # Or a key - resolves to a configured channel invite:
-discord: research        # one of: research, calls, thinking, resources, invite
+discord: research        # a channel key
 ```
 
 The page's "Discuss on Discord" link (next to "Edit this page on GitHub") always resolves, in this order:
 
 1. the item's own `discord:` (the URL or key above), else
-2. the channel for the page's **area** - items under `thinking/` → the thinking channel, `resources/` → resources, `research/` → research, else
-3. the **general** server invite.
+2. the channel for the page's **section**: research → `#research`, journal → `#journal`, works → `#works`, glossary → `#glossary`, library → `#library`, wiki → `#wiki`, docs → `#docs`, community → `#general`, community/events → `#events`, else
+3. the server invite.
 
-So you only set `discord:` when a page has a *specific* discussion that differs from its area's channel. The keys and their invites are configured site-side (env-backed); a contributor just uses the key or a URL.
+So you only set `discord:` when a page has a *specific* discussion that differs from its section's channel. The keys and their invites are configured site-side (env-backed); a contributor just uses the key or a URL.
 
 ### `license:` and `license_url:`
 
