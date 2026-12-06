@@ -1,14 +1,16 @@
 ---
+template: observation
+template_version: 1.1.0
+collection: observations
 slug: expert-interview-pattern
-type: observation
-title: Expert Interview Pattern — Long-Form Answers Cluster Around Coordination Mechanisms
+title: Expert Interview Pattern - Long-Form Answers Cluster Around Coordination Mechanisms
 authors:
   - jane-doe
 sources:
   - johnson-systems-thinking-2019
 year-of-observation: 2023
-status: active
-stage: published
+status: published
+stage: entry
 tags:
   - coordination
 related_observations:
@@ -18,13 +20,13 @@ created: 2026-05-21
 updated: 2026-05-21T17:53
 ---
 
-# Expert Interview Pattern — Long-Form Answers Cluster Around Coordination Mechanisms
+# Expert Interview Pattern - Long-Form Answers Cluster Around Coordination Mechanisms
 
 ## What was observed
 
-In a series of 24 placeholder interviews with subject-matter experts across distributed-systems and platform-design fields, when asked open-ended questions about "what's hard about this work," 70%+ of answers more than 200 words referenced **coordination mechanisms** specifically — not technical complexity, not stakeholder management, not staffing. The pattern was unusually consistent across otherwise heterogeneous experts.
+In a series of 24 placeholder interviews with subject-matter experts across distributed-systems and platform-design fields, when asked open-ended questions about "what's hard about this work," 70%+ of answers more than 200 words referenced **coordination mechanisms** specifically - not technical complexity, not stakeholder management, not staffing. The pattern was unusually consistent across otherwise heterogeneous experts.
 
-Drawn from [[resources/library/johnson-systems-thinking-2019|Johnson (2019)]] Chapter 4 and informal follow-up interviews.
+Drawn from [[resources/library/books/johnson-systems-thinking-2019|Johnson (2019)]] Chapter 4 and informal follow-up interviews.
 
 ## Why it matters
 
@@ -32,7 +34,7 @@ Suggests that the "felt difficulty" of distributed work clusters around coordina
 
 ## Related observations
 
-- [[research/observations/weekend-readership-spike]] — quantitative engagement-clustering signal; this observation surfaces the qualitative analogue.
+- [[research/observations/weekend-readership-spike]] - quantitative engagement-clustering signal; this observation surfaces the qualitative analogue.
 
 ## Notes
 

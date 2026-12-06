@@ -1,0 +1,27 @@
+# Community events - data, not documents.
+#
+# Events are structured, time-based records, so they live here as a single
+# list rather than one markdown file each. The website's `events` block reads
+# this file and renders upcoming or past events.
+#
+# Each entry:
+#   title      (required) - the event name
+#   start      (one-off events) - ISO 8601 datetime, e.g. 2026-06-12T17:00:00Z
+#   end        (optional) - ISO 8601 datetime
+#   recurrence (recurring events) - a human schedule string; use instead of start
+#   kind       (required) - irl | video-call | discord-call
+#   location   (optional) - where it happens (venue, "Online", a Discord channel)
+#   url        (optional) - link to join / RSVP / details
+#   summary    (optional) - one line on what it is
+
+- title: Co-Goods community call
+  recurrence: "Weekly · Wednesdays, 5:00 PM UTC"
+  kind: discord-call
+  url: https://discord.com/events/1241649853658824776/1511057832730951700/1519341325516800000
+  summary: What's shipped, what's next, and open questions - open to anyone.
+
+- title: First IRL meetup (Stockholm)
+  start: 2026-05-20T18:00:00Z
+  kind: irl
+  location: Stockholm - venue TBA
+  summary: An early in-person gathering for people near Stockholm.

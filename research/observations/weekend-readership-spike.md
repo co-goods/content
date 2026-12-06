@@ -1,14 +1,16 @@
 ---
+template: observation
+template_version: 1.1.0
+collection: observations
 slug: weekend-readership-spike
-type: observation
 title: Weekend Readership Spike on Long-Form Posts
 authors:
   - jane-doe
 sources:
   - smith-network-coordination-2022
 year-of-observation: 2024
-status: active
-stage: published
+status: published
+stage: entry
 tags:
   - coordination
 related_observations:
@@ -22,18 +24,18 @@ updated: 2026-05-21T17:53
 
 ## What was observed
 
-Across multiple example platforms, long-form posts received 3–5× the engagement on weekend days compared with weekdays — but only for posts in the top engagement quartile. Lower-engagement posts showed no day-of-week effect. The pattern held across multiple geographies once normalised for timezone.
+Across multiple example platforms, long-form posts received 3-5× the engagement on weekend days compared with weekdays - but only for posts in the top engagement quartile. Lower-engagement posts showed no day-of-week effect. The pattern held across multiple geographies once normalised for timezone.
 
-The signal first surfaced in [[resources/library/smith-network-coordination-2022|Smith (2022)]], Section 4, as part of a discussion of asynchronous participation patterns.
+The signal first surfaced in [[resources/library/papers/smith-network-coordination-2022|Smith (2022)]], Section 4, as part of a discussion of asynchronous participation patterns.
 
 ## Why it matters
 
-Readership concentration during off-hours suggests that the most engaging long-form content is consumed in a different mode than baseline content — likely "deliberate" reading rather than "passing" reading. The mode-switch has implications for how engagement metrics are interpreted.
+Readership concentration during off-hours suggests that the most engaging long-form content is consumed in a different mode than baseline content - likely "deliberate" reading rather than "passing" reading. The mode-switch has implications for how engagement metrics are interpreted.
 
 ## Related observations
 
-- [[research/observations/expert-interview-pattern]] — shares the "engagement concentrates" theme but in a qualitative dimension.
+- [[research/observations/expert-interview-pattern|Expert Interview Pattern - Long-Form Answers Cluster Around Coordination Mechanisms]] - shares the "engagement concentrates" theme but in a qualitative dimension.
 
 ## Notes
 
-Placeholder observation. Numbers and platforms are fictional — used to exercise the observation template.
+Placeholder observation. Numbers and platforms are fictional - used to exercise the observation template.

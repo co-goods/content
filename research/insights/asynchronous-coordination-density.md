@@ -1,7 +1,9 @@
 ---
+template: insight
+template_version: 1.1.0
+collection: insights
 slug: asynchronous-coordination-density
 title: Engagement Density Predicts Coordination Quality in Asynchronous Networks
-type: insight
 summary: When participation is asynchronous, engagement DENSITY (concentration per unit time) matters more than total engagement volume for coordination quality.
 tags:
   - coordination
@@ -14,7 +16,7 @@ observations:
 authors:
   - jane-doe
 related_insights: []
-status: active
+status: published
 stage: draft
 example: true
 key_findings:
@@ -35,13 +37,13 @@ updated: 2026-05-21T17:53
 
 ## Context
 
-Synthesises two observations and one library entry into a single claim about coordination in asynchronous networks. Placeholder content — exercises the insight template's upstream-link rule (both `sources:` and `observations:` populated).
+Synthesises two observations and one library entry into a single claim about coordination in asynchronous networks. Placeholder content - exercises the insight template's upstream-link rule (both `sources:` and `observations:` populated).
 
 ## Analysis
 
-[[research/observations/weekend-readership-spike]] and [[research/observations/expert-interview-pattern]] come from very different methodological places — one is a quantitative engagement metric across platforms, the other is a qualitative finding from expert interviews. Both nevertheless point at the same underlying mechanism: in asynchronous coordination, what matters isn't the total amount of participation, but how it's clustered in time.
+[[research/observations/weekend-readership-spike|Weekend Readership Spike on Long-Form Posts]] and [[research/observations/expert-interview-pattern|Expert Interview Pattern - Long-Form Answers Cluster Around Coordination Mechanisms]] come from very different methodological places - one is a quantitative engagement metric across platforms, the other is a qualitative finding from expert interviews. Both nevertheless point at the same underlying mechanism: in asynchronous coordination, what matters isn't the total amount of participation, but how it's clustered in time.
 
-[[resources/library/smith-network-coordination-2022|Smith (2022)]] provides the theoretical scaffolding for this — Section 4 specifically argues that asynchronous coordination's success depends on the "engagement density profile" rather than the engagement total.
+[[resources/library/papers/smith-network-coordination-2022|Smith (2022)]] provides the theoretical scaffolding for this - Section 4 specifically argues that asynchronous coordination's success depends on the "engagement density profile" rather than the engagement total.
 
 ## Supporting Evidence
 
