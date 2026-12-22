@@ -4,12 +4,12 @@ template_version: 1.1.0
 collection: guides
 slug: adding-library-entry
 title: "Adding a library entry"
-description: "How to add a book, paper, report, article or standard to the library, with its authors, publisher and publication."
+description: "How to add a book, paper, report, declaration, article or standard to the library, with its authors, publisher and publication."
 order: 40
 status: published
 stage: draft
 created: 2026-05-21
-updated: 2026-12-13
+updated: 2026-12-22
 ---
 
 # Adding a library entry
@@ -33,6 +33,7 @@ There's no single library template. Pick by entity:
 - A **book** → `templates/template-book-v1.2.0.md`, lands in `resources/library/books/<slug>.md`.
 - A **paper**, published in a journal or in proceedings → `templates/template-paper-v1.2.0.md`, lands in `resources/library/papers/<slug>.md`.
 - A **report**, issued by an organisation itself (white papers, working papers and guidelines included) → `templates/template-report-v2.0.0.md`, lands in `resources/library/reports/<slug>.md`.
+- A **declaration**, a text that declares a position (a manifesto, a charter, an open letter) → `templates/template-declaration-v1.0.0.md`, lands in `resources/library/declarations/<slug>.md`.
 - An **article**, a magazine or web piece → `templates/template-article-v1.2.0.md`, lands in `resources/library/articles/<slug>.md`.
 - A **standard**, a normative document kept by a steward → `templates/template-standard-v1.1.0.md`, lands in `resources/library/standards/<slug>.md`.
 
@@ -102,4 +103,4 @@ Open a PR with the new entry, the updated `resources/library/INDEX.md`, and any 
 
 ## Other library entities
 
-Books, papers, reports, articles and standards (plus publishers and publications) have templates today. Other kinds get a template and a collection when the first real item lands: a `declaration` type for manifestos, charters and open letters is expected next, and podcasts, podcast episodes, videos, courses and posts are candidates. If you're adding one of those, that's a template-authoring step first; flag it rather than forcing the content into another shape. There is no catch-all type. See `schemas/library-entry`, "How the library grows".
+Books, papers, reports, declarations, articles and standards (plus publishers and publications) have templates today. Other kinds get a template and a collection when the first real item lands: podcasts, podcast episodes, videos, courses and posts are candidates. If you're adding one of those, that's a template-authoring step first; flag it rather than forcing the content into another shape. There is no catch-all type. See `schemas/library-entry`, "How the library grows".

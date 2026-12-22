@@ -4,19 +4,19 @@ template_version: 1.1.0
 collection: schemas
 slug: library-entry
 title: "Library entry shapes"
-description: "The per-entity library templates (book, paper, report, article, standard, publication), who counts as an author, identifiers, and how the library grows."
+description: "The per-entity library templates (book, paper, report, declaration, article, standard, publication), who counts as an author, identifiers, and how the library grows."
 order: 20
 status: published
 stage: draft
 created: 2026-05-21
-updated: 2026-12-13
+updated: 2026-12-22
 ---
 
 # Library entry shapes
 
-The library at `/resources/library/` collects bibliographic items: books, papers, reports, articles and standards, and the publications that carry them. Publishers are organisations and live in `organizations/`. There is no single "library entry" shape: each entity has its own template, because a book, a paper and a report describe different things.
+The library at `/resources/library/` collects bibliographic items: books, papers, reports, declarations, articles and standards, and the publications that carry them. Publishers are organisations and live in `organizations/`. There is no single "library entry" shape: each entity has its own template, because a book, a paper and a report describe different things.
 
-`library` is a **URL grouping**, not a collection. Underneath it are independent flat collections (`books`, `papers`, `reports`, `articles`, `standards`, `publications`), each with its own template. See `conventions/taxonomy` for why this is a grouping of flat collections rather than one nested collection.
+`library` is a **URL grouping**, not a collection. Underneath it are independent flat collections (`books`, `papers`, `reports`, `declarations`, `articles`, `standards`, `publications`), each with its own template. See `conventions/taxonomy` for why this is a grouping of flat collections rather than one nested collection.
 
 ## The entity templates
 
@@ -25,6 +25,7 @@ The library at `/resources/library/` collects bibliographic items: books, papers
 | `books` | `book` | `resources/library/books/` | `templates/template-book-v1.2.0.md` |
 | `papers` | `paper` | `resources/library/papers/` | `templates/template-paper-v1.2.0.md` |
 | `reports` | `report` | `resources/library/reports/` | `templates/template-report-v2.0.0.md` |
+| `declarations` | `declaration` | `resources/library/declarations/` | `templates/template-declaration-v1.0.0.md` |
 | `articles` | `article` | `resources/library/articles/` | `templates/template-article-v1.2.0.md` |
 | `standards` | `standard` | `resources/library/standards/` | `templates/template-standard-v1.1.0.md` |
 | `publications` | `publication` | `resources/library/publications/` | `templates/template-publication-v1.1.0.md` |
@@ -40,6 +41,7 @@ Ask how the work reached its readers:
 - **Book**: published as a book.
 - **Paper**: published in a journal or in proceedings.
 - **Report**: issued by an organisation itself. White papers, working papers and guidelines are reports.
+- **Declaration**: a text that declares a position: a manifesto, a declaration, a charter, an open letter.
 - **Article**: a magazine or web piece.
 - **Standard**: a normative document kept by a steward.
 
@@ -56,6 +58,8 @@ Books and papers are the items you cite, recommend, or feature. They share most 
 **Paper-specific:** `publication` (slug in `publications/`), `volume`, `issue`, `doi`, `peer_reviewed`, `open_access`.
 
 **Report-specific:** `publisher` (as on a book), `identifiers`, `open_access`. A report has no `publication`, `volume`, `issue` or `peer_reviewed`: it is not carried by a journal.
+
+**Declaration-specific:** `issued` (the full date, when known), and optionally `publisher` and `identifiers` as on a report. A declaration has no `methodology` or `open_access`, which describe studies, and no `signatories` yet: that field is added when a declaration needs it.
 
 ### Serials
 
@@ -136,18 +140,16 @@ Co-Goods' own works (the manifesto, and reports such as a lightpaper, whitepaper
 - **Citing:** `sources:` on a research record can name one of our works as well as a library item.
 - **Pages about our own output** (`/resources/works`, `/research/reports`) list only our own works.
 
-"Report" therefore has two widths. In the library it is any document an organisation issued itself. Under Research it is one of our own reports. The manifesto is a work but not a report: it shows in the library's overall listing as a manifesto, and in no type listing.
+"Report" therefore has two widths. In the library it is any document an organisation issued itself. Under Research it is one of our own reports. The manifesto is a work but not a report: in the library it is listed as a declaration, beside declarations by others.
 
 ## How the library grows
 
 - **A type is defined by its shape, not by its genre.** A type exists because its items need fields the other types do not have: a paper needs a journal, a report needs a publisher and identifiers.
-- **A type is added when a real item first needs it**, not before. The shape is easiest to get right against real content.
+- **A type is added when a real item first needs it**, not before. The shape is easiest to get right against real content. `declaration` was added for our own manifesto, the first item to need it, and declarations by others are expected to follow. Its template is a starting form, revised when the first of those is catalogued.
 - **There is no catch-all type.** An "other" would have no shape of its own, and would collect exactly the items that deserved a decision. If nothing fits, that is a template-authoring step: flag it.
-- **Our own works can be in the library before their type exists**, because they are listed there, not filed there.
+- **Our own works are listed in the library, not filed there.** Each is shown under the type it would have as a library item.
 
-**Next expected type: `declaration`**, for declarative texts: manifestos, declarations, charters, open letters. It is created when the first one from outside Co-Goods is added, and shaped on that item. Our own manifesto will then be listed beside it.
-
-Further candidates, each waiting for its first real item: `podcast`, `podcast-episode`, `video`, `course`, `post`.
+Candidates for the next type, each waiting for its first real item: `podcast`, `podcast-episode`, `video`, `course`, `post`.
 
 ## Related conventions
 

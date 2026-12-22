@@ -81,6 +81,7 @@ Examples:
 | `resources/library/books/<slug>.md` | `books` |
 | `resources/library/papers/<slug>.md` | `papers` |
 | `resources/library/reports/<slug>.md` | `reports` |
+| `resources/library/declarations/<slug>.md` | `declarations` |
 | `resources/library/articles/<slug>.md` | `articles` |
 | `resources/library/standards/<slug>.md` | `standards` |
 | `resources/library/publications/<slug>.md` | `publications` |
@@ -114,6 +115,7 @@ Each collection has one template. Template names follow one rule:
 | books | book |
 | papers | paper |
 | reports | report |
+| declarations | declaration |
 | articles | article |
 | standards | standard |
 | publications | publication |

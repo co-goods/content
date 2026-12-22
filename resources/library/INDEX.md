@@ -39,7 +39,7 @@ Metadata for items in the Co-Goods library. Serials are assigned on entry to the
 - **Serial** - `l-#####` (zero-padded; assigned on entry to repo)
 - **Title** - display title
 - **Slug** - bare slug (for grep / wikilink)
-- **Type** - `book` / `paper` / `report` / `article` / `standard` / `podcast-episode` / `post` / `video` / `course`
+- **Type** - `book` / `paper` / `report` / `declaration` / `article` / `standard` / `podcast-episode` / `post` / `video` / `course`
 - **Authors** - [[people/<slug>|Display Name]] wikilink, or [[organizations/<slug>|Display Name]] when an organisation is the author
 - **Year** - for sorting; matches the item's `year:` frontmatter
 - **Cited** - ✓ if `is-cited: true`, empty otherwise

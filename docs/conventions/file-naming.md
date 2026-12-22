@@ -36,7 +36,7 @@ No `SOURCE.md` / `AUTHOR.md` / `REPORT.md` generic-inside-folder naming. The fil
 
 | Collection | Pattern | Example |
 |---|---|---|
-| Library (books, papers, reports, articles, posts, videos, courses) | `<author>-<2-3 headline words>-<year>`. `<author>` is the first author's last name, or the organisation's own slug when an organisation is the author | `smith-network-coordination-2022`, `example-institute-network-coordination-2022` |
+| Library (books, papers, reports, declarations, articles, posts, videos, courses) | `<author>-<2-3 headline words>-<year>`. `<author>` is the first author's last name, or the organisation's own slug when an organisation is the author | `smith-network-coordination-2022`, `example-institute-network-coordination-2022` |
 | Library (podcasts, podcast-episodes) | `<show-slug>` for podcasts; `<show-slug>-<episode-keywords>` for episodes | `the-knowledge-project`, `the-knowledge-project-shane-parrish-on-learning` |
 | Organisations (publishers, authors) | `<organisation-slug>`, the name spelled out | `example-press`, `oxford-university-press`, `example-institute` |
 | Publications | `<publication-slug>` | `nature`, `the-atlantic`, `the-knowledge-project` |
@@ -57,7 +57,7 @@ Some library items get a **serial** in YAML frontmatter (never in the filename o
 
 | Prefix | Used by | Notes |
 |---|---|---|
-| `l-#####` | **Library items only** (books, papers, reports, articles, standards, etc.) | Every library item in the repo gets one. Rule: **in repo = has a serial.** Items kept externally but not promoted into the repo have no serial. |
+| `l-#####` | **Library items only** (books, papers, reports, declarations, articles, standards, etc.) | Every library item in the repo gets one. Rule: **in repo = has a serial.** Items kept externally but not promoted into the repo have no serial. |
 | `x-#####` | **Example library items only** | Placeholder content used to exercise the website's library templates without claiming research-domain status. Keeps `l-00001+` reserved for the first curated library entries. |
 
 Other content types (people, organisations, insights, observations, hypotheses, wiki, journal, works, glossary, docs) do **not** use serials.
