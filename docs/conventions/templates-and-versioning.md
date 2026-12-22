@@ -21,7 +21,7 @@ Templates are versioned with semver so schemas can evolve while existing content
 ```
 templates/
   template-journal-v1.0.0.md           ← currently latest
-  template-book-v1.1.0.md
+  template-book-v1.2.0.md
   template-wiki-article-v1.1.0.md
   …
   _archive/
