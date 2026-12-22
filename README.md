@@ -21,6 +21,7 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 | `books` | `/resources/library/books/<slug>` | `resources/library/books/` |
 | `papers` | `/resources/library/papers/<slug>` | `resources/library/papers/` |
 | `reports` | `/resources/library/reports/<slug>` | `resources/library/reports/` |
+| `declarations` | `/resources/library/declarations/<slug>` | `resources/library/declarations/` |
 | `articles` | `/resources/library/articles/<slug>` | `resources/library/articles/` |
 | `standards` | `/resources/library/standards/<slug>` | `resources/library/standards/` |
 | `publications` | `/resources/library/publications/<slug>` | `resources/library/publications/` |
@@ -36,7 +37,7 @@ The taxonomy and conventions live alongside the content under `docs/conventions/
 | `guides` (docs) | `/docs/guides/<slug>` | `docs/guides/` |
 | `licensing` (docs) | `/docs/licensing/<slug>` | `docs/licensing/` |
 
-Future library entities (`declarations`, `podcasts`, `podcast-episodes`, `videos`, `courses`, `posts`) get their own templates and folders when first content lands. Our own reports (lightpaper, whitepaper, position paper, model paper, pilot report) are kinds of `works`; reports by others are library items in `reports`.
+Future library entities (`podcasts`, `podcast-episodes`, `videos`, `courses`, `posts`) get their own templates and folders when first content lands. Our own reports (lightpaper, whitepaper, position paper, model paper, pilot report) are kinds of `works`; reports by others are library items in `reports`. Our own manifesto is a work too; manifestos, charters and open letters by others are library items in `declarations`.
 
 ## Singletons
 

@@ -42,6 +42,7 @@ The rest of this guide covers research and content contributions.
 | Book | `resources/library/books/<slug>.md` | `template-book-v1.2.0.md` |
 | Paper (in a journal or proceedings) | `resources/library/papers/<slug>.md` | `template-paper-v1.2.0.md` |
 | Report by others (issued by an organisation itself) | `resources/library/reports/<slug>.md` | `template-report-v2.0.0.md` |
+| Declaration by others (manifesto, charter, open letter) | `resources/library/declarations/<slug>.md` | `template-declaration-v1.0.0.md` |
 | Article (magazine or web piece) | `resources/library/articles/<slug>.md` | `template-article-v1.2.0.md` |
 | Organisation (publisher, author, lab, network, …) | `organizations/<slug>.md` | `template-organization-v0.3.0.md` |
 | Publication (journal, podcast channel, …) | `resources/library/publications/<slug>.md` | `template-publication-v1.1.0.md` |
@@ -52,9 +53,9 @@ The rest of this guide covers research and content contributions.
 | Person profile | `people/<slug>.md` | `template-person-v3.0.0.md` |
 | Doc article | `docs/<collection>/<slug>.md` (or `docs/<collection>/<sub-collection>/<slug>.md`) | `template-doc-v1.1.0.md` |
 
-For library items (books, papers, reports, articles, standards), the maintainer assigns the next `l-#####` serial on merge and updates `resources/library/INDEX.md`. Example content (placeholder, `example: true`) uses the `x-#####` namespace instead.
+For library items (books, papers, reports, declarations, articles, standards), the maintainer assigns the next `l-#####` serial on merge and updates `resources/library/INDEX.md`. Example content (placeholder, `example: true`) uses the `x-#####` namespace instead.
 
-Future library entities (`declaration`, `podcast`, `podcast-episode`, `video`, `course`, `post`) get their own templates when the first content lands.
+Future library entities (`podcast`, `podcast-episode`, `video`, `course`, `post`) get their own templates when the first content lands.
 
 See [`docs/conventions/taxonomy.md`](./docs/conventions/taxonomy.md) for the full model and [`docs/conventions/file-naming.md`](./docs/conventions/file-naming.md) for slug conventions per collection.
 
