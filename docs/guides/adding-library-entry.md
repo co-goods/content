@@ -4,21 +4,21 @@ template_version: 1.1.0
 collection: guides
 slug: adding-library-entry
 title: "Adding a library entry"
-description: "How to add a book or paper to the library, with its publisher and publication."
+description: "How to add a book, paper, report, article or standard to the library, with its authors, publisher and publication."
 order: 40
 status: published
 stage: draft
 created: 2026-05-21
-updated: 2026-12-01
+updated: 2026-12-13
 ---
 
 # Adding a library entry
 
-You want to add a book or paper to the library - either because you're going to cite it in research, or because you want to recommend it on the public library page. This is the how-to; for the field-by-field shapes see `schemas/library-entry`.
+You want to add a book, paper, report or other work to the library - either because you're going to cite it in research, or because you want to recommend it on the public library page. This is the how-to; for the field-by-field shapes see `schemas/library-entry`.
 
 ## Decide whether it belongs in the repo
 
-The library has a hard rule: **in the repo = has a serial**. So every book or paper you add commits to the `l-#####` namespace and to the `resources/library/INDEX.md` registry. Items that live only on an external shelf - your reading list, a Zotero collection, a private file share - don't need to be promoted.
+The library has a hard rule: **in the repo = has a serial**. So every item you add commits to the `l-#####` namespace and to the `resources/library/INDEX.md` registry. Items that live only on an external shelf - your reading list, a Zotero collection, a private file share - don't need to be promoted.
 
 Promote an item when:
 
@@ -30,10 +30,15 @@ Promote an item when:
 
 There's no single library template. Pick by entity:
 
-- A **book** → `templates/template-book-v1.1.0.md`, lands in `resources/library/books/<slug>.md`.
-- A **paper** → `templates/template-paper-v1.1.0.md`, lands in `resources/library/papers/<slug>.md`.
+- A **book** → `templates/template-book-v1.2.0.md`, lands in `resources/library/books/<slug>.md`.
+- A **paper**, published in a journal or in proceedings → `templates/template-paper-v1.2.0.md`, lands in `resources/library/papers/<slug>.md`.
+- A **report**, issued by an organisation itself (white papers, working papers and guidelines included) → `templates/template-report-v2.0.0.md`, lands in `resources/library/reports/<slug>.md`.
+- An **article**, a magazine or web piece → `templates/template-article-v1.2.0.md`, lands in `resources/library/articles/<slug>.md`.
+- A **standard**, a normative document kept by a steward → `templates/template-standard-v1.1.0.md`, lands in `resources/library/standards/<slug>.md`.
 
-Copy the latest template for that entity - it documents its own fields inline. The item declares `template: book` (or `paper`), `template_version`, and `collection: books` (or `papers`); there is no `type:` field. See `conventions/frontmatter` for the universal contract.
+The type follows how the work reached its readers, not what it is about: see `schemas/library-entry`, "Which type is it?".
+
+Copy the latest template for that entity - it documents its own fields inline. The item declares `template: book` (or `paper`, `report`, …), `template_version`, and `collection: books` (or `papers`, `reports`, …); there is no `type:` field. See `conventions/frontmatter` for the universal contract.
 
 ## Pick the next serial
 
@@ -43,11 +48,25 @@ Open `resources/library/INDEX.md`, find the highest assigned `l-#####`, and use 
 
 Books and papers reference other entries by slug, and those entries should exist:
 
-- **Authors** → `people/<slug>.md`. If the entry references authors not yet in `people/`, add their profiles first, or in the same PR.
-- **Publisher** (books) → `organizations/<slug>.md`, an organisation record with `roles: [publisher]`, using `templates/template-organization-v0.2.0.md`. Reference it as `publisher: <slug>`.
+- **Authors** → `people/<slug>.md`, or `organizations/<slug>.md` when the work credits an organisation as its author. If the entry references authors not yet in the repo, add their records first, or in the same PR.
+- **Publisher** (books and reports) → `organizations/<slug>.md`, an organisation record with `roles: [publisher]`, using `templates/template-organization-v0.3.0.md`. Reference it as `publisher: <slug>`.
 - **Publication** (papers) → `resources/library/publications/<slug>.md`, using `templates/template-publication-v1.1.0.md`. Reference it as `publication: <slug>`.
 
 Publishers and publications are first-class entries with their own pages - adding them once lets every book or paper that cites them backlink automatically.
+
+### Who is the author?
+
+Credit whoever the work itself credits: read its title page, or its own "how to cite" line.
+
+- **Named people** → their slugs in `authors:`, each with a record in `people/`.
+- **An organisation** (many reports are written this way) → the organisation's slug in `authors:`, and `roles: [author]` on its record. Do not list the project team, partners, funders or advisory board as authors. If the work names a lead author, say so in the entry's notes.
+- **Author and publisher are filled separately.** They can be the same organisation or different ones.
+
+The entry's own slug starts with the first author's last name, or with the organisation's slug spelled out (`example-institute-network-coordination-2022`).
+
+### Identifiers on a report
+
+If the report has a DOI, an ISBN, or the issuer's own reference number, add each as a pair under `identifiers:`. The known types are listed in `schemas/library-entry`, "Identifiers". Leave the list empty when there are none.
 
 ## Keep it a reference record
 
@@ -83,4 +102,4 @@ Open a PR with the new entry, the updated `resources/library/INDEX.md`, and any 
 
 ## Other library entities
 
-Only books and papers (plus their publishers and publications) have templates today. Podcasts, podcast episodes, articles, videos, courses, and posts are planned but not yet built - each gets its template and collection when the first real item lands. If you're adding one of those, that's a template-authoring step first; flag it rather than forcing the content into a book or paper shape.
+Books, papers, reports, articles and standards (plus publishers and publications) have templates today. Other kinds get a template and a collection when the first real item lands: a `declaration` type for manifestos, charters and open letters is expected next, and podcasts, podcast episodes, videos, courses and posts are candidates. If you're adding one of those, that's a template-authoring step first; flag it rather than forcing the content into another shape. There is no catch-all type. See `schemas/library-entry`, "How the library grows".

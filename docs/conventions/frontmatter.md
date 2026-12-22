@@ -33,7 +33,7 @@ That's the universal contract. Every item, in every collection, carries these fo
 
 The name of the schema/template this item follows. Singular entity name:
 
-- `journal`, `works`, `wiki-article`, `glossary-item`, `book`, `paper`, `article`, `standard`, `publication`, `organization`, `observation`, `insight`, `hypothesis`, `person`, `doc`, …
+- `journal`, `works`, `wiki-article`, `glossary-item`, `book`, `paper`, `report`, `article`, `standard`, `publication`, `organization`, `observation`, `insight`, `hypothesis`, `person`, `doc`, …
 
 Matches the template filename `templates/template-<entity>-v<version>.md`.
 
@@ -67,6 +67,7 @@ Examples of per-template fields:
 
 - **Journal**: `kind`, `authors`, `summary`, `tags`, `publishedAt`, `status`, `stage`, …
 - **Book**: `authors`, `year`, `publisher`, `isbn`, `language`, …
+- **Report**: `authors`, `year`, `publisher`, `identifiers`, `open_access`, …
 - **Person**: `name`, `roles`, `bio`, `github`, `email`, `expertise`, …
 - **Insight**: `authors`, `observations`, `sources`, `tags`, `key_findings`, `implications`, …
 - **Doc**: `description`, `order`, …
@@ -149,9 +150,17 @@ A record that is published but should stay out of navigation, listings and searc
 On people and organisations: a list saying in what capacity the record appears.
 
 - A person: `team-member` (works on Co-Goods: research, writing, review or other contributions) and `author` (has works in the library). A person can have both.
-- An organisation: `publisher` when it publishes.
+- An organisation: `publisher` when it publishes, and `author` when a library item credits it as its author. An organisation can have both.
 
 Add a role when a real case needs it, not before.
+
+### `authors:` on library items
+
+A list of bare slugs: people in `people/`, or organisations in `organizations/` when the work itself credits an organisation as its author. See `schemas/library-entry`, "Authors".
+
+### `identifiers:`
+
+On reports: a list of `type` and `value` pairs, one per identifier the work has (`doi`, `isbn`, `issn`, `arxiv`, `handle`, `publisher-reference`). See `schemas/library-entry`, "Identifiers".
 
 ### `contributors:`
 

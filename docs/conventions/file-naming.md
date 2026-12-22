@@ -18,7 +18,7 @@ How content files are named in the repo, how slugs are formed, and where serials
 
 **Flat `.md` files everywhere**, with the filename matching the slug. Two exceptions:
 
-- **Reports**: folder-per-version structure - `resources/works/<slug>/<version>/<slug>.md` (e.g. `resources/works/co-goods-overview/v0.1/co-goods-overview.md`). A report is a work; its `kind` says which sort.
+- **Our own reports**: folder-per-version structure - `resources/works/<slug>/<version>/<slug>.md` (e.g. `resources/works/co-goods-overview/v0.1/co-goods-overview.md`). One of our reports is a work; its `kind` says which sort. Reports by others are library items, flat files in `resources/library/reports/`.
 - **Journal**: flat - `journal/<slug>.md`. The date is in `publishedAt`, not in the folder.
 
 No `SOURCE.md` / `AUTHOR.md` / `REPORT.md` generic-inside-folder naming. The filename always carries the slug.
@@ -29,13 +29,16 @@ No `SOURCE.md` / `AUTHOR.md` / `REPORT.md` generic-inside-folder naming. The fil
 - The `slug:` frontmatter field is always the **bare form** - never includes serials or other prefixes.
 - Keep slugs short and stable. Don't rename slugs once content has been published - it breaks links and URL stability.
 
+- **Spell organisations out.** An organisation's slug is its name, not its abbreviation (`example-institute`, not `ei`), and a library item it authored starts with that same slug. Abbreviations are what turns ambiguous later; the abbreviation goes in the organisation's `aliases:`.
+- **No slug may exist in both `people/` and `organizations/`.** Author and publisher fields look a slug up in both folders.
+
 ### Per-collection slug conventions
 
 | Collection | Pattern | Example |
 |---|---|---|
-| Library (books, papers, articles, posts, videos, courses) | `<lastname>-<2-3 headline words>` | `olleros-antirival-goods`, `smith-network-coordination-2022` |
+| Library (books, papers, reports, articles, posts, videos, courses) | `<author>-<2-3 headline words>-<year>`. `<author>` is the first author's last name, or the organisation's own slug when an organisation is the author | `smith-network-coordination-2022`, `example-institute-network-coordination-2022` |
 | Library (podcasts, podcast-episodes) | `<show-slug>` for podcasts; `<show-slug>-<episode-keywords>` for episodes | `the-knowledge-project`, `the-knowledge-project-shane-parrish-on-learning` |
-| Publishers | `<organisation-slug>` | `example-press`, `oxford-university-press` |
+| Organisations (publishers, authors) | `<organisation-slug>`, the name spelled out | `example-press`, `oxford-university-press`, `example-institute` |
 | Publications | `<publication-slug>` | `nature`, `the-atlantic`, `the-knowledge-project` |
 | People | `<firstname-lastname>` | `jane-doe`, `f-xavier-olleros` |
 | Glossary items | Base form, **singular** | `wicked-problem` (the plural `wicked problems` is an alias); `co-goods` (not `co-goodsing`), with grammatical variants under `classes[type=verb].forms`. **Goods-cluster exception:** keep the established economics plural - `rival-goods`, `nonrival-goods`, `antirival-goods` |
@@ -54,7 +57,7 @@ Some library items get a **serial** in YAML frontmatter (never in the filename o
 
 | Prefix | Used by | Notes |
 |---|---|---|
-| `l-#####` | **Library items only** (books, papers, podcasts, etc.) | Every library item in the repo gets one. Rule: **in repo = has a serial.** Items kept externally but not promoted into the repo have no serial. |
+| `l-#####` | **Library items only** (books, papers, reports, articles, standards, etc.) | Every library item in the repo gets one. Rule: **in repo = has a serial.** Items kept externally but not promoted into the repo have no serial. |
 | `x-#####` | **Example library items only** | Placeholder content used to exercise the website's library templates without claiming research-domain status. Keeps `l-00001+` reserved for the first curated library entries. |
 
 Other content types (people, organisations, insights, observations, hypotheses, wiki, journal, works, glossary, docs) do **not** use serials.
