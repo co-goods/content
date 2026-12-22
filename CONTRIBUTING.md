@@ -49,7 +49,7 @@ The rest of this guide covers research and content contributions.
 | Insight | `research/insights/<slug>.md` | `template-insight-v1.1.0.md` |
 | Hypothesis | `research/hypotheses/<slug>.md` | `template-hypothesis-v1.1.0.md` |
 | Work (our own: manifesto, report) | `resources/works/<slug>.md` | `template-works-v1.0.0.md` |
-| Person profile | `people/<slug>.md` | `template-person-v2.0.0.md` |
+| Person profile | `people/<slug>.md` | `template-person-v3.0.0.md` |
 | Doc article | `docs/<collection>/<slug>.md` (or `docs/<collection>/<sub-collection>/<slug>.md`) | `template-doc-v1.1.0.md` |
 
 For library items (books, papers, reports, articles, standards), the maintainer assigns the next `l-#####` serial on merge and updates `resources/library/INDEX.md`. Example content (placeholder, `example: true`) uses the `x-#####` namespace instead.
