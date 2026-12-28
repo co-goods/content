@@ -1,0 +1,50 @@
+# The collections: which folders hold entries.
+#
+# A template has the same name as its collection, which is the last part of
+# the folder path: entries in resources/library/books follow the books
+# template and say `template: books`. The content check compares the two.
+
+format_version: 0.0.1
+
+# subfolders: what may sit between the collection folder and an entry, and
+# what the slug is checked against.
+#   (absent)  the entry sits directly in the folder; the slug is the file name
+#   letters   one folder per first letter (a, b, c); the slug is the file name
+#             and the folder is its first letter
+#   versions  one folder per entry, one file per version; the slug is the
+#             folder's name
+#   any       folders are free to change; the slug is the file name
+
+collections:
+  - { folder: people }
+  - { folder: organizations }
+  - { folder: resources/glossary,             subfolders: letters }
+  - { folder: resources/wiki }
+  - { folder: resources/works,                subfolders: versions }
+  - { folder: resources/library/books }
+  - { folder: resources/library/papers }
+  - { folder: resources/library/reports }
+  - { folder: resources/library/declarations }
+  - { folder: resources/library/articles }
+  - { folder: resources/library/standards }
+  - { folder: resources/library/publications }
+  - { folder: research/observations }
+  - { folder: research/insights }
+  - { folder: research/hypotheses }
+  - { folder: docs,                           subfolders: any }
+  - { folder: journal }
+
+# Never an entry, wherever it sits.
+not_entries:
+  files:
+    - README.md
+    - INDEX.md
+    - CONTRIBUTING.md
+    - LICENSE
+    - .gitkeep
+  patterns:
+    - "*-working-notes.md"
+  folders:
+    - templates
+    - data
+    - .github

@@ -1,0 +1,90 @@
+# The fields every collection's template carries, the names no template may
+# use for anything else, and the closed lists of values.
+#
+# The content check reads this file. The convention pages explain the fields
+# and link here; they hold no copy of these lists.
+#
+# This describes the templates of collections. The website's own pages are not
+# entries and have fields of their own, defined in the website repository.
+
+format_version: 0.0.1
+
+# In this order at the top of every entry, before the fields about the entity.
+common_fields:
+  - { name: template,         required: true  }   # the collection's name; equals the folder
+  - { name: template_version, required: true  }
+  - { name: slug,             required: true  }   # checked against the file name
+  - { name: title,            required: true  }   # what the entry is called
+  - { name: description,      required: true,  optional_on: [glossary] }   # one line: what the entry is for
+  - { name: status,           required: true,  values: statuses }
+  - { name: stage,            required: true,  values: stages }
+  - { name: is_listed,        required: false }   # written only when false
+  - { name: is_featured,      required: false }
+  - { name: is_example,       required: false }
+  - { name: editor,           required: true  }   # who is responsible for the entry now
+  - { name: contributors,     required: false }   # the others, each with roles from contributor_roles
+  - { name: created,          required: true  }
+  - { name: updated,          required: true  }
+  - { name: discord,          required: false }   # the request it came from
+  - { name: aliases,          required: false }
+  - { name: tags,             required: false }   # glossary slugs it touches on
+  - { name: topics,           required: false }   # glossary slugs it is about
+  - { name: relevance,        required: false }   # why it matters to us
+  - { name: image,            required: false }
+  - { name: kind,             required: false }   # a label within one template
+  - { name: order,            required: false }
+  - { name: serial,           required: false }   # library entries: l-#####
+
+# description on a glossary entry: the one collection where a required common
+# field may be empty. A term's one-line description is its definition, which
+# is already in `classes`. When description is empty the website uses the
+# first definition. A writer fills it in when the definition reads badly as
+# one line, or when the entry has no definition (a comparison).
+
+# No template may use these names for a fact about the entity.
+# Every name in common_fields is reserved as well.
+reserved_names:
+  - version
+  - type
+  - language
+  - license
+  - date
+  - source
+  - collection
+
+# Closed lists.
+
+statuses:
+  - unpublished
+  - published
+  - archived
+
+stages:
+  - stub
+  - draft
+  - reviewed
+
+contributor_roles:
+  - requester
+  - writer
+  - editor        # a past editor; the current one is in the editor field
+  - reviewer
+  - translator
+
+# A standing within Co-Goods, in `roles` on a people or organizations entry.
+standings:
+  - team-member
+  - community-member
+
+# The options for `domains` on a people or organizations entry.
+# The Discord server's onboarding follows this list.
+domains:
+  - { slug: business-models-and-economics,   title: "Business models and economics" }
+  - { slug: design-and-product,              title: "Design and product" }
+  - { slug: manufacturing-and-supply-chains, title: "Manufacturing and supply chains" }
+  - { slug: software-and-data,               title: "Software and data" }
+  - { slug: law-ownership-and-governance,    title: "Law, ownership and governance" }
+  - { slug: sustainability-and-circularity,  title: "Sustainability and circularity" }
+  - { slug: communities-and-social-practice, title: "Communities and social practice" }
+  - { slug: policy-and-public-sector,        title: "Policy and public sector" }
+  - { slug: education,                       title: "Education" }
