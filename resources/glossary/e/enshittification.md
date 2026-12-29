@@ -9,7 +9,7 @@ type: word
 classes:
   - type: noun
     definitions:
-      - The gradual decay of a digital platform as its owner shifts value away from users and toward itself, typically in three stages: first good to users, then degraded to favour business customers, then degraded again to claw value back for the platform.
+      - "The gradual decay of a digital platform as its owner shifts value away from users and toward itself, typically in three stages: first good to users, then degraded to favour business customers, then degraded again to claw value back for the platform."
   - type: verb
     forms:
       present: enshittifying
